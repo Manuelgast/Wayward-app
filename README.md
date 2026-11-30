@@ -94,6 +94,13 @@ Batch 8 (approved 24-11-2026: "batch 8 alles ja"), six book-world episodes from 
 - ent-46-tomorrows-news (10-1, Book VI) · ent-47-the-missing-river (12-1, Book VII) · ent-48-morning-city (14-1, Book V)
 - ent-49-no-human-foot (16-1, Book VI) · ent-50-violet-cuffs (18-1, Book VII) · ent-51-machine-parts (20-1, Book V)
 
+Batch 9 in the new format (30-11-2026, Manuel: "B is the answer", "Yes, bundle them"): a cold open (one strange line
+from the first frame, no title card), a true story from history (source in the post text), the book's twist and the
+app's real choice page; 33-36 s, 18:00, between the January episodes above so both forms run in the same weeks:
+
+- ent-52-nine-pounds (3-1, Book III) · ent-53-twenty-steps-ahead (5-1, Book I) · ent-54-map-blank (6-1, Book IV)
+- ent-55-four-hundred-pounds (9-1, Book VI) · ent-56-one-clean-pane (11-1, Book VII) · ent-57-the-dune-that-hums (13-1, Book V)
+
 ### December with the app ending (approved 21-11-2026: "1. Ja 2. A")
 
 The thirteen December book-world videos now end like the January ones: after the choices Pip asks viewers to pick one in
