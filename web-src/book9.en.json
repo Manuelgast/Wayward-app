@@ -1,0 +1,1175 @@
+{
+ "id": "sweetest-water",
+ "title": "The Sweetest Water",
+ "series": "The True Histories · Book I",
+ "imprint": "A True History",
+ "tagline": "Soho, 1854. Hundreds die in ten days, and everyone blames the air. You were hired to draw the map that proves it.",
+ "warning": "Don’t read this book from start to finish. At the end of each page, you decide what happens next. The history here is real. Only your story is made up.",
+ "start": 1,
+ "scenes": {
+  "pump": {
+   "title": "The Broad Street pump on a hot evening",
+   "focus": "50% 55%"
+  },
+  "attic": {
+   "title": "The draughtsman’s attic in Cambridge Street",
+   "focus": "50% 55%"
+  },
+  "brewery": {
+   "title": "The gateway of the Lion Brewery",
+   "focus": "50% 55%"
+  },
+  "nightcry": {
+   "title": "Broad Street at two in the morning",
+   "focus": "50% 55%"
+  },
+  "sewersoffice": {
+   "title": "The Sewers office drawing room, Greek Street",
+   "focus": "50% 55%"
+  },
+  "pestfield": {
+   "title": "The old Pest Field, Marshall Street",
+   "focus": "50% 55%"
+  },
+  "emptystreet": {
+   "title": "Broad Street, deserted",
+   "focus": "50% 55%"
+  },
+  "stlukes": {
+   "title": "The steps of St Luke’s, Berwick Street",
+   "focus": "50% 55%"
+  },
+  "registry": {
+   "title": "The General Register Office, Somerset House",
+   "focus": "50% 55%"
+  },
+  "workhouse": {
+   "title": "The workhouse yard, Poland Street",
+   "focus": "50% 55%"
+  },
+  "capfactory": {
+   "title": "The percussion-cap works at No. 37",
+   "focus": "50% 55%"
+  },
+  "coffeeshop": {
+   "title": "The coffee shop by the pump",
+   "focus": "50% 55%"
+  },
+  "hampstead": {
+   "title": "West End, Hampstead",
+   "focus": "50% 55%"
+  },
+  "hospital": {
+   "title": "A cholera ward at the Middlesex Hospital",
+   "focus": "50% 55%"
+  },
+  "vestry": {
+   "title": "The Guardians’ meeting, evening",
+   "focus": "50% 55%"
+  },
+  "nohandle": {
+   "title": "The pump without its handle, first light",
+   "focus": "50% 55%"
+  },
+  "excavation": {
+   "title": "The trench at No. 40, spring 1855",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "Thursday 31 August · Broad Street",
+   "scene": "pump",
+   "tag": "Soho, 1854. Heat: thick. Pump: queued.",
+   "text": [
+    "London has not had a breath of wind for a week, and Soho cooks in it. At the corner of Broad Street stands the parish pump, black iron, with a queue of jugs as long as a wedding. Best water in the parish: cold as a cellar, faintly sweet. The shops sell it by the glass with a spoon of fizzing powder, and call it sherbet.",
+    "You are three weeks in London, a junior draughtsman at the Sewers office in Greek Street, lodging at Mrs Dunmore’s in Cambridge Street. Her daughter Kit, nine, is in the queue with two jugs. Dan Mulvey of the Lion Brewery waves a tankard at you. A carter fills a stone bottle “for the old lady up at Hampstead, who won’t drink any other.”"
+   ],
+   "choices": [
+    {
+     "text": "If you take your turn at the pump, like the rest of Soho,",
+     "short": "Drink at the pump",
+     "to": 2
+    },
+    {
+     "text": "If you cross the street for Dan’s pint instead,",
+     "short": "Take Dan’s pint",
+     "to": 3
+    },
+    {
+     "text": "If you go up to your drawing board; Greek Street opens at seven,",
+     "short": "Go up and work",
+     "to": 4,
+     "looks": "safe"
+    }
+   ],
+   "fact": {
+    "t": "Water from the Broad Street pump was so well liked that shops nearby sold it as ‘sherbet’, with a little effervescing powder stirred in.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 1
+  },
+  "2": {
+   "chapter": "Thursday Night · Cold and Sweet",
+   "scene": "nightcry",
+   "tag": "Cup: tin. Water: perfect. Clock: two.",
+   "text": [
+    "You drink two cups straight down. It really is the best water you have ever tasted, so cold it makes your teeth ache, and you carry Kit’s jugs up three flights as a thank-you to the pump. The whole house drinks it with supper. The heat sits on the roofs like a hen.",
+    "At two in the morning the house wakes up all at once. Doors. Feet on the stairs. Somebody below is calling for a doctor in a voice you have never heard a grown man use. Through the open window the whole of Broad Street seems to be lighting candles, one window after another, like a street that has just remembered something terrible.",
+    "~ You feel perfectly well. Later, that seems the strangest part."
+   ],
+   "choices": [
+    {
+     "text": "If you pull on your boots and go down to help,",
+     "short": "Go down and help",
+     "to": 5
+    },
+    {
+     "text": "If you bolt your door and wait for daylight,",
+     "short": "Bolt the door",
+     "to": 6,
+     "looks": "safe"
+    }
+   ],
+   "nr": 31
+  },
+  "3": {
+   "chapter": "Thursday Night · The Lion Brewery",
+   "scene": "brewery",
+   "tag": "Lion Brewery. Allowance: daily. Water: none.",
+   "text": [
+    "Dan pours you a pint of porter in the brewery gateway, under the painted lion over the gate. The brewery men get an allowance of beer every day, free, and Dan considers water a thing for washing horses and Methodists. “We’ve a well of our own, deep as a church,” he says, “but I’ve never drunk out of it and never will.” More than seventy men work here. You have never seen a healthier-looking lot.",
+    "You go to bed pleasantly heavy, and sleep through the first half of the worst night Soho will ever have. At two you half wake to doors and running feet and somebody shouting for a doctor. You tell yourself it is a fire somewhere, and that fires are not your department."
+   ],
+   "choices": [
+    {
+     "text": "If you get up and go down to see,",
+     "short": "Go down and see",
+     "to": 5
+    },
+    {
+     "text": "If you roll over; you are due in Greek Street at seven,",
+     "short": "Sleep till morning",
+     "to": 7
+    }
+   ],
+   "fact": {
+    "t": "The Lion Brewery in Broad Street had more than seventy workmen. They were given malt liquor every day, the brewery had its own well, and the proprietor believed they never drank the pump water. None of them had a severe attack.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 32
+  },
+  "4": {
+   "chapter": "Thursday Night · The Drawing Board",
+   "scene": "attic",
+   "tag": "Top floor. Lamp: lit. Sheet: Soho, 1:1056.",
+   "text": [
+    "You light the lamp and pin up tomorrow’s work: the sewers of Soho on the big Ordnance sheet, every grating in red. You have had nothing to drink since the afternoon’s tea, and are too busy to fetch any. Beside it hangs an old parish plan, brown as toast, with a field to the west lettered in a careful old hand.",
+    "PEST FIELD: where the parish buried its plague dead, nearly two hundred years ago. Last winter the Sewers office dug new drains not far from it. People in Soho talk about that the way they talk about ghosts.",
+    "~ At two in the morning the house wakes up below you: doors, feet, a man calling for a doctor."
+   ],
+   "choices": [
+    {
+     "text": "If you put down your pen and go down,",
+     "short": "Go down",
+     "to": 5
+    },
+    {
+     "text": "If you finish the sheet; somebody else will fetch the doctor,",
+     "short": "Keep drawing",
+     "to": 7
+    }
+   ],
+   "nr": 38
+  },
+  "5": {
+   "chapter": "Friday 1 September · Two in the Morning",
+   "scene": "nightcry",
+   "tag": "Ground floor. Candles: everywhere. Mr Orme: worse.",
+   "text": [
+    "Mr Orme the tailor, who has the back room, is curled on his bed like a fist. He was cutting cloth at supper. Now his face has gone the colour of the candle and his hands are cramping, and he keeps asking for water, water, as if nobody has ever given him any. Mrs Dunmore is on the stairs in her nightgown giving orders to nobody in particular.",
+    "Kit is already at the street door with the big jug, barefoot, ready to run to the pump. It is twenty steps away. It is the best water in the parish. Behind you Mr Orme says “Please” in a voice like paper."
+   ],
+   "choices": [
+    {
+     "text": "If you take the jug and get water from Dan’s brewery well instead,",
+     "short": "Fetch brewery water",
+     "to": 8
+    },
+    {
+     "text": "If you let Kit run to the pump; it is twenty steps,",
+     "short": "Let Kit go",
+     "to": 9
+    }
+   ],
+   "moment": {
+    "line": "Kit has the door open. The jug is in her hands.",
+    "seconds": 8,
+    "default": 9,
+    "head": "Decide before she runs",
+    "sub": "Wait, and she goes where everybody goes.",
+    "defaultLabel": "KIT’S CHOICE",
+    "timeout": "Kit runs for the pump…"
+   },
+   "nr": 7
+  },
+  "6": {
+   "chapter": "An ending",
+   "scene": "attic",
+   "tag": "Door: bolted. Week: missed.",
+   "text": [
+    "You bolt the door and lie on the blanket and listen to Broad Street all night. By Friday evening the noise is inside you. The water you drank so gladly on Thursday has been at work all day.",
+    "They break the door in on Saturday. A cart takes you to the Middlesex Hospital, where the wards have been filling with Soho since Friday noon, and a nurse you never see properly spoons brandy and water into you for four days.",
+    "~ You live, which is more than half the ward can say. When you come out, the pump has lost its handle, the street has lost a great many faces, and the most important week of your century has happened without you."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "Behind a Bolted Door",
+    "kind": "bad",
+    "epilogue": "You kept the door shut. The water was already inside.",
+    "hint": "The danger was not in the street. It was in the cup."
+   },
+   "nr": 4
+  },
+  "7": {
+   "chapter": "Friday 1 September · Greek Street",
+   "scene": "sewersoffice",
+   "tag": "Sewers office. Order: urgent. Deadline: Wednesday.",
+   "text": [
+    "The drawing office in Greek Street smells of ink and worry. By eight o’clock the whole of London knows that something has happened in the streets round Golden Square, and by Monday half of it has decided why. The Sewers office dug drains near the old Pest Field last winter, people say, and let the plague out of the ground.",
+    "Mr Tench, senior clerk of works, puts a written order on your board as if it might bite. The Commission wants a map by Wednesday: every death plotted, every grating, every drain, so that anybody can see the sewers are not to blame. “Facts,” says Mr Tench. “Facts are our friends.” He says it like a man who has met very few of them."
+   ],
+   "choices": [
+    {
+     "text": "If you start at the old Pest Field, where the newspapers are looking,",
+     "short": "Start at the Pest Field",
+     "to": 10
+    },
+    {
+     "text": "If you start at Broad Street, where the dead are,",
+     "short": "Start at Broad Street",
+     "to": 11
+    }
+   ],
+   "fact": {
+    "t": "Within six days of the start of the outbreak, the worst-hit streets had been abandoned by more than three-quarters of their inhabitants.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 44
+  },
+  "8": {
+   "chapter": "Friday 1 September · Dawn",
+   "scene": "brewery",
+   "tag": "Brewery yard. Well: deep. Water: tastes of iron.",
+   "text": [
+    "Dan, roused from the brewery loft, lowers a bucket into a well so deep you hear it land a long time later. The water tastes of iron and old stone. Mr Orme drinks it, asks for more, and dies a little after sunrise anyway, with Kit asleep on the stairs outside his door. Whatever took him, he had it before you got there.",
+    "Mrs Dunmore says brewery water is not fit for a Christian, and she will fetch from the pump like a decent woman, thank you. Then she looks out at the carts in Broad Street and goes quiet. By breakfast she is talking about her sister in Croydon, who has a garden and no neighbours to speak of."
+   ],
+   "choices": [
+    {
+     "text": "If you go to the office; you are late already,",
+     "short": "Go to the office",
+     "to": 7
+    },
+    {
+     "text": "If you stay, and fetch every drop the Dunmores drink from Dan’s well yourself,",
+     "short": "Fetch their water yourself",
+     "to": 41
+    },
+    {
+     "text": "If you help Mrs Dunmore pack for Croydon,",
+     "short": "Help them leave",
+     "to": 43,
+     "looks": "safe"
+    }
+   ],
+   "nr": 45
+  },
+  "9": {
+   "chapter": "Saturday 2 September · The Second Floor",
+   "scene": "nightcry",
+   "tag": "Second floor. Jug: empty. Mrs Dunmore: not well.",
+   "text": [
+    "Kit came back from the pump with the big jug brimming, and Mr Orme drank, and Mrs Dunmore drank too, standing at the sink in the heat, a whole cup, because there is nothing like it on a night like that. Mr Orme dies at sunrise. On Saturday afternoon Mrs Dunmore sits down on the second-floor landing and cannot get up again.",
+    "Broad Street has emptied like a theatre after a fire. Half the shutters are up. The doctors are run off their feet, and a cab driver tells you the Middlesex Hospital has been taking people from Soho since Friday noon, as many as it can find beds for. Kit holds her mother’s hand and looks at you as if you were a grown-up."
+   ],
+   "choices": [
+    {
+     "text": "If you get a cab and take her to the Middlesex Hospital,",
+     "short": "Take her to hospital",
+     "to": 17
+    },
+    {
+     "text": "If you nurse her here; there is plenty of good water in the jug,",
+     "short": "Nurse her at home",
+     "to": 18
+    }
+   ],
+   "nr": 20
+  },
+  "10": {
+   "chapter": "Friday 1 September · The Pest Field",
+   "scene": "pestfield",
+   "tag": "Marshall St. Old Pest Field. Deaths: three.",
+   "text": [
+    "The old Pest Field is houses now, and a lot of washing. You walk its edge with your chain and book, plotting every death inside the line on the old plan. It does not take long. Inside the field you find three. Two streets east, toward Broad Street, they are carrying people out of every second house.",
+    "A thin young man from a penny paper has been following you, pencil ready. He is Mr Prosser, and he would very much like a drawing: the Pest Field, the new drain, an arrow from one to the other. “Our readers want to understand,” he says, and offers you a guinea, which is more than the Commission pays you in a week."
+   ],
+   "choices": [
+    {
+     "text": "If you sell him the drawing he wants,",
+     "short": "Sell him the arrow",
+     "to": 14
+    },
+    {
+     "text": "If you follow the carts east, toward Broad Street,",
+     "short": "Follow the carts",
+     "to": 11
+    }
+   ],
+   "fact": {
+    "t": "Many people first blamed new sewer works near an old plague burial ground. Presenting its engineer’s report, the chairman of the Commission of Sewers said there had been only three deaths inside the old field, and that the disease was ‘totally unconnected with the plague field’.",
+    "src": "The Times, 27 September 1854: special court of the Metropolitan Commission of Sewers"
+   },
+   "nr": 21
+  },
+  "11": {
+   "chapter": "Saturday 2 September · Broad Street",
+   "scene": "emptystreet",
+   "tag": "Broad St. Shutters: up. Carts: busy.",
+   "text": [
+    "By Saturday Broad Street looks like a street in a dream about a street. Shutters up. Doors open. Straw down in front of houses where somebody is ill, so the carts will not wake them. The people who could leave have left, with their bedding on barrows; the people still here are the ones who could not. And in the middle of it the pump stands at its corner, handle up, black and patient, and somebody is filling a jug.",
+    "Your order says every death. You open your notebook at the first door. Further down, a young clergyman with a basket is going into a house he has clearly been into already today, and will clearly go into again."
+   ],
+   "choices": [
+    {
+     "text": "If you go door to door and count, as ordered,",
+     "short": "Count every door",
+     "to": 15
+    },
+    {
+     "text": "If you go after the clergyman and ask how you can help,",
+     "short": "Help the clergyman",
+     "to": 12
+    }
+   ],
+   "nr": 27
+  },
+  "12": {
+   "chapter": "Saturday 2 September · St Luke’s, Berwick Street",
+   "scene": "stlukes",
+   "tag": "St Luke’s. Curate: tired. Lamp: needed.",
+   "text": [
+    "The clergyman is the curate of St Luke’s, Mr Whitehead, not yet thirty, with a face that has not slept since Thursday. He does not ask who you are. He hands you his lamp and takes you up a dark stair to a room where a mother and two children lie side by side, and sits with them as if he had all the time in the world.",
+    "Afterwards, on the church steps, he says there has been no panic at all. The people are standing by one another, nursing their neighbours. As to the cause, he will not guess, except that something in the air this year favours a plague, and the filth and crowding of these streets do the rest."
+   ],
+   "choices": [
+    {
+     "text": "If you stay with Mr Whitehead on his rounds,",
+     "short": "Stay with the curate",
+     "to": 16
+    },
+    {
+     "text": "If you go back to your notebook and count the doors,",
+     "short": "Go back to counting",
+     "to": 15
+    }
+   ],
+   "fact": {
+    "t": "Henry Whitehead, curate of St Luke’s, Berwick Street, spent the outbreak visiting the sick. In a pamphlet that autumn he wrote, ‘Panic there was none’, and that ‘the people stood by one another’. He blamed an atmosphere ‘favourable to the production of a most formidable plague’, made worse by filth and overcrowding.",
+    "src": "Henry Whitehead, The Cholera in Berwick Street (1854)"
+   },
+   "nr": 6
+  },
+  "13": {
+   "chapter": "Tuesday 5 September · Somerset House",
+   "scene": "registry",
+   "tag": "General Register Office. List: week ending 2 Sept.",
+   "text": [
+    "The quiet doctor has written to the General Register Office for the list of deaths in the week ending the second of September, and asks if you will walk with him to Somerset House to fetch it, since you know the streets by number now. It is a long page in a clerk’s copperplate: name, age, address, cause. Eighty-three of them died in the last three days of that week, in the three districts around the pump.",
+    "He reads it standing up, in the corridor, and every few lines he stops and looks at you, because you have been in these houses. You know which ones fetched from Broad Street. You know which ones fetched from somewhere else, and who did not fetch at all."
+   ],
+   "choices": [
+    {
+     "text": "If you go with him on Wednesday to the coffee shop by the pump,",
+     "short": "Go to the coffee shop",
+     "to": 23
+    },
+    {
+     "text": "If you spend Wednesday going up to Hampstead after the carter,",
+     "short": "Go up to Hampstead",
+     "to": 25
+    }
+   ],
+   "fact": {
+    "t": "Snow obtained from the General Register Office the list of cholera deaths for the week ending 2 September, and examined the 83 deaths registered in the last three days of that week.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 15
+  },
+  "14": {
+   "chapter": "An ending",
+   "scene": "pestfield",
+   "tag": "Arrow: sold. Guinea: spent. Field: innocent.",
+   "text": [
+    "Mr Prosser’s readers get their arrow on Monday: the Pest Field, the new drain, and a black line from one to the other, very bold. It is a great success. People come from the other side of London to stand at the old field and sniff.",
+    "Three weeks later the Commission of Sewers hears its engineer’s report. The sewers are clean, says the chairman, and the disease was ‘totally unconnected with the plague field’, where there had been three deaths in all. Mr Tench reads it aloud in the drawing office with your penny-paper arrow pinned beside him, and then he reads you your notice.",
+    "~ You draw maps for Mr Prosser after that. They are very popular, and not one of them is true."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "The Pest Field",
+    "kind": "strange",
+    "epilogue": "A bold arrow, a good guinea, and the wrong ghost.",
+    "hint": "Count the dead before you draw the arrow."
+   },
+   "nr": 41
+  },
+  "15": {
+   "chapter": "Saturday 2 – Sunday 3 September · Door to Door",
+   "scene": "emptystreet",
+   "tag": "Notebook: forty pages. Dots: crowding.",
+   "text": [
+    "You go door to door with your notebook, as ordered, and put a small black mark on the sheet for every death, at the house where it happened. Nobody refuses you. People want somebody to write it down. By Sunday night your sheet looks as if somebody has spilled ink at the corner of Broad Street and Cambridge Street and let it run.",
+    "The marks are thickest at the pump and thin out as you walk away from it, street by street, like ripples. You notice that, and do not know what to do with it. On Sunday evening, at the pump itself, there is a quiet man in a dark coat holding a glass bottle of its water up to the last of the light."
+   ],
+   "choices": [
+    {
+     "text": "If you go and ask what he is looking for,",
+     "short": "Ask the man",
+     "to": 37
+    },
+    {
+     "text": "If you take your sheet to Mr Tench first thing Monday,",
+     "short": "Report to Mr Tench",
+     "to": 20
+    }
+   ],
+   "fact": {
+    "t": "Snow counted 143 fatal attacks of cholera in the area on 1 September and 116 on 2 September.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 42
+  },
+  "16": {
+   "chapter": "Sunday 3 – Wednesday 6 September · The Curate’s Round",
+   "scene": "stlukes",
+   "tag": "Rounds: four a day. Sleep: little.",
+   "text": [
+    "You carry the curate’s basket for four days: broth, clean linen, a prayer book, the lamp. Mr Whitehead knows every family by name and every stair by its broken step. One evening, at No. 40 Broad Street, a young policeman’s wife opens the door with red eyes and a baby’s cap in her hand, and Mr Whitehead goes in alone.",
+    "He is certain it is the air. You are less certain. Why so many in this house, and none in that? Why are the brewery men untouched? You turn these over at night like stones in a pocket. Then you hear that a quiet doctor has been going from door to door, asking about the water. The curate is sure a careful inquiry would prove him wrong."
+   ],
+   "choices": [
+    {
+     "text": "If you stay with the curate to the end of the week,",
+     "short": "Stay to the end",
+     "to": 21
+    },
+    {
+     "text": "If you go after the doctor and his questions,",
+     "short": "Follow the doctor",
+     "to": 37
+    }
+   ],
+   "nr": 24
+  },
+  "17": {
+   "chapter": "An ending",
+   "scene": "hospital",
+   "tag": "Middlesex Hospital. Beds: full. Orderlies: wanted.",
+   "text": [
+    "The cab takes you north to the Middlesex Hospital, where the cholera wards have been filling with Soho since Friday afternoon. They find Mrs Dunmore a bed. They do not find you a chair, but they do find you a bucket, an apron and a great deal to do, and you stay.",
+    "For eight days you carry, lift, fetch and fold. You get very good at it. You hear the same two words, Broad Street, from every bed, and never once think to ask why. Mrs Dunmore lives. Kit sleeps in the porter’s lodge and is fed by everybody.",
+    "~ On the ninth day you go back to Greek Street. Your map was due a week ago. Somebody else has drawn it."
+   ],
+   "ending": {
+    "no": "III",
+    "title": "The Middlesex",
+    "kind": "strange",
+    "epilogue": "Eight days of good work, and no time to wonder why.",
+    "hint": "A whole ward said Broad Street. Somebody had to ask why."
+   },
+   "nr": 10
+  },
+  "18": {
+   "chapter": "An ending",
+   "scene": "nightcry",
+   "tag": "Jug: refilled. Cup: shared.",
+   "text": [
+    "You nurse her yourself, which is brave and kind, and you give her what every nurse in London gives: plenty of water, as cold as you can get it, from the best pump in the parish. In the heat of the landing you drink some too.",
+    "By Monday the cart is taking you both to the Middlesex. Mrs Dunmore comes home in October, thin as a rake and furious about the state of her curtains. You come home in November.",
+    "~ You will remember almost nothing of the first week of September. Only the taste of the water: very cold, and very slightly sweet."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "The Sweetest Water",
+    "kind": "bad",
+    "epilogue": "The kindest thing you knew was the worst thing you could do.",
+    "hint": "Before you give a cup, ask where it was filled."
+   },
+   "nr": 3
+  },
+  "19": {
+   "chapter": "Monday 4 September · Where Did They Get Their Water?",
+   "scene": "emptystreet",
+   "tag": "Notebook: shared. Question: one.",
+   "text": [
+    "The doctor’s name is Snow. He lives in Sackville Street, five minutes away, and Mrs Dunmore says he is the man who gave the Queen chloroform when Prince Leopold was born, last year. He has one question, and he asks it at every door, gently, as if it were the most ordinary thing in the world. Not who died, or when, or whether the drains smell. Where did they get their water?",
+    "He has a theory, he says, which most of his colleagues find either unpleasant or ridiculous: that this disease goes from person to person by what they swallow, not what they breathe. He is not interested in theories today. He is interested in houses where people should have died and did not."
+   ],
+   "choices": [
+    {
+     "text": "If you take him to the places where people stayed well,",
+     "short": "Where they stayed well",
+     "to": 22
+    },
+    {
+     "text": "If you take him to the places where they died together,",
+     "short": "Where they died together",
+     "to": 24
+    }
+   ],
+   "nr": 18
+  },
+  "20": {
+   "chapter": "Monday 4 September · Mr Tench’s Opinion",
+   "scene": "sewersoffice",
+   "tag": "Greek St. Sheet: spotted. Mr Tench: certain.",
+   "text": [
+    "Mr Tench pins your sheet to the wall and looks at it for a long time. The spots lie in a great blot around the pump. He does not mention the pump. “Filth,” he says at last. “Old houses, low people, no drains, overcrowding. Bad air rising from the houses themselves. Our sewers are clean, and this proves it. Draw it that way and we are all home for supper.”",
+    "He is half right, which is the worst kind of right. The sewers are clean; the Commission’s engineer has been down and seen. But his finger, tapping the wall, keeps landing on the same black corner, and he keeps not noticing."
+   ],
+   "choices": [
+    {
+     "text": "If you draw it his way: filthy houses, bad air, clean sewers,",
+     "short": "Draw it his way",
+     "to": 27
+    },
+    {
+     "text": "If you draw his map for him, and then your own,",
+     "short": "Draw two maps",
+     "to": 28
+    },
+    {
+     "text": "If you offer to go down the sewers yourself, to prove them clean,",
+     "short": "Go down the sewer",
+     "to": 44
+    }
+   ],
+   "nr": 29
+  },
+  "21": {
+   "chapter": "An ending",
+   "scene": "stlukes",
+   "tag": "Week: over. Basket: empty. Curate: unconvinced.",
+   "text": [
+    "You stay with Mr Whitehead to the end. On Friday the pump in Broad Street loses its handle, on the doctor’s advice, and the deaths, which were already falling, fall further. The curate is not persuaded. People left, he says, and the air changed; you may as well thank the weather.",
+    "You go back to drawing drains, and the curate goes back to his parish. You think about him often. He was the kindest man you ever met, and he was wrong about the one thing that mattered, and he was the kind of man who might, given long enough, find that out for himself.",
+    "~ He did. But that is another page, and you never turned to it."
+   ],
+   "ending": {
+    "no": "V",
+    "title": "The Curate’s Round",
+    "kind": "silver",
+    "epilogue": "Four days of kindness. The answer was two streets away.",
+    "hint": "The curate notices things that don’t fit. Walk with him when he does."
+   },
+   "nr": 34
+  },
+  "22": {
+   "chapter": "Tuesday 5 September · Poland Street and the Brewery",
+   "scene": "workhouse",
+   "tag": "Workhouse: 535 souls. Dead: five. Pump: their own.",
+   "text": [
+    "The St James’s workhouse in Poland Street stands a few minutes from the pump, surrounded by the dying, and holds five hundred and thirty-five of the poorest people in the parish, packed as close as people can be packed. By every doctor’s rule it should be a charnel house. The master shows you the register. Five have died.",
+    "The workhouse has its own pump-well in the yard, he says. They have never sent out to Broad Street. At the Lion Brewery, Mr Huggins tells the doctor the same story in other words: not one of his men has had it badly. They have their beer and their own deep well, and have never tasted the street pump."
+   ],
+   "choices": [
+    {
+     "text": "If you spend Wednesday going up to Hampstead after the carter,",
+     "short": "Go up to Hampstead",
+     "to": 25
+    },
+    {
+     "text": "If you go with the doctor to Somerset House for the list of the dead,",
+     "short": "Go to Somerset House",
+     "to": 13
+    }
+   ],
+   "fact": {
+    "t": "Of 535 inmates of the Poland Street workhouse, only five died of cholera. The workhouse had its own pump-well and never sent to Broad Street for water.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 14
+  },
+  "23": {
+   "chapter": "Wednesday 6 September · The Coffee Shop",
+   "scene": "coffeeshop",
+   "tag": "Coffee shop. Sherbet: off. Customers: missing.",
+   "text": [
+    "The coffee shop by the pump serves working men their dinners, and serves the pump water with them, at no charge, because it is the best in the parish. The keeper is a stout woman with her sleeves rolled to the shoulder. She has stopped serving the water this week, and could not tell you why, except that she has a feeling.",
+    "The doctor asks her how many of her customers she knows of who have died. She counts on her fingers, and has to start again on the second hand. Nine. Nine men who sat at these tables last week and drank from these glasses. On the shelf behind her, the sherbet powder stands in its tin, unopened."
+   ],
+   "choices": [
+    {
+     "text": "If you go with the doctor to the Guardians on Thursday,",
+     "short": "Go to the Guardians",
+     "to": 26
+    },
+    {
+     "text": "If you stay and help her start over: brewery water, sold as sherbet,",
+     "short": "Start a sherbet trade",
+     "to": 45
+    }
+   ],
+   "fact": {
+    "t": "On 6 September the keeper of a coffee shop near the pump, which served pump water with dinners, told Snow she already knew of nine of her customers who had died.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 25
+  },
+  "24": {
+   "chapter": "Tuesday 5 September · No. 37 Broad Street",
+   "scene": "capfactory",
+   "tag": "Cap works. Tubs: two. Hands: missing.",
+   "text": [
+    "At No. 37 they make percussion caps, the little copper thimbles that fire a gun. Two hundred people work here, and two tubs of water stand by the door, kept full from the pump in the street for anybody who is thirsty, which in this heat is everybody. The tubs are still full. Nobody is drinking.",
+    "The foreman reads you the names of the ones who went home ill and did not come back. Sixteen men. Two women. They died in their own homes, which is why nobody at first counted them together. The doctor writes the number down, and then the word tubs, and underlines it."
+   ],
+   "choices": [
+    {
+     "text": "If you take him next door, to the coffee shop by the pump,",
+     "short": "Go to the coffee shop",
+     "to": 23
+    },
+    {
+     "text": "If you go up to Hampstead after the carter you saw on Thursday,",
+     "short": "Go up to Hampstead",
+     "to": 25
+    }
+   ],
+   "fact": {
+    "t": "At the percussion-cap works at No. 37 Broad Street, two tubs were kept full of pump water for the workers. Eighteen of the workpeople, sixteen men and two women, died of cholera at their own homes.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 28
+  },
+  "25": {
+   "chapter": "Wednesday 6 September · West End, Hampstead",
+   "scene": "hampstead",
+   "tag": "Hampstead. Air: clean. Bottle: delivered daily.",
+   "text": [
+    "The carter goes up to Hampstead every day, as he always has, and takes you for twopence. Hampstead is high and green, exactly where a doctor would send you to escape bad air. At a white house in West End he stops out of habit, with the big stone bottle of Broad Street water, and then remembers, and does not get down.",
+    "The old lady here had not been to Broad Street in months. She preferred its water, that was all, and had it sent up daily. She drank it on Thursday the thirty-first and again on Friday, and died on Saturday. Her niece drank it too, went home to Islington, high and healthy, and died there."
+   ],
+   "choices": [
+    {
+     "text": "If you hurry back down to tell the doctor before Thursday,",
+     "short": "Hurry back down",
+     "to": 26
+    },
+    {
+     "text": "If you stay up here in the clean air until it is over,",
+     "short": "Stay in Hampstead",
+     "to": 29,
+     "looks": "safe"
+    }
+   ],
+   "fact": {
+    "t": "A widow living at West End, Hampstead, had not been to Broad Street for months, but had its water brought up by cart every day because she preferred it. She drank it on 31 August and 1 September and died on 2 September. Her niece, who also drank it, died at home in Islington.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 40
+  },
+  "26": {
+   "chapter": "Thursday 7 September · The Guardians",
+   "scene": "vestry",
+   "tag": "Vestry. Board of Guardians. Evening.",
+   "text": [
+    "On Thursday evening the Board of Guardians of St James’s parish meets by candlelight, and the quiet doctor goes in with his list and his notebook and asks them to take the handle off the Broad Street pump. You wait in the corridor with your sheet rolled under your arm. Through the door you hear chairs creak, and voices go up, and come down again.",
+    "The door opens. A Guardian with a gold watch-chain looks along the corridor. “Is there a man here from the Sewers office? We are told the sewers are to blame. Or the plague pit. Or the air.” Everybody on the bench looks at you, and you feel the sheet under your arm, every black mark on it."
+   ],
+   "choices": [
+    {
+     "text": "If you step forward and tell them what your sheet shows,",
+     "short": "Speak up",
+     "to": 30
+    },
+    {
+     "text": "If you keep your eyes on your boots; it is not your place,",
+     "short": "Say nothing",
+     "to": 31
+    },
+    {
+     "text": "If you push past him and shout for the handle to come off,",
+     "short": "Shout it",
+     "to": 32
+    }
+   ],
+   "moment": {
+    "line": "The Guardian is waiting. The whole corridor is waiting.",
+    "seconds": 10,
+    "default": 31,
+    "head": "Answer before he shuts the door",
+    "sub": "Wait, and the door closes without you.",
+    "defaultLabel": "THE DOOR CLOSES",
+    "timeout": "The door is closing…"
+   },
+   "fact": {
+    "t": "Snow put his evidence before the Board of Guardians of St James’s parish on the evening of Thursday 7 September 1854. The handle of the pump was removed the following day.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 5
+  },
+  "27": {
+   "chapter": "An ending",
+   "scene": "sewersoffice",
+   "tag": "Map: official. Thanks: warm. Pump: working.",
+   "text": [
+    "You draw it his way, and it is a beautiful piece of work: the old houses shaded by overcrowding, the bad air rising from them in fine dotted lines, the sewers in clean, confident red. The Commission likes it so much that it hangs beside the engineer’s report. The disease, says the chairman, was caused by ‘the filthy and undrained state of the houses’.",
+    "Your map is framed in the drawing office, where it hangs for years.",
+    "~ It is accurate in every line but one, and that line is the only one that matters. Nobody ever draws an arrow to the pump."
+   ],
+   "ending": {
+    "no": "VI",
+    "title": "Filthy and Undrained",
+    "kind": "bad",
+    "epilogue": "A beautiful map of the wrong answer.",
+    "hint": "Your marks crowd round one corner. Ask what is there."
+   },
+   "nr": 26
+  },
+  "28": {
+   "chapter": "Tuesday 5 September · Two Maps",
+   "scene": "sewersoffice",
+   "tag": "Two sheets. One for the wall. One for the truth.",
+   "text": [
+    "You draw Mr Tench his map, because he asked and because it is your job: houses, drains, the sewers in clean red, which is true. Then, by lamplight, after the office has gone home, you draw your own. No air, no filth, no opinions. Only the streets, the pumps, every pump in the district, and one small black bar for every death at the house where it happened.",
+    "When you have finished you stand back from it, and see what the city will take another generation to agree on. The bars pile up around Broad Street like snow against a door, and thin away toward every other pump. You did not draw a theory. You drew where people died."
+   ],
+   "choices": [
+    {
+     "text": "If you take your own map to the Guardians on Thursday,",
+     "short": "Take it to the Guardians",
+     "to": 26
+    },
+    {
+     "text": "If you roll it up and lock it in your drawer,",
+     "short": "Lock it away",
+     "to": 33,
+     "looks": "safe"
+    },
+    {
+     "text": "If you send it to the Board of Health, which has a committee for this,",
+     "short": "Send it to the Board",
+     "to": 42
+    }
+   ],
+   "nr": 37
+  },
+  "29": {
+   "chapter": "An ending",
+   "scene": "hampstead",
+   "tag": "Hampstead. Air: clean. Soho: elsewhere.",
+   "text": [
+    "You stay in Hampstead, where the air is clean and the doctors would approve. You find a room with a widow who keeps bees and a view of the whole of London lying brown and smoky in the valley, like something left on a stove.",
+    "From up here you watch the city get on with it. You hear on Saturday that the Broad Street pump has lost its handle. You hear in the spring that the doctors have decided it was the air after all.",
+    "~ You think of the old lady in West End, and her bottle, and the clean air she died in. You never quite manage to tell anybody about it."
+   ],
+   "ending": {
+    "no": "VII",
+    "title": "Clean Air",
+    "kind": "strange",
+    "epilogue": "The cleanest air in London, and the story stayed up here with you.",
+    "hint": "What you learned in Hampstead was needed in Soho."
+   },
+   "nr": 17
+  },
+  "30": {
+   "chapter": "Thursday 7 September · What the Sheet Shows",
+   "scene": "vestry",
+   "tag": "Guardians: listening. Sheet: unrolled.",
+   "text": [
+    "You step forward and unroll the sheet on the end of their table, between the candles. You tell them what is true. The sewers are clean; the Commission’s engineer has been down them. In the old Pest Field, which the newspapers blame, you found three deaths. Then you put your finger on the corner of Broad Street, where the black marks stand so thick you cannot see the street between them.",
+    "Nobody speaks. The quiet doctor does not look at you; he looks at the map, as if he had been waiting for it. The chairman thanks you in the voice chairmen use, the door closes, and you are back in the corridor with the rest of the parish, waiting."
+   ],
+   "choices": [
+    {
+     "text": "If you are at the pump at first light, to see what they decided,",
+     "short": "Go to the pump at dawn",
+     "to": 34
+    }
+   ],
+   "nr": 43
+  },
+  "31": {
+   "chapter": "An ending",
+   "scene": "vestry",
+   "tag": "Corridor. Eyes: on boots.",
+   "text": [
+    "You keep your eyes on your boots, and the Guardian shuts the door. The meeting goes on for a long time. The doctor goes home with his notebook, and you go home with your sheet.",
+    "In the morning the handle is gone from the Broad Street pump. They decided without you. They did not need you at all, it seems, which is a relief and a disappointment in exactly equal parts, and you never decide which part is larger.",
+    "~ Years later, when people talk about that map, you say nothing, out of habit."
+   ],
+   "ending": {
+    "no": "VIII",
+    "title": "Not My Place",
+    "kind": "strange",
+    "epilogue": "History happened in the next room, and you stayed in the corridor.",
+    "hint": "When the door opens and somebody asks, it is your place."
+   },
+   "nr": 2
+  },
+  "32": {
+   "chapter": "An ending",
+   "scene": "vestry",
+   "tag": "Corridor. Voice: raised. Beadle: summoned.",
+   "text": [
+    "You push past him and shout. Take the handle off! It is the pump, it is the water, you have seen it, take it off! It is a perfectly true thing to shout, and you shout it so loudly that two Guardians stand up and the beadle is sent for.",
+    "The beadle removes you, with some ceremony, to the street. A reporter who was waiting there writes it all down. The next morning the handle does come off the pump, on the doctor’s quiet evidence. The papers prefer your part.",
+    "~ Mr Tench reads the paper, and then reads you your notice. Being right, it turns out, is not the same as being listened to."
+   ],
+   "ending": {
+    "no": "IX",
+    "title": "Out of Order",
+    "kind": "bad",
+    "epilogue": "The right words, at the wrong volume.",
+    "hint": "A quiet fact on a table outweighs a shout in a corridor."
+   },
+   "nr": 30
+  },
+  "33": {
+   "chapter": "An ending",
+   "scene": "attic",
+   "tag": "Drawer: locked. Map: rolled.",
+   "text": [
+    "You roll your map up and lock it in your drawer, because it is not what you were asked for, and a junior draughtsman does not hand his betters answers they did not ask for. Mr Tench’s map goes into the Commission’s report. It is very handsome.",
+    "On Friday, on the advice of a quiet doctor, the Broad Street pump loses its handle anyway. Next year the doctor publishes a map of his own, and it looks very like yours.",
+    "~ You keep yours all your life. Sometimes you unroll it on the kitchen table and look at the black bars piled up at one corner, and think how small a walk it was from the drawer to the vestry."
+   ],
+   "ending": {
+    "no": "X",
+    "title": "The Map in the Drawer",
+    "kind": "silver",
+    "epilogue": "You drew the truth, and then you put it away.",
+    "hint": "A map in a drawer has never stopped anything."
+   },
+   "nr": 8
+  },
+  "34": {
+   "chapter": "Friday 8 September · First Light",
+   "scene": "nohandle",
+   "tag": "Broad St. Handle: off. Jugs: turned away.",
+   "text": [
+    "At first light two men from the parish come to the pump with a spanner and a hammer and take the handle off. It is not dramatic. It squeaks. One of them hands it to you to hold while his mate knocks out the pin, and you stand in the empty street holding the handle of the most famous pump in London, though nobody knows yet that it is.",
+    "The first women with jugs come round the corner and stop, not pleased. The beadle takes the handle away and locks it in the vestry chest, under a lock with three brass wheels.",
+    "~ That afternoon, at No. 40, the young policeman whose baby died last week is taken ill."
+   ],
+   "choices": [
+    {
+     "text": "If you go home and sleep for the first time in a week,",
+     "short": "Go home and sleep",
+     "to": 35
+    },
+    {
+     "text": "If you go and tell the curate, who still thinks it is the air,",
+     "short": "Tell the curate",
+     "to": 36,
+     "hidden": true,
+     "needs": {
+      "seen": [
+       12
+      ]
+     }
+    }
+   ],
+   "fact": {
+    "t": "Thomas Lewis, a police constable living at 40 Broad Street, whose baby daughter had died on 2 September, fell ill on 8 September, the very day the pump handle was removed. Whitehead later judged that removing the handle had ‘probably everything to do with preventing a new outbreak’.",
+    "src": "E. Chave, ‘Henry Whitehead and Cholera in Broad Street’, Medical History (1958)"
+   },
+   "nr": 11
+  },
+  "35": {
+   "chapter": "An ending",
+   "scene": "nohandle",
+   "tag": "Handle: off. Street: quiet. You: asleep.",
+   "text": [
+    "You go home and sleep fourteen hours. When you wake, the deaths are falling, as they were already falling, because so many have fled and the worst is past. People will argue for a century about how much the handle did.",
+    "In the spring, when they open the ground at No. 40, the curate works out what it may have stopped. The young policeman fell ill on the very day the handle came off, and his illness, the curate will argue, went into the same leaking cesspool as his daughter’s, a yard from the well. The curate, so sure it was the air, will write that taking off the handle had probably everything to do with preventing a new outbreak.",
+    "~ You held it in your hands, for one minute, in an empty street."
+   ],
+   "ending": {
+    "no": "XI",
+    "title": "The Handle",
+    "kind": "good",
+    "epilogue": "You held the handle of the pump while they took it away.",
+    "hint": "Facts on a table, and the nerve to put them there.",
+    "star": true
+   },
+   "nr": 35
+  },
+  "36": {
+   "chapter": "Spring 1855 · The Curate’s Inquiry",
+   "scene": "stlukes",
+   "tag": "St Luke’s. Committee: sitting. Curate: determined.",
+   "text": [
+    "The parish has set up a Cholera Inquiry Committee. Mr Whitehead is on it, and means to prove the quiet doctor wrong. All winter he visits every family again, four and five times over, with a book of questions. You help him in the evenings.",
+    "In the spring he finds a line he had passed over: a five-month-old girl at No. 40, taken ill on the twenty-eighth of August, just before the outbreak, who died on the second of September. Her mother tells him she soaked the napkins in a pail and emptied it into the cesspool at the front of the house. A surveyor, Mr York, is sent to open the ground. He needs a chainman who can read a level and does not mind mud."
+   ],
+   "choices": [
+    {
+     "text": "If you go down into the trench with Mr York,",
+     "short": "Go into the trench",
+     "to": 38
+    },
+    {
+     "text": "If you walk away; you have done enough for this street,",
+     "short": "Walk away",
+     "to": 39
+    }
+   ],
+   "fact": {
+    "t": "The parish of St James’s set up a Cholera Inquiry Committee in November 1854. Whitehead, who joined it expecting to disprove Snow, found a five-month-old girl at 40 Broad Street, taken ill on 28 August, just before the outbreak, whose mother had emptied her soiled water into the cesspool at the front of the house. He came to see her as its likely source.",
+    "src": "E. Chave, ‘Henry Whitehead and Cholera in Broad Street’, Medical History (1958)"
+   },
+   "nr": 19
+  },
+  "37": {
+   "chapter": "Sunday 3 September · A Bottle to the Light",
+   "scene": "pump",
+   "tag": "Pump. Evening. Bottle: held up.",
+   "text": [
+    "The quiet man is a doctor. He has filled a glass bottle at the pump and is turning it against the sunset, slowly, like a jeweller. This evening the water looks clean to him, he says, cleaner than he expected, and he sounds almost disappointed. He will come back tomorrow, and the day after, and look again, because one clean glass proves nothing.",
+    "He looks at your notebook. He looks at the black marks crowding round the corner where you are both standing. He says nothing for a long time, and then he asks, very politely, whether you would walk round the district with him tomorrow, since you seem to know which door is which."
+   ],
+   "choices": [
+    {
+     "text": "If you walk with him tomorrow,",
+     "short": "Walk with the doctor",
+     "to": 19
+    },
+    {
+     "text": "If you take your count to Mr Tench first,",
+     "short": "Report to Mr Tench",
+     "to": 20
+    }
+   ],
+   "fact": {
+    "t": "On the evening of 3 September Snow examined water from the Broad Street pump and found so little impurity that he hesitated to draw a conclusion. Over the next two days he saw it vary, with ‘small white, flocculent particles’ visible on close inspection.",
+    "src": "John Snow, On the Mode of Communication of Cholera, 2nd ed. (1855)"
+   },
+   "nr": 9
+  },
+  "38": {
+   "chapter": "Spring 1855 · The Trench at No. 40",
+   "scene": "excavation",
+   "tag": "No. 40 Broad St. Trench: open. Brickwork: rotten.",
+   "text": [
+    "Mr York opens the ground in front of No. 40 and you hold the staff while he levels. Under the pavement is the cesspool, and a little further, the brick lining of the well. The bricks between them are soft as cake. You scrape at the mortar with your thumb and it comes away like wet sugar, and behind it is the dark of the well.",
+    "Mr York runs his tape from the side of the house drain, beside the cesspool, to the outside of the well’s brickwork. Then the side of the trench gives a sigh, and a shovelful of old London slides down around your knees."
+   ],
+   "choices": [
+    {
+     "text": "If you hold the tape to the brick and read it,",
+     "short": "Hold the tape",
+     "to": 40
+    },
+    {
+     "text": "If you scramble out before the side comes in,",
+     "short": "Climb out",
+     "to": 39
+    }
+   ],
+   "moment": {
+    "line": "The trench side is moving. The tape is in your hand.",
+    "seconds": 8,
+    "default": 39,
+    "head": "Read it or run",
+    "sub": "Wait, and the ground decides for you.",
+    "defaultLabel": "THE GROUND DECIDES",
+    "timeout": "The trench is falling in…"
+   },
+   "fact": {
+    "t": "The surveyor who opened the ground at 40 Broad Street in 1855 found the brickwork of the cesspool decayed, and the cesspool less than three feet from the pump well, with ‘constant percolation’ from one to the other.",
+    "src": "Surveyor York’s report, in the Report of the Cholera Inquiry Committee, St James’s parish (1855)"
+   },
+   "nr": 12
+  },
+  "39": {
+   "chapter": "An ending",
+   "scene": "pump",
+   "tag": "Later. Handle: back on. Verdict: air.",
+   "text": [
+    "You walk away from the trench, the committee and the curate’s book of questions. A committee of the Board of Health makes its own scientific inquiry, and considers the doctor’s idea about the water. ‘After careful inquiry,’ it writes, ‘we see no reason to adopt this belief.’",
+    "One day, passing the corner, you see that the handle is back on the pump. Once the danger seemed past, the parish put it back. Women queue with jugs again, because it is still the best water in the parish, and nobody wants to be the first to say otherwise.",
+    "~ You stand there a long time. Then you buy a glass of sherbet, because it is easier to be wrong with everybody than right on your own."
+   ],
+   "ending": {
+    "no": "XII",
+    "title": "Back on Its Pin",
+    "kind": "strange",
+    "epilogue": "The handle went back on, and so did everybody’s opinion.",
+    "hint": "The proof was under the pavement. Somebody had to measure it."
+   },
+   "fact": {
+    "t": "After the outbreak subsided the pump handle was put back. The Board of Health’s Committee for Scientific Inquiries rejected Snow’s explanation: ‘After careful inquiry we see no reason to adopt this belief.’",
+    "src": "E. Chave, Medical History (1958); N. Paneth, American Journal of Public Health (1998)"
+   },
+   "nr": 22
+  },
+  "40": {
+   "chapter": "An ending",
+   "scene": "excavation",
+   "tag": "Gap: 2 ft 8 in. Curate: convinced.",
+   "text": [
+    "You hold the tape to the brick while the trench slides around your knees, read it out, and Mr York writes it down. Two feet eight inches, drain to well, through brick as soft as cake. A baby’s illness, a mother’s pail, a leaking wall, and the best water in the parish.",
+    "Mr Whitehead stands at the edge of the trench for a long time. Then he says he set out to prove the doctor wrong and has proved him right: slowly, and, he may add, reluctantly.",
+    "~ The Board of Health will still say it was the air. The doctor once told the curate that they might not live to see the day when great outbreaks of cholera were a thing of the past, and that his name might be forgotten when it came. It was not."
+   ],
+   "ending": {
+    "no": "XIII",
+    "title": "Two Feet Eight Inches",
+    "kind": "good",
+    "epilogue": "You measured the distance between a story and the truth.",
+    "hint": "Walk with the curate, and then go down into the ground.",
+    "star": true
+   },
+   "fact": {
+    "t": "Whitehead concluded, in his own words, ‘slowly and I may add reluctantly’, that the pump water was connected with the outbreak. He later called Snow as great a benefactor to the human race as had appeared in that century.",
+    "src": "E. Chave, Medical History (1958)"
+   },
+   "nr": 36
+  },
+  "41": {
+   "chapter": "An ending",
+   "scene": "brewery",
+   "tag": "Bucket: daily. Dunmores: well. Post: lost.",
+   "text": [
+    "You fetch every drop the Dunmores drink from Dan’s well, twice a day, all week. Mrs Dunmore says it tastes of iron and Methodists, and drinks it. Kit helps you carry. On Friday the pump loses its handle on a doctor’s advice, and you think: good, somebody else had the same idea.",
+    "You lose your post at Greek Street. A map was due on Wednesday and you never drew it. Mr Tench is quite right to be annoyed.",
+    "~ The Dunmores live, and so do you. You never knew why the brewery water was safe, only that it was. You think about that for years: how close you came to knowing, with a bucket in each hand."
+   ],
+   "ending": {
+    "no": "XIV",
+    "title": "The Brewer’s Bucket",
+    "kind": "silver",
+    "epilogue": "Three people kept safe, and the reason never found.",
+    "hint": "You knew it was safe. Find out why."
+   },
+   "nr": 33
+  },
+  "42": {
+   "chapter": "An ending",
+   "scene": "sewersoffice",
+   "tag": "Board of Health. Map: received. Verdict: no.",
+   "text": [
+    "You send your map to the Board of Health, which has a committee for exactly this sort of thing, with a careful letter. A careful letter comes back, thanking you. Your map, it says, has been considered.",
+    "The committee makes its own inquiry. It studies the houses, the air, the drains and the doctor’s notion about the water. ‘After careful inquiry,’ it writes, ‘we see no reason to adopt this belief.’ Your map stays in their files, in very good company.",
+    "~ The quiet doctor dies in 1858, before most of London comes round to his way of thinking. You are not there to see it either. You have gone north to draw railways, where people only argue about money."
+   ],
+   "ending": {
+    "no": "XV",
+    "title": "The Committee",
+    "kind": "bad",
+    "epilogue": "The right map, sent to the people most certain it was wrong.",
+    "hint": "Take it to the people who can take the handle off."
+   },
+   "fact": {
+    "t": "The Board of Health’s Committee for Scientific Inquiries rejected Snow’s water theory in 1855; the official view stayed with bad air for years afterwards.",
+    "src": "N. Paneth, American Journal of Public Health (1998); E. Chave, Medical History (1958)"
+   },
+   "nr": 16
+  },
+  "43": {
+   "chapter": "An ending",
+   "scene": "emptystreet",
+   "tag": "Barrow: loaded. Croydon: south. Street: three quarters gone.",
+   "text": [
+    "You help Mrs Dunmore pile her bedding, her clock and her canary onto a borrowed barrow, and push it all the way to Croydon, where her sister has a garden and a great deal to say about London. Kit sleeps in a hammock between two apple trees and gets brown.",
+    "Nobody in the house falls ill. Behind you, Broad Street empties: in less than a week, three in every four of the people in its worst streets go the way you went.",
+    "~ When you come back in October, the pump has no handle, the street has a hundred new empty rooms, and everybody has a theory. You have a sunburn and a canary. You were safe. You were very nearly nowhere at all."
+   ],
+   "ending": {
+    "no": "XVI",
+    "title": "Three Quarters",
+    "kind": "strange",
+    "epilogue": "You did what three people in four did, and you lived.",
+    "hint": "Leaving saves you. Staying might save the street."
+   },
+   "nr": 39
+  },
+  "44": {
+   "chapter": "An ending",
+   "scene": "pestfield",
+   "tag": "Sewer: entered. Lamp: dropped. Map: wet.",
+   "text": [
+    "You go down a manhole in Marshall Street with a flusher called Bert and a lamp, to see for yourself that the sewers are clean. They are, more or less: brick, water, rats with opinions. You are so busy proving it that you take a wrong turning under Regent Street, drop the lamp, and spend six hours in the dark with Bert singing to keep his spirits up.",
+    "When they haul you out, at a grating near Piccadilly, it is Tuesday and your notebook is pulp. The sewers were innocent. You proved it with your own boots.",
+    "~ Meanwhile, up in the daylight, the answer was standing at a street corner with a handle on it, and you walked right under it."
+   ],
+   "ending": {
+    "no": "XVII",
+    "title": "Under Soho",
+    "kind": "bad",
+    "epilogue": "You proved the sewers clean, and lost the week doing it.",
+    "hint": "The cause was not under the street. It was on it."
+   },
+   "nr": 13
+  },
+  "45": {
+   "chapter": "An ending",
+   "scene": "coffeeshop",
+   "tag": "Sherbet: brewery water. Customers: alive.",
+   "text": [
+    "You help the coffee-shop keeper start over. Brewery water, fetched in Dan’s barrels, with a spoon of powder: Brewer’s Sherbet, a penny a glass. It tastes faintly of iron and is not half so nice, and it sells like nothing on earth, because the shop’s customers stop dying, and the street notices.",
+    "By October you are her partner. By Christmas there is a second shop. Nobody ever asks why your sherbet is safe, and you do not quite know how to explain it, so you put the brewery’s painted lion on the label and say it is the iron.",
+    "~ The quiet doctor comes in once, reads the label for a long time, and smiles at you as if you had told him a secret."
+   ],
+   "ending": {
+    "no": "XVIII",
+    "title": "The Sherbet Man",
+    "kind": "strange",
+    "epilogue": "You sold the right water and never said why.",
+    "hint": "A coffee shop is a good place to sell an answer. The vestry is better."
+   },
+   "nr": 23
+  }
+ },
+ "history": {
+  "title": "What really happened",
+  "lead": "The outbreak, its places, dates and numbers, and what the real people are recorded as doing, are true. You, and everyone listed under ‘Made up’, were invented.",
+  "true": [
+   "Between 31 August and the end of September 1854, more than 600 people died of cholera in the streets around Broad Street, Soho. Most of the dying happened in the first ten days.",
+   "The Broad Street pump was the favourite water in the parish. Shops sold it as ‘sherbet’.",
+   "Most doctors believed cholera came from bad air. John Snow, an anaesthetist who had given Queen Victoria chloroform in 1853, believed it was in the water.",
+   "Snow walked the district asking where people got their water. The brewery workers (beer and their own well) and the workhouse (its own well) largely escaped. The cap factory (tubs of pump water) and a coffee shop (pump water with dinners) did not. A widow in Hampstead who had the water sent up daily died of it.",
+   "On Thursday 7 September Snow put his evidence to the Board of Guardians of St James’s. The handle was removed the next day.",
+   "In 1855 the curate Henry Whitehead, who set out to disprove Snow, found a five-month-old girl at 40 Broad Street who fell ill on 28 August, just before the outbreak, and came to see her as its likely source. The surveyor found the drain and cesspool in front of the house leaking into the well, 2 feet 8 inches away.",
+   "The parish’s own inquiry agreed with Snow, but the Board of Health’s committee still blamed bad air. The handle was put back. Snow died in 1858."
+  ],
+  "invented": [
+   "You, the Dunmores, Mr Orme, Dan Mulvey, Mr Tench, Mr Prosser, Bert the flusher and the carter are invented.",
+   "Real people (John Snow, Henry Whitehead, Mr Huggins, the surveyor Mr York) do what the record says they did. Every word they speak in this book is invented.",
+   "The vestry chest with its three brass wheels, and who physically took the handle off, are invented. The record says only that it was removed on 8 September.",
+   "The baby at No. 40 and her parents were real. We have kept to what the record says about them, and named no one who is not named in it.",
+   "The coffee-shop keeper is real but her name is not recorded. That she stopped serving the water, and everything she does here beyond telling Snow about her nine customers, is invented. So are your talks with Snow and Whitehead.",
+   "The coffee-shop keeper is real but her name is not recorded. That she stopped serving the water, and everything she does here beyond telling Snow about her nine customers, is invented. So are your talks with Snow and Whitehead.",
+   "The coffee-shop keeper is real but her name is not recorded. That she stopped serving the water, and everything she does here beyond telling Snow about her nine customers, is invented. So are your talks with Snow and Whitehead."
+  ],
+  "uncertain": [
+   "How much removing the handle helped is still argued: the outbreak was already falling because so many people had fled. Whitehead thought its real effect was to prevent a second outbreak.",
+   "Death counts differ between sources and depend on the area and the days counted; 616 is the figure most often quoted for the whole outbreak.",
+   "Florence Nightingale is often said to have nursed Broad Street patients at the Middlesex Hospital. The story rests on a single letter by Elizabeth Gaskell and is disputed, so she is not in this book."
+  ],
+  "sources": [
+   "John Snow, On the Mode of Communication of Cholera, 2nd ed. (London, 1855). Project Gutenberg.",
+   "E. Chave, ‘Henry Whitehead and Cholera in Broad Street’, Medical History 2 (1958).",
+   "UCLA Department of Epidemiology, John Snow website: the Broad Street outbreak.",
+   "The Times, 27 September 1854: special court of the Metropolitan Commission of Sewers (Michigan State University John Snow Archive).",
+   "Henry Whitehead, The Cholera in Berwick Street (1854), and his recollections of 1867.",
+   "Report of the Cholera Inquiry Committee, St James’s parish (1855), with surveyor York’s report on No. 40 Broad Street.",
+   "General Board of Health, Committee for Scientific Inquiries (1855), as quoted by N. Paneth, American Journal of Public Health (1998).",
+   "Wikipedia, ‘1854 Broad Street cholera outbreak’ and ‘John Snow (public house)’, checked against the above."
+  ]
+ }
+}

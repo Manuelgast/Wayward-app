@@ -402,6 +402,7 @@
     $('#coverRestart').hidden = !started;
     renderFirstPrint();
     renderExlib();
+    if ($('#coverTruth')) $('#coverTruth').hidden = !BOOK.history;
   }
 
   /* ---------------- reader ---------------- */
@@ -434,7 +435,7 @@
   }
   function blocksFor(p) {
     var s = S[p], blocks = [], idx = 0;
-    blocks.push({ type: 'fixed', html: '<div class="phead"><div class="pcoin" aria-hidden="true">' + PN(p) + '</div><div class="ptitles"><span class="caps">' + esc(t('pageOf', { p: PN(p), title: BOOK.title })) + '</span><h2>' + esc(s.chapter) + '</h2>' + (s.tag ? '<span class="ptag">' + esc(s.tag) + '</span>' : '') + '</div></div>' + FLOURISH }); // tag: the cursive field note under the title (Book III, IV)
+    blocks.push({ type: 'fixed', html: '<div class="phead"><div class="pcoin" aria-hidden="true">' + PN(p) + '</div><div class="ptitles"><span class="caps">' + esc(t('pageOf', { p: PN(p), title: BOOK.title })) + '</span><h2>' + esc(s.chapter) + '</h2>' + (s.tag ? '<span class="ptag">' + esc(s.tag) + '</span>' : '') + (s.fact ? '<button class="truestamp" data-act="fact" aria-label="' + esc(t('trueAria')) + '">' + esc(t('trueStamp')) + '</button>' : '') + '</div></div>' + FLOURISH }); // True Histories: a documented fact behind this page // tag: the cursive field note under the title (Book III, IV)
     // a paragraph that starts with "~ " follows a deliberate pause: more space before it, and a longer beat as it appears
     s.text.forEach(function (para, i) { var pause = i > 0 && /^~\s/.test(para), tk = tokenize(pause ? para.replace(/^~\s+/, '') : para, idx); idx = tk.next; blocks.push({ type: 'para', toks: tk.toks, first: i === 0, pause: pause }); });
     var extra = '';
@@ -770,10 +771,10 @@
         ctl = FX.rope(host, { x: a.x, y: a.y, len: Math.max(28, Math.min(56, tomeTop - a.y - 44)), pulls: short ? 1 : 2, onGrab: function () { AU.sfx('creak', { gain: 0.9 }); },
           onTug: function () { AU.sfx('creak', { gain: 0.8, rate: 0.7 }); AU.sfx('rumble', { gain: 0.25 }); FX.ripple(host, bell.x, bell.y, 1); }, // the bell swings, but does not ring yet
           onPull: function () {
-            AU.sfx('bell'); AU.sfx('rumble', { gain: 0.5 }); FX.ripple(host, bell.x, bell.y, 4);
+            AU.sfx(il.sound || 'bell'); AU.sfx('rumble', { gain: il.calm ? 0.15 : 0.5 }); FX.ripple(host, bell.x, bell.y, 4); // 10-12: il.sound / il.calm (True Histories)
             FX.glow(host, bell.x, bell.y, { r: Math.min(host.clientWidth, host.clientHeight) * 0.42, dur: 1400, peak: 0.9, rest: 0.5 }); // the bronze keeps humming with light
-            app.classList.add('shake'); setTimeout(function () { app.classList.remove('shake'); }, 650);
-            if (OMENS && !short) OMENS.play('bell', 'quake');
+            if (!il.calm) { app.classList.add('shake'); setTimeout(function () { app.classList.remove('shake'); }, 650); }
+            if (OMENS && !short && !il.calm) OMENS.play('bell', 'quake');
             help(short ? 1200 : 1700, function () { finish(true); });
           } });
         if (short) help(300, function () { if (ctl) ctl.auto(); });
@@ -886,6 +887,7 @@
     var p = st.page, s = S[p], m = s.moment;
     bgScene(s.scene); AU.setScene('moment');
     $('#mPage').textContent = t('page', { p: PN(p) }); $('#mChapter').textContent = s.chapter;
+    if ($('#mTrue')) $('#mTrue').hidden = !s.fact; // True Histories
     $('#mDecide').hidden = true;
     var fxHost = $('#momentFx'); if (MCREEP) { MCREEP.destroy(); MCREEP = null; } fxHost.innerHTML = '';
     var creep = MCREEP = (BK.creep && BK.creep[p] && FX) ? FX.creep(fxHost, { preset: BK.creep[p] }) : null;
@@ -899,7 +901,7 @@
       } else decide();
     }
     function decide() {
-      clearTimers();
+      clearTimers(); if ($('#mTrue')) $('#mTrue').hidden = true;
       $('#mSub').textContent = m.line;
       $('#mTimerHead').textContent = m.head || t('momentHead'); $('#mTimerSub').textContent = m.sub || t('momentSub');
       $('#mSkip').hidden = true; $('#mDecide').hidden = false;
@@ -971,6 +973,7 @@
     $('#eRewindLabel').textContent = t('rewindTo', { p: PN(prevP) });
     var fb = $('#eFinger');
     if (st.finger && st.finger !== prevP && st.finger !== p && S[st.finger]) { fb.hidden = false; fb.textContent = t('backToFinger', { p: PN(st.finger) }); } else fb.hidden = true;
+    if ($('#eTruth')) $('#eTruth').hidden = !BOOK.history;
   }
 
   /* ---------------- map ---------------- */
@@ -1114,6 +1117,36 @@
   }
   function closeSheet() { $('#sheet').hidden = true; if ($('#settings').hidden) $('#sheetBg').hidden = true; }
 
+  /* ---------------- True Histories (series II, 10-12): what really happened ----------------
+     A page with a documented fact carries a small 'True' stamp; the book's history note (documented, made up,
+     uncertain, sources) opens from the cover and the ending. Books without these fields never show either. */
+  function openTruth(caps, title, html) {
+    $('#truthCaps').textContent = caps; $('#truthTitle').textContent = title; $('#truthBody').innerHTML = html;
+    $('#truthBody').scrollTop = 0; $('#truth').hidden = false; $('#sheetBg').hidden = false; AU.sfx('page', { gain: 0.6 }); $('#truthClose').focus();
+  }
+  function closeTruth() { if ($('#truth').hidden) return; $('#truth').hidden = true; if ($('#sheet').hidden && $('#settings').hidden) $('#sheetBg').hidden = true; }
+  function openFact(f) { openTruth(t('trueCaps'), t('trueTitle'), '<p class="tr-fact">' + esc(f.t) + '</p>' + (f.src ? '<p class="tr-src">' + esc(f.src) + '</p>' : '')); }
+  function openHistory() {
+    var h = BOOK && BOOK.history; if (!h) return;
+    var list = function (k, key) { return h[k] && h[k].length ? '<h4>' + esc(t(key)) + '</h4><ul>' + h[k].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : ''; };
+    openTruth(BOOK.title, h.title || t('historyBtn'), (h.lead ? '<p class="tr-lead">' + esc(h.lead) + '</p>' : '') + list('true', 'histTrue') + list('invented', 'histInvented') + list('uncertain', 'histUncertain') + list('sources', 'histSources').replace('<ul>', '<ul class="tr-srcs">'));
+  }
+
+  /* ---------------- True Histories (series II, 10-12): what really happened ----------------
+     A page with a documented fact carries a small 'True' stamp; the book's history note (documented, made up,
+     uncertain, sources) opens from the cover and the ending. Books without these fields never show either. */
+  function openTruth(caps, title, html) {
+    $('#truthCaps').textContent = caps; $('#truthTitle').textContent = title; $('#truthBody').innerHTML = html;
+    $('#truthBody').scrollTop = 0; $('#truth').hidden = false; $('#sheetBg').hidden = false; AU.sfx('page', { gain: 0.6 }); $('#truthClose').focus();
+  }
+  function closeTruth() { if ($('#truth').hidden) return; $('#truth').hidden = true; if ($('#sheet').hidden && $('#settings').hidden) $('#sheetBg').hidden = true; }
+  function openFact(f) { openTruth(t('factCaps'), t('trueTitle'), '<p class="tr-fact">' + esc(f.t) + '</p>' + (f.src ? '<p class="tr-src">' + esc(f.src) + '</p>' : '')); }
+  function openHistory() {
+    var h = BOOK && BOOK.history; if (!h) return;
+    var list = function (k, key) { return h[k] && h[k].length ? '<h4>' + esc(t(key)) + '</h4><ul>' + h[k].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : ''; };
+    openTruth(BOOK.title, h.title || t('historyBtn'), (h.lead ? '<p class="tr-lead">' + esc(h.lead) + '</p>' : '') + list('true', 'histTrue') + list('invented', 'histInvented') + list('uncertain', 'histUncertain') + list('sources', 'histSources').replace('<ul>', '<ul class="tr-srcs">'));
+  }
+
   /* ---------------- endings ---------------- */
   var resetArmed = false;
   function renderEndings() {
@@ -1149,7 +1182,7 @@
   function gated(kind, run) { if (shopOn() && !BK.seal && window.WaywardShop.gate) window.WaywardShop.gate(kind, run); else run(); }
   function withShelf(map) { SHELF.forEach(function (b) { if (b.music) Object.keys(b.music).forEach(function (k) { if (!map[k]) map[k] = b.music[k]; }); }); return map; } // every book's music by place
   function hasRole(role) { return !!(BK.roles && BK.roles[role]) && hasTier(BK.roles[role]); } // edge (gilt/salted), map, secret
-  var EDGES = ['gilt', 'salted', 'firstclass', 'salt', 'sandglass', 'silk', 'ribbon', 'chalk'];
+  var EDGES = ['gilt', 'salted', 'firstclass', 'salt', 'sandglass', 'silk', 'ribbon', 'chalk', 'soot'];
   function edgeClass(el) { var on = hasRole('edge'), kind = BK.roles && BK.roles.edge; EDGES.forEach(function (k) { el.classList.toggle(k, on && kind === k); }); } // gilt (I), salted (II), first-class stripe (III), salt crust with a gold orchid (IV)
   function hasTier(id) { if (!REL) return false; var tr = REL.tiers.filter(function (x) { return x.id === id; })[0]; return !!tr && st.relics.length >= tr.count; }
   function whereText(r) { if (isPuzzleCard(r)) return t('foundPuzzle', { p: PN(PZ.page) }); return r.where === 'text' ? t('foundOnPage', { p: PN(r.page) }) : r.where === 'scene' ? t('foundScene') : t('foundUi'); }
@@ -1379,7 +1412,7 @@
   }
 
   /* ---------------- collection (1.2, Manuel 14-10): every series, and how far you are in it ---------------- */
-  var SERIES = window.WAYWARD_SERIES || [];
+  var SERIES = (window.WAYWARD_SERIES || []).filter(function (sr) { return sr.books.some(function (id) { return SHELF.some(function (b) { return b.id === id; }); }); }); // 10-12: no empty series
   function anyBook(id) { return SHELF.filter(function (b) { return b.id === id; })[0] || SEALS.filter(function (b) { return b.id === id; })[0]; }
   function stOf(id) { if (id === BK.id) return st; var b = anyBook(id); if (!b) return {}; try { return JSON.parse(localStorage.getItem(b.store) || '{}') || {}; } catch (e) { return {}; } }
   function shortDate(iso) { try { return new Date(iso + 'T12:00:00').toLocaleDateString(lang === 'nl' ? 'nl-NL' : 'en-GB', { day: 'numeric', month: 'short' }).replace('.', ''); } catch (e) { return iso; } }
@@ -1912,6 +1945,7 @@
       if (act === 'ending') show('ending');
       else if (act === 'moment') show('moment');
       else if (act === 'scene' && R.mode === 'read') runScene(R.p, function () { paintFoot(); });
+      else if (act === 'fact' && S[R.p] && S[R.p].fact) openFact(S[R.p].fact);
       return;
     }
     if (tg.classList.contains('choice')) { chooseTo(+tg.getAttribute('data-to')); return; }
@@ -1931,17 +1965,19 @@
   $('#eRewind').addEventListener('click', function () { if (st.trail.length > 1) st.trail.pop(); goTo(st.trail[st.trail.length - 1] || BOOK.start, { push: false, asText: true }); });
   $('#eFinger').addEventListener('click', function () { var f = st.finger, i = st.trail.lastIndexOf(f); if (i > -1) st.trail = st.trail.slice(0, i + 1); else st.trail.push(f); goTo(f, { push: false, asText: true }); });
   $('#eRestart').addEventListener('click', function () { openBook(startBook); });
+  if ($('#mTrue')) $('#mTrue').addEventListener('click', function () { var f = S[st.page] && S[st.page].fact; if (f) openFact(f); });
+  $('#coverTruth').addEventListener('click', openHistory); $('#eTruth').addEventListener('click', openHistory); $('#truthClose').addEventListener('click', closeTruth);
   $('#mapBack').addEventListener('click', function () { show(prevScreen === 'reader' || prevScreen === 'ending' ? prevScreen : 'allpaths'); });
   $('#mapLocate').addEventListener('click', centerMap);
   $('#sheetClose').addEventListener('click', closeSheet);
-  $('#sheetBg').addEventListener('click', function () { $('#credits').hidden = true; closeSheet(); closeSettings(); if ($('#sheet').hidden && $('#settings').hidden) $('#sheetBg').hidden = true; });
+  $('#sheetBg').addEventListener('click', function () { $('#credits').hidden = true; closeTruth(); closeSheet(); closeSettings(); if ($('#sheet').hidden && $('#settings').hidden) $('#sheetBg').hidden = true; });
   $('#sheetGo').addEventListener('click', function () { var k = sheetTarget; closeSheet(); if (k) goTo(k, { asText: true }); });
   if ($('#resetAll')) $('#resetAll').addEventListener('click', function () {
     if (!resetArmed) { resetArmed = true; this.textContent = t('eraseConfirm'); return; }
     st = fresh(); save(); show('library'); toast(t('erased'), 1400);
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { $('#credits').hidden = true; closeSheet(); closeSettings(); if ($('#cardOk')) $('#cardOk').click(); else if ($('#celOk') && $('#celOk').offsetParent) $('#celOk').click(); else if ($('#chestBtn')) { $('#cardHost').innerHTML = ''; AU.duck(false); } }
+    if (e.key === 'Escape') { $('#credits').hidden = true; closeTruth(); closeSheet(); closeSettings(); if ($('#cardOk')) $('#cardOk').click(); else if ($('#celOk') && $('#celOk').offsetParent) $('#celOk').click(); else if ($('#chestBtn')) { $('#cardHost').innerHTML = ''; AU.duck(false); } }
     if (current === 'reader' && R.mode === 'read') { if (e.key === 'ArrowRight') turnSheet(1); if (e.key === 'ArrowLeft') turnSheet(-1); }
   });
   var lastSize = [app.clientWidth, app.clientHeight];

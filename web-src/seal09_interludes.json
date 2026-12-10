@@ -1,0 +1,76 @@
+{
+ "2": {
+  "type": "hold",
+  "lines": {
+   "en": [
+    "The deck tilts like a table someone leans on.",
+    "Thirty men grab for the rail."
+   ],
+   "nl": [
+    "Het dek kantelt als een tafel waar iemand op leunt.",
+    "Dertig man grijpen naar de reling."
+   ]
+  },
+  "prompt": {
+   "en": "Hold on to the rail",
+   "nl": "Houd je vast aan de reling"
+  },
+  "done": {
+   "en": "She comes back up. Slowly.",
+   "nl": "Ze komt weer overeind. Langzaam."
+  },
+  "x": 78,
+  "y": 44
+ },
+ "6": {
+  "type": "rope",
+  "lines": {
+   "en": [
+    "She is warped along the waterfront on ropes.",
+    "Everybody on the quay takes a turn."
+   ],
+   "nl": [
+    "Ze wordt aan touwen langs de kade gewarpt.",
+    "Iedereen op de kade trekt een stukje mee."
+   ]
+  },
+  "prompt": {
+   "en": "Haul on the warp",
+   "nl": "Trek aan de tros"
+  },
+  "done": {
+   "en": "Free. The salute thunders.",
+   "nl": "Los. Het saluut dondert."
+  },
+  "x": 84,
+  "y": 52,
+  "bell": [
+   66,
+   56
+  ],
+  "sound": "rumble"
+ },
+ "8": {
+  "type": "turn",
+  "lines": {
+   "en": [
+    "Your lid, hooked up against the hull.",
+    "Your hands know how it swings."
+   ],
+   "nl": [
+    "Jouw luik, opgehaakt tegen de romp.",
+    "Je handen weten hoe het draait."
+   ]
+  },
+  "prompt": {
+   "en": "Swing the lid shut",
+   "nl": "Zwaai het luik dicht"
+  },
+  "done": {
+   "en": "Shut. One.",
+   "nl": "Dicht. Eén."
+  },
+  "x": 84,
+  "y": 62
+ }
+}
