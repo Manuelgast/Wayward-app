@@ -920,6 +920,17 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
 @media (max-width:380px){.lib-title{font-size:36px}.lc p{font-size:15.5px}.tome{top:calc(27% + env(safe-area-inset-top,0px))}}
 @media (max-height:700px){.choices{gap:7px}.choice{padding:8px 9px 8px 12px}.choice .ct{font-size:15.5px;line-height:1.3}.whatdo{margin:2px 0 7px}.minor-row{margin-top:8px}.minor{height:32px}.tome.scene{transform:translateY(calc(100% - 136px))}.il-cap{height:136px;padding-top:12px}.tome{top:calc(25% + env(safe-area-inset-top,0px))}.ptitles h2{font-size:21px}.pcoin{width:46px;height:46px;flex-basis:46px;font-size:22px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.w,.drop{opacity:1;filter:none;transform:none}}
+
+/* True Histories (10-12): the 'True' stamp, the history sheet, the soot edge of Book IX */
+.truestamp{align-self:flex-start;margin-top:6px;height:24px;padding:0 10px;border:1.5px solid rgba(138,58,30,.72);border-radius:4px;transform:rotate(-2.5deg);font-family:'IM Fell English',var(--serif);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#8A3A1E;background:rgba(255,248,232,.6);box-shadow:inset 0 0 0 2px rgba(255,248,232,.65),0 1px 0 rgba(120,70,20,.15)}
+.truestamp:active{transform:rotate(-2.5deg) translateY(1px)}
+.truth{max-height:min(78%,620px);z-index:27}
+.truth-body{overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px;font-family:var(--read);font-size:14.5px;line-height:1.5}
+.truth-body p{margin:0 0 10px}.truth-body .tr-lead{font-style:italic}.truth-body .tr-src{font-size:12px;font-style:italic;color:var(--muted)}
+.truth-body h4{margin:12px 0 4px;font-family:var(--serif);font-size:15px;letter-spacing:.04em;color:var(--gold,#E3B866)}
+.truth-body ul{margin:0 0 6px;padding-left:18px}.truth-body li{margin:0 0 6px}.truth-body .tr-srcs li{font-size:12.5px;color:var(--muted)}
+.soot .tome-stack{background:repeating-linear-gradient(90deg,#EFEBE2 0 1px,#56524C 1px 2px);box-shadow:1px 0 8px rgba(30,30,30,.45)}
+.soot .tome-stack.b{background:linear-gradient(0deg,#3E3B37 0 2px,#5E8CB8 2px 3px,#3E3B37 3px)}
 </style>
 
 <div id="app" data-bg="off">
@@ -997,6 +1008,10 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
           <span class="spine" style="background:linear-gradient(90deg,#3A1E10,#7A4422 50%,#3A1E10)"></span><span class="top"></span>
           <span class="front"><img src="img/square-sm.webp" alt=""><span class="frame"></span><span class="bt"><span class="gold-foil" data-i18n="bookRollers"></span></span><span class="gloss"></span><span class="soon" data-i18n="preview"></span></span>
         </span></button>
+      <button class="book" data-bookid="sweetest-water" id="shelfBook9" hidden><span class="shadow"></span><span class="b3">
+          <span class="spine" style="background:linear-gradient(90deg,#141B22,#34434E 50%,#141B22)"></span><span class="top"></span>
+          <span class="front"><img src="img/pump-sm.webp" alt=""><span class="frame"></span><span class="bt"><span class="gold-foil" data-i18n="bookWater"></span></span><span class="gloss"></span><span class="soon" data-i18n="preview"></span></span>
+        </span></button>
       </div>
       <div class="plank"></div><div class="plank2"></div>
       <div class="sec-head" id="sealHead" hidden><h2 data-i18n="sealsHead"></h2><span class="dim" id="sealCount"></span></div>
@@ -1031,6 +1046,7 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
       <div class="cover-actions">
         <button class="btn-gold lg" id="coverGo"><span id="coverGoLabel"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="shine"></span></button>
         <button class="btn-ghost" id="coverRestart" hidden data-i18n="restart"></button>
+        <button class="btn-ghost truthbtn" id="coverTruth" hidden data-i18n="historyBtn"></button>
       </div>
     </div>
   </section>
@@ -1070,7 +1086,7 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
     <div class="shade-top"></div><div class="moment-shade"></div>
     <div class="topbar">
       <button class="icon-btn glassbtn" id="mAsText" data-i18n-aria="readAsText"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></svg></button>
-      <div class="tb-center"><span class="caps gold" id="mPage"></span><span class="tb-sub" id="mChapter"></span></div>
+      <div class="tb-center"><span class="caps gold" id="mPage"></span><span class="tb-sub" id="mChapter"></span><button class="truestamp mtrue" id="mTrue" hidden data-i18n="trueStamp"></button></div>
       <span style="width:44px;flex:0 0 44px"></span>
     </div>
     <div class="vprog"><div id="mProg"></div></div>
@@ -1103,6 +1119,7 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
         <button class="btn-gold lg" id="eRewind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.7L3 8"/><path d="M3 3v5h5"/></svg><span id="eRewindLabel"></span><span class="shine"></span></button>
         <span class="end-cap" data-i18n="fingerCap"></span>
         <button class="btn-glass" id="eFinger" hidden></button>
+        <button class="btn-glass truthbtn" id="eTruth" hidden data-i18n="historyBtn"></button>
         <div class="row2"><button class="btn-glass" id="eRestart" data-i18n="startOver"></button><button class="btn-glass" data-go="map" data-i18n="seeMap"></button></div>
       </div>
     </div></div>
@@ -1258,6 +1275,12 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
     <h3 id="sheetTitle"></h3>
     <p id="sheetText"></p>
     <div class="row2"><button class="btn-glass" id="sheetClose" data-i18n="close"></button><button class="btn-gold sm" id="sheetGo"></button></div>
+  </div>
+  <div class="sheet glass truth" id="truth" hidden role="dialog" aria-modal="true" aria-labelledby="truthTitle">
+    <span class="caps gold" id="truthCaps"></span>
+    <h3 id="truthTitle"></h3>
+    <div class="truth-body" id="truthBody"></div>
+    <div class="row2"><button class="btn-gold sm" id="truthClose" data-i18n="close"></button></div>
   </div>
   <div class="sheet glass" id="settings" hidden role="dialog" aria-modal="true" aria-labelledby="setTitle">
     <h3 id="setTitle" data-i18n="settings"></h3>

@@ -1,0 +1,496 @@
+{
+ "1": {
+  "type": "rope",
+  "lines": {
+   "en": [
+    "The queue moves one jug at a time.",
+    "Kit lets you have a go at the handle."
+   ],
+   "nl": [
+    "De rij schuift kan voor kan op.",
+    "Kit laat jou even pompen."
+   ]
+  },
+  "prompt": {
+   "en": "Work the handle",
+   "nl": "Pomp met de zwengel"
+  },
+  "done": {
+   "en": "Cold, sweet, and endless.",
+   "nl": "Koud, zoet, en eindeloos."
+  },
+  "x": 27,
+  "y": 36,
+  "bell": [
+   60,
+   41
+  ],
+  "sound": "drip",
+  "calm": true
+ },
+ "3": {
+  "type": "tap",
+  "lines": {
+   "en": [
+    "Dan swears the porter is good for you.",
+    "He raps the cask to prove it is full."
+   ],
+   "nl": [
+    "Dan zweert dat porter goed voor je is.",
+    "Hij klopt op het vat om te laten horen dat het vol is."
+   ]
+  },
+  "prompt": {
+   "en": "Knock on the cask",
+   "nl": "Klop op het vat"
+  },
+  "done": {
+   "en": "Porter, and not a drop of water.",
+   "nl": "Porter, en geen druppel water."
+  },
+  "x": 66,
+  "y": 50
+ },
+ "4": {
+  "type": "lantern",
+  "lines": {
+   "en": [
+    "The old plan is brown as toast.",
+    "One word is written larger than the rest."
+   ],
+   "nl": [
+    "De oude kaart is bruin als toast.",
+    "Eén woord staat groter dan de rest."
+   ]
+  },
+  "prompt": {
+   "en": "Raise your lamp",
+   "nl": "Hef je lamp"
+  },
+  "done": {
+   "en": "PEST FIELD.",
+   "nl": "PESTVELD."
+  },
+  "x": 82,
+  "y": 16
+ },
+ "5": {
+  "type": "knock",
+  "lines": {
+   "en": [
+    "Mr Orme’s door is shut.",
+    "Behind it, someone is asking for water."
+   ],
+   "nl": [
+    "De deur van meneer Orme is dicht.",
+    "Erachter vraagt iemand om water."
+   ]
+  },
+  "prompt": {
+   "en": "Knock three times",
+   "nl": "Klop drie keer"
+  },
+  "done": {
+   "en": "“Come in. Oh, come in.”",
+   "nl": "‘Kom binnen. O, kom binnen.’"
+  },
+  "knocks": 3,
+  "x": 86,
+  "y": 40,
+  "zoom": [
+   86,
+   40
+  ]
+ },
+ "7": {
+  "type": "letter",
+  "lines": {
+   "en": [
+    "Mr Tench puts the order on your board.",
+    "The ink is barely dry."
+   ],
+   "nl": [
+    "Meneer Tench legt de opdracht op je tafel.",
+    "De inkt is nauwelijks droog."
+   ]
+  },
+  "prompt": {
+   "en": "Unfold the order",
+   "nl": "Vouw de opdracht open"
+  },
+  "done": {
+   "en": "Every death. By Wednesday.",
+   "nl": "Elke dode. Uiterlijk woensdag."
+  },
+  "text": {
+   "en": [
+    "Plot every death in the district,",
+    "and every grating, drain and privy."
+   ],
+   "nl": [
+    "Teken elke dode in de wijk in,",
+    "en elk rooster, elke afvoer en elk privaat."
+   ]
+  },
+  "sign": "B. Tench",
+  "addr": {
+   "en": "To the junior draughtsman. By Wednesday.",
+   "nl": "Aan de jongste tekenaar. Uiterlijk woensdag."
+  },
+  "addrNamed": {
+   "en": "To {n}, junior draughtsman. By Wednesday.",
+   "nl": "Aan {n}, jongste tekenaar. Uiterlijk woensdag."
+  },
+  "seal": {
+   "color": "black",
+   "mark": "S"
+  },
+  "x": null,
+  "y": null
+ },
+ "10": {
+  "type": "trace",
+  "lines": {
+   "en": [
+    "The old field’s edge runs under the houses now.",
+    "You walk it with your chain."
+   ],
+   "nl": [
+    "De rand van het oude veld loopt nu onder de huizen door.",
+    "Je loopt hem af met je ketting."
+   ]
+  },
+  "prompt": {
+   "en": "Trace the old field",
+   "nl": "Volg het oude veld"
+  },
+  "done": {
+   "en": "Three deaths inside. Hundreds outside.",
+   "nl": "Drie doden erbinnen. Honderden erbuiten."
+  },
+  "x": 27,
+  "y": 69.5,
+  "path": [
+   [
+    27,
+    69.5
+   ],
+   [
+    32,
+    67.5
+   ],
+   [
+    37,
+    65.5
+   ],
+   [
+    43,
+    62.5
+   ],
+   [
+    50,
+    60.5
+   ],
+   [
+    58,
+    59
+   ],
+   [
+    66,
+    57
+   ],
+   [
+    73,
+    55
+   ],
+   [
+    79,
+    52.5
+   ],
+   [
+    84,
+    49
+   ]
+  ]
+ },
+ "12": {
+  "type": "hold",
+  "lines": {
+   "en": [
+    "The stair is pitch dark.",
+    "The curate needs both hands."
+   ],
+   "nl": [
+    "De trap is pikdonker.",
+    "De hulppredikant heeft beide handen nodig."
+   ]
+  },
+  "prompt": {
+   "en": "Hold the lamp steady",
+   "nl": "Houd de lamp stil"
+  },
+  "done": {
+   "en": "He sits down beside them as if he had all night.",
+   "nl": "Hij gaat bij ze zitten alsof hij de hele nacht heeft."
+  },
+  "x": 47,
+  "y": 37
+ },
+ "15": {
+  "type": "trace",
+  "lines": {
+   "en": [
+    "Door after door down Broad Street.",
+    "A small black mark for every one."
+   ],
+   "nl": [
+    "Deur na deur, Broad Street af.",
+    "Een klein zwart streepje voor elke dode."
+   ]
+  },
+  "prompt": {
+   "en": "Walk the street door to door",
+   "nl": "Loop de straat af, deur voor deur"
+  },
+  "done": {
+   "en": "Thickest at the pump.",
+   "nl": "Het dichtst bij de pomp."
+  },
+  "x": 30,
+  "y": 58,
+  "path": [
+   [
+    30,
+    58
+   ],
+   [
+    36,
+    56
+   ],
+   [
+    42,
+    55
+   ],
+   [
+    48,
+    54
+   ],
+   [
+    54,
+    53
+   ],
+   [
+    60,
+    52
+   ],
+   [
+    66,
+    51
+   ],
+   [
+    72,
+    50
+   ],
+   [
+    78,
+    49
+   ],
+   [
+    84,
+    48
+   ],
+   [
+    89,
+    47
+   ]
+  ]
+ },
+ "22": {
+  "type": "turn",
+  "lines": {
+   "en": [
+    "The workhouse register is as thick as a Bible.",
+    "The master licks his thumb."
+   ],
+   "nl": [
+    "Het register van het werkhuis is zo dik als een bijbel.",
+    "De directeur likt aan zijn duim."
+   ]
+  },
+  "prompt": {
+   "en": "Turn the register’s pages",
+   "nl": "Sla het register om"
+  },
+  "done": {
+   "en": "535 names. Five crosses.",
+   "nl": "535 namen. Vijf kruisjes."
+  },
+  "x": 45,
+  "y": 40
+ },
+ "24": {
+  "type": "tap",
+  "lines": {
+   "en": [
+    "Two tubs by the door, for anyone thirsty.",
+    "In this heat, that was everyone."
+   ],
+   "nl": [
+    "Twee tonnen bij de deur, voor wie dorst heeft.",
+    "In deze hitte was dat iedereen."
+   ]
+  },
+  "prompt": {
+   "en": "Lift the lid of the tub",
+   "nl": "Til het deksel van de ton"
+  },
+  "done": {
+   "en": "Still full. Nobody drinks.",
+   "nl": "Nog vol. Niemand drinkt."
+  },
+  "x": 68,
+  "y": 49
+ },
+ "25": {
+  "type": "follow",
+  "lines": {
+   "en": [
+    "The cart climbs out of the smoke.",
+    "Its lantern swings toward a white house."
+   ],
+   "nl": [
+    "De kar klimt de rook uit.",
+    "Zijn lantaarn zwaait naar een wit huis."
+   ]
+  },
+  "prompt": {
+   "en": "Follow the cart",
+   "nl": "Volg de kar"
+  },
+  "done": {
+   "en": "He stops, out of habit, and does not get down.",
+   "nl": "Hij stopt uit gewoonte, en stapt niet af."
+  },
+  "seconds": 6,
+  "keep": {
+   "en": "Keep your finger on the cart’s lantern",
+   "nl": "Houd je vinger op de lantaarn van de kar"
+  },
+  "x": 48,
+  "y": 62,
+  "path": [
+   [
+    48,
+    62
+   ],
+   [
+    52,
+    60
+   ],
+   [
+    56,
+    58
+   ],
+   [
+    60,
+    56
+   ],
+   [
+    64,
+    54.5
+   ],
+   [
+    68,
+    53
+   ],
+   [
+    72,
+    51.5
+   ],
+   [
+    76,
+    50
+   ],
+   [
+    80,
+    48.5
+   ]
+  ],
+  "door": [
+   75,
+   40,
+   89,
+   52
+  ]
+ },
+ "34": {
+  "type": "hold",
+  "lines": {
+   "en": [
+    "The parish man hands you the handle.",
+    "His mate lines up the hammer on the pin."
+   ],
+   "nl": [
+    "De man van de parochie geeft jou de zwengel.",
+    "Zijn maat zet de hamer op de pen."
+   ]
+  },
+  "prompt": {
+   "en": "Hold the handle",
+   "nl": "Houd de zwengel vast"
+  },
+  "done": {
+   "en": "The pin comes out. The pump is quiet.",
+   "nl": "De pen is eruit. De pomp zwijgt."
+  },
+  "x": 54,
+  "y": 40
+ },
+ "37": {
+  "type": "turn",
+  "lines": {
+   "en": [
+    "He holds the bottle up to the last of the light.",
+    "The water looks perfectly clean."
+   ],
+   "nl": [
+    "Hij houdt de fles omhoog in het laatste licht.",
+    "Het water ziet er volkomen schoon uit."
+   ]
+  },
+  "prompt": {
+   "en": "Turn the bottle to the light",
+   "nl": "Draai de fles in het licht"
+  },
+  "done": {
+   "en": "Clean. Almost too clean.",
+   "nl": "Schoon. Bijna te schoon."
+  },
+  "x": 61,
+  "y": 49
+ },
+ "38": {
+  "type": "wipe",
+  "lines": {
+   "en": [
+    "Mud and old mortar between the two pits.",
+    "Mr York wants to see the brick."
+   ],
+   "nl": [
+    "Modder en oude specie tussen de twee putten.",
+    "Meneer York wil de steen zien."
+   ]
+  },
+  "prompt": {
+   "en": "Scrape the brickwork clean",
+   "nl": "Krab het metselwerk schoon"
+  },
+  "done": {
+   "en": "Soft as cake. Behind it, the dark of the well.",
+   "nl": "Zacht als cake. Daarachter het donker van de put."
+  },
+  "preset": "ash",
+  "x": null,
+  "y": null
+ }
+}
