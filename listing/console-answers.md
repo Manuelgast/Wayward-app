@@ -5,8 +5,8 @@ Status per section: SAVED = in Play Console now; WL5 = waits for Manuel's yes (b
 
 ## Store listing (SAVED)
 - Default language English (United Kingdom) en-GB; translation Dutch nl-NL.
-- en-GB: title `Wayward: Choose Your Path` · short `Illustrated adventure books where every choice turns the page. 75 endings.` · full = launch-4books/full-en.txt
-- nl-NL: title `Wayward: Kies je eigen pad` · short `Geïllustreerde avonturenboeken waarin jij bepaalt wat er gebeurt. 75 eindes.` · full = launch-4books/full-nl.txt
+- en-GB: title `Wayward: Choose Your Path` · short `Illustrated gamebooks: every choice turns the page. Find every ending.` · full = full-en.txt (22-12, goes live with 1.5.1; until then launch-4books/full-en.txt)
+- nl-NL: title `Wayward: Kies je eigen pad` · short `Geïllustreerde spelboeken: elke keuze is een bladzijde. Vind elk einde.` · full = full-nl.txt (22-12, goes live with 1.5.1; until then launch-4books/full-nl.txt)
 - Graphics (Manuel uploads, files in Documents\Wayward-store): icon 512 (graphics/store-icon-512 = outputs store/icon-512.png), feature graphic 1024x500,
   phone screenshots store/en/phone-2..7 now; phone-1 (library) and phone-8 (shop) after the T28 header fix.
 - Category Games > Adventure (SAVED). Contact email studio.wayward01@gmail.com (SAVED 09-10 20:20; "Save and publish" opens a second confirm dialog "Publish change on Google Play?" that must also be confirmed). No website, no phone.

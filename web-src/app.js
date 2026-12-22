@@ -348,9 +348,12 @@
     var hr = new Date().getHours();
     return t(hr < 5 ? 'libTitleNight' : hr < 18 ? 'libTitleDay' : 'libTitleEve');
   }
-  function renderShelf() {
-    var open = SHELF.filter(function (b) { return !b.soon; }).length;
+  function showShelfCount() { // 1.5.1: a book behind a lock is not open yet (books other than the first are unlocked since 1.2)
+    var open = SHELF.filter(function (b) { return !b.soon && !bookLocked(b.id); }).length;
     if ($('#shelfOpen')) $('#shelfOpen').textContent = t('shelfOpen', { n: open, t: SHELF.length });
+  }
+  function renderShelf() {
+    showShelfCount();
     $$('[data-bookid]').forEach(function (el) { el.hidden = !SHELF.some(function (b) { return b.id === el.getAttribute('data-bookid'); }); });
     $$('[data-bookid]').forEach(function (el) { el.classList.toggle('cur', el.getAttribute('data-bookid') === BK.id); el.setAttribute('aria-label', el.textContent.trim()); });
     shelfShow();
@@ -1810,6 +1813,7 @@
   function refreshLocks() {
     clearLockedStamps();
     $$('[data-bookid]').forEach(function (el) { el.classList.toggle('locked', bookLocked(el.getAttribute('data-bookid'))); });
+    showShelfCount();
     // just unlocked (locked a moment ago, open now) within its first two weeks: the first-printing stamp follows now
     var lkBK = !BK.seal && bookLocked(BK.id);
     if (WAS_LOCKED[BK.id] && !lkBK && checkFirstPrint()) setTimeout(function () { toast(t('fpToast'), 4200); }, reduceMotion ? 300 : 1200);
