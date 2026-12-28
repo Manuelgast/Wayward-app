@@ -203,6 +203,8 @@
   }
   function tierPrice(sku) { var m = /_(b|c)$/.exec(sku || ''), t = TIERS.filter(function (x) { return x.suffix === (m ? '_' + m[1] : ''); })[0]; return t ? t.price : PRICE.book; }
   function pBook(sku) { return STORE_PRICE[sku] || money(tierPrice(sku)); }
+  // 1.6: once the store has told us its books, a book it does not know has no buy button (it would do nothing). Without an answer from the store (offline) nothing changes.
+  function forSale(sku) { return !!STORE_PRICE[sku] || !Object.keys(STORE_PRICE).some(function (k) { return k.indexOf('book_') === 0; }); }
   function pMonth() { return STORE_PRICE.pass_monthly || money(PRICE.month); }
   function pLife() { return STORE_PRICE.pass_lifetime || money(PRICE.lifetime); }
   function priceFor(id) { return id === 'pass_monthly' ? tt('month', { p: pMonth() }) : id === 'pass_lifetime' ? pLife() : pBook(id); }
@@ -310,9 +312,9 @@
       else if (locked) right = '<button class="shop-buy" data-shop="unlock" data-id="' + b.id + '">' + E(tt('unlockBtn')) + '</button>';
       else if (s.done) right = '<span class="shop-tag">' + E(tt('bookDone').split(':')[0]) + '</span>';
       else if (passActive()) right = '<span class="shop-tag">' + E(tt('bookPassed')) + '</span>';
-      else right = '<button class="shop-buy' + (s.tier.suffix ? ' deal' : '') + '" data-shop="buy" data-id="' + s.sku + '">' + E(pBook(s.sku)) + '</button>';
+      else right = !forSale(s.sku) ? '' : '<button class="shop-buy' + (s.tier.suffix ? ' deal' : '') + '" data-shop="buy" data-id="' + s.sku + '">' + E(pBook(s.sku)) + '</button>';
       var sub = s.owned ? tt('bookOwned') : s.done ? tt('bookDone') : locked ? tt('bookLocked', { n: ent.adUnlock[b.id] || 0 }) : s.left > 0 ? tt('bookFree', { n: s.left, t: b.freeEndings || 4 }) : tt('bookFreeNone');
-      if (!s.owned && !s.done && !passActive() && !locked && s.tier.suffix) sub += ' · ' + tt('yourPrice', { n: s.found });
+      if (!s.owned && !s.done && !passActive() && !locked && s.tier.suffix && forSale(s.sku)) sub += ' · ' + tt('yourPrice', { n: s.found });
       h += '<div class="shop-row"><span class="shop-cover" style="background-image:url(' + (b.cover || '') + ')"></span><span class="shop-info"><b>' + E(bookTitle(b)) + '</b><span>' + E(sub) + '</span></span>' + right + '</div>';
     });
     h += '<p class="shop-small" style="margin:8px 2px 0">' + E(tt('priceNote', { p0: pBook('book_mountain'), p1: pBook('book_mountain_b'), p2: pBook('book_mountain_c') })) /* T28: the store's prices, so note and buttons agree (and the currency is right outside the euro) */ + '</p>';
@@ -377,7 +379,7 @@
     var g = document.createElement('div'); g.className = 'shop-gate'; g.id = 'shopGate'; g.setAttribute('role', 'dialog');
     g.innerHTML = '<h3>' + E(bookOut ? tt('gateBookTitle') : kind === 'endings' ? tt('gateEndTitle') : tt('gateTitle')) + '</h3><p>' + E(bookOut ? tt('gateBookBody') : tt('gateBody')) + '</p>' +
       (ent.adsToday < AD.max ? '<button class="btn-gold sm" data-g="ad">' + E(tt('gateAd')) + '</button><small>' + E(tt('adCount', { n: ent.adsToday })) + '</small>' : '<small>' + E(tt('adDone')) + '</small>') +
-      '<button class="btn-glass" data-g="buy">' + E(tt('gateBuy', { title: bookTitle(bk), p: pBook(bookState(bk).sku) })) + '</button>' +
+      (forSale(bookState(bk).sku) ? '<button class="btn-glass" data-g="buy">' + E(tt('gateBuy', { title: bookTitle(bk), p: pBook(bookState(bk).sku) })) + '</button>' : '') +
       '<button class="btn-glass" data-g="pass">' + E(tt('gatePass')) + '</button>' +
       '<button class="btn-ghost" data-g="later">' + E(tt('gateLater')) + '</button>';
     App.app.appendChild(g);
@@ -400,7 +402,7 @@
     g.innerHTML = '<span class="shop-lock">' + LOCK_SVG + '</span><h3>' + E(tt('unlockTitle', { title: bookTitle(bk) })) + '</h3><p>' + E(tt('unlockBody')) + '</p>' +
       '<button class="btn-gold sm" data-g="uad">' + E(tt('unlockAd', { n: n, t: UNLOCK.ads })) + '</button><span class="shop-adpips" aria-hidden="true">' + pips + '</span>' +
       (ent.keys > 0 ? '<button class="btn-gold sm" data-g="key">' + E(tt('unlockKey', { n: ent.keys })) + '</button>' : '') +
-      '<button class="btn-glass" data-g="buy">' + E(tt('gateBuy', { title: bookTitle(bk), p: pBook(s.sku) })) + '</button>' +
+      (forSale(s.sku) ? '<button class="btn-glass" data-g="buy">' + E(tt('gateBuy', { title: bookTitle(bk), p: pBook(s.sku) })) + '</button>' : '') +
       '<button class="btn-glass" data-g="pass">' + E(tt('gatePass')) + '</button>' +
       '<small>' + E(tt('unlockKeyNote')) + '</small>' +
       '<button class="btn-ghost" data-g="later">' + E(tt('unlockLater')) + '</button>';
