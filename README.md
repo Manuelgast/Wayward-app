@@ -15,5 +15,5 @@ Packaging of the Wayward web book (web-src/, copied from the prototype artifact)
 
 Local Android build (only as a fallback): `cd app && ./build.sh <versionCode> <versionName>` → dist/wayward-<name>-<code>.aab/.apk (signed with the upload key, which is not in this repo).
 
-- Tests: `cd app/www && python3 -m http.server 8768`, then `node test/flow.js`, `test/swipe.js`, `test/p22.js`, `test/feedback.js`. The tests that start their own server need nothing: `node test/smoke-4books.js`, `test/store-e2e.js`, `test/not-for-sale.js`, `test/update-1.2.js`, `test/header-fit.js`, `test/assets-walk.js`.
+- Tests: `cd app/www && python3 -m http.server 8768`, then `node test/flow.js`, `test/swipe.js`, `test/p22.js`, `test/feedback.js`. The tests that start their own server need nothing: `node test/smoke-4books.js`, `test/store-e2e.js`, `test/not-for-sale.js`, `test/update-1.2.js`, `test/header-fit.js`, `test/covers.js`, `test/assets-walk.js`.
 - Store texts and answers: listing/. Store images: graphics/ (capture-b2.js, mist-cap.js, extra-cap.js, frames-b2.py).
