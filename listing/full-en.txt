@@ -1,29 +1,37 @@
 Your mentor vanished inside a mountain. Her last words to you: don’t follow me.
 
-Wayward is an illustrated adventure book in which you decide what happens next. Every page ends with a choice, and every choice turns you to a different page. Some roads lead to glory. Others lead to the bottom of a well.
+Wayward is a library of illustrated gamebooks: interactive fiction you read like an old leather-bound book. Every page ends with a choice, and every choice turns you to a different page. Some roads lead to glory. Others lead to the bottom of a well.
 
-BOOK I · THE HOLLOW MOUNTAIN
-Follow the royal cartographer Edda Marlow to Mount Veyra, a mountain that appears on no map. Wander through a village where every lantern has the same dent, a hall with a lantern for every name, and a black river that returns everything it takes.
-• 49 pages and 19 different endings, two of them true endings
-• Made to be read more than once: every ending reveals a little more of the mountain
+SEVEN BOOKS, EACH WITH 18 OR 19 ENDINGS
+• Book I · The Hollow Mountain: follow a royal cartographer into a mountain that appears on no map.
+• Book II · The Drowned Lighthouse: every night at two, a lighthouse that sank a hundred years ago switches on beneath the sea.
+• Book III · Station Nine: cross the Iron Pass by train under a borrowed name. Every passenger is lying, you included.
+• Book IV · Ash & Orchid: map a black island that rose from the sea forty days ago, where one flower is worth a house.
+• Book V · The Mirage Road: forty camels, one sealed crate, and a compass that is lying to everyone.
+• Book VI · The Paper Sky: ten thousand crowns for the first crew to land on a mountain nobody has ever stood on.
+• Book VII · The King’s Atlas: two kingdoms, one wedding, one line of ink, and you are holding the pen.
+
+And three sealed letters: short stories you open by breaking the wax.
 
 A BOOK THAT COMES ALIVE
-• An old leather-bound book with pages you turn yourself, set inside moving, illustrated scenes
-• Mist that rolls off the page and drifts away around your fingers
-• Interactive moments: wipe a misted window, raise your lantern in the dark, draw a bridge across the void, pull the bell rope
-• Now and then the world stirs: water drips onto the page, eyes open in the dark
+• Turn the pages yourself, inside moving, illustrated scenes
+• Reach into the picture: wipe a misted window, raise your lantern in the dark, pull the bell rope
 • Timed choices: hesitate too long and the fog chooses for you
 • Music and recorded sound for every place you visit, and text that appears at reading pace
 
 SECRETS IN THE MARGINS
-• 12 hidden relics tucked into the text and the scenery, each with its own piece of lore
+• Hidden relics in the text and the scenery, each with its own piece of lore
+• Secret choices that only appear once you know enough
 • A map of every path you have taken, and the ones still in the fog
 • Keep a finger between the pages and go back to any choice
 
+HOW READING WORKS
+• Book I is open from the start, with 8 free endings.
+• Every other book begins with a few sample pages. Unlock it with a book key from your daily chest, with three optional ads, or by buying the book; then 4 of its endings are free.
+• Each day you can read two new endings or six new pages for free. Want more at once? Watch an optional ad, buy a single book, or take the Wayward Pass for every book, monthly or for life.
+• Rereading is always free, and a book is yours once you have found all its endings.
+
 READ YOUR WAY
+• No account needed, and reading works offline
 • English and Dutch, switch whenever you like
 • Adjustable text speed, music and sound effects
-• Reading works completely offline, no account needed
-• Every book starts with free endings, and new pages open up every day. Want more at once? Watch a short optional ad, buy the book, or take the Wayward Pass for every book.
-
-Book II, The Drowned Lighthouse, is already on the shelf. Station Nine and Ash & Orchid follow soon.
