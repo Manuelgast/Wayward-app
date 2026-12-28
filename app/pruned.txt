@@ -22,16 +22,19 @@ img/engine-sm.webp
 img/flats-sm.webp
 img/heart-sm.webp
 img/heartedda-sm.webp
+img/hospital-sm.webp
 img/lake-sm.webp
 img/lamproomstorm-sm.webp
 img/lanternhall-sm.webp
 img/lastmorning-sm.webp
 img/maze-sm.webp
 img/morningplain-sm.webp
+img/nightcry-sm.webp
 img/ninthplatform-sm.webp
 img/oasis-sm.webp
 img/observation-sm.webp
 img/pass-sm.webp
+img/pestfield-sm.webp
 img/procession-sm.webp
 img/redwind-sm.webp
 img/returnspecimen-sm.webp
@@ -49,6 +52,9 @@ img/s03cover-sm.webp
 img/s03home-sm.webp
 img/s03valley-sm.webp
 img/s03wall-sm.webp
+img/s09cover-sm.webp
+img/s09deck-sm.webp
+img/s09harbour-sm.webp
 img/scriptoriumfire-sm.webp
 img/sleeper-sm.webp
 img/stair-sm.webp
@@ -61,4 +67,5 @@ img/storm.webp
 img/sunken-sm.webp
 img/sunrise-sm.webp
 img/tentburied-sm.webp
+img/vestry-sm.webp
 img/wreck-sm.webp

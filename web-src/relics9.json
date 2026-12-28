@@ -1,0 +1,336 @@
+{
+ "tiers": [
+  {
+   "count": 4,
+   "id": "soot",
+   "name": {
+    "en": "Soot and Water",
+    "nl": "Roet en water"
+   },
+   "desc": {
+    "en": "The page edges go sooty, with one thin blue line of water running through them.",
+    "nl": "De randen van de bladzijden worden roetzwart, met één dunne blauwe lijn water erdoorheen."
+   }
+  },
+  {
+   "count": 8,
+   "id": "barmap",
+   "name": {
+    "en": "The Map of Black Bars",
+    "nl": "De kaart met zwarte streepjes"
+   },
+   "desc": {
+    "en": "Your path map marks the pages you have not found yet with small black bars.",
+    "nl": "Je padenkaart geeft de bladzijden die je nog niet vond aan met kleine zwarte streepjes."
+   }
+  },
+  {
+   "count": 12,
+   "id": "page0",
+   "name": {
+    "en": "Page 0 · The Corner Today",
+    "nl": "Bladzijde 0 · De hoek vandaag"
+   },
+   "desc": {
+    "en": "A page from long after the book ends opens at last.",
+    "nl": "Eindelijk gaat een bladzijde open van lang na het eind van het boek."
+   }
+  }
+ ],
+ "relics": [
+  {
+   "id": "sherbet",
+   "page": 1,
+   "where": "text",
+   "icon": "star",
+   "name": {
+    "en": "Broad Street Sherbet",
+    "nl": "Sherbet uit Broad Street"
+   },
+   "riddle": {
+    "en": "The best water in the parish, sold by the glass with a spoon of fizz.",
+    "nl": "Het beste water van de parochie, per glas verkocht met een lepeltje bruis."
+   },
+   "lore": {
+    "en": "Soho’s shops sold water from the Broad Street pump as ‘sherbet’, stirred with a little effervescing powder. People walked past nearer pumps to fetch from this one, because they preferred its water. In September 1854 that was exactly the problem. (Documented by John Snow, 1855.)",
+    "nl": "De winkels in Soho verkochten water uit de pomp in Broad Street als ‘sherbet’, met een beetje bruispoeder erdoor. Mensen liepen langs dichterbij gelegen pompen om juist hier te halen, omdat ze dit water lekkerder vonden. In september 1854 was dat precies het probleem. (Vastgelegd door John Snow, 1855.)"
+   },
+   "rarity": "common",
+   "find": 100.0
+  },
+  {
+   "id": "porter",
+   "page": 3,
+   "where": "text",
+   "icon": "moon",
+   "name": {
+    "en": "A Pint of Porter",
+    "nl": "Een pint porter"
+   },
+   "riddle": {
+    "en": "Seventy men who never touched the water, and lived to brag about it.",
+    "nl": "Zeventig man die het water nooit aanraakten, en het konden navertellen."
+   },
+   "lore": {
+    "en": "The Lion Brewery in Broad Street employed more than seventy men. They had a daily allowance of malt liquor and their own deep well, and the proprietor, Mr Huggins, believed they never drank from the pump. Not one of them had a severe attack. (Snow, 1855.) Dan Mulvey is invented; the beer is not.",
+    "nl": "De Leeuwenbrouwerij in Broad Street had meer dan zeventig man in dienst. Ze kregen elke dag moutbier en hadden een eigen diepe put, en de eigenaar, meneer Huggins, dacht dat ze nooit van de pomp dronken. Niet één van hen werd ernstig ziek. (Snow, 1855.) Dan Mulvey is verzonnen; het bier niet."
+   },
+   "rarity": "common",
+   "find": 32.5
+  },
+  {
+   "id": "pestfield",
+   "page": 4,
+   "where": "text",
+   "icon": "map",
+   "name": {
+    "en": "The Pest Field",
+    "nl": "Het Pestveld"
+   },
+   "riddle": {
+    "en": "Everybody’s favourite ghost, buried for two hundred years.",
+    "nl": "Ieders favoriete spook, al tweehonderd jaar begraven."
+   },
+   "lore": {
+    "en": "Part of Soho, around Marshall Street, was built over the old Pest Field, where plague dead were buried in 1665–66. When cholera struck, many blamed new sewer works for disturbing the old pit. The chairman of the Commission of Sewers said there had been three deaths inside the old field and that the disease was ‘totally unconnected with the plague field’. (The Times, 27 September 1854.)",
+    "nl": "Een deel van Soho, rond Marshall Street, werd gebouwd op het oude Pestveld, waar in 1665–66 pestdoden werden begraven. Toen de cholera toesloeg, gaven velen de schuld aan nieuwe riolering die de oude kuil zou hebben verstoord. De voorzitter van de Rioolcommissie zei dat er drie doden binnen het oude veld waren gevallen en dat de ziekte ‘totaal niets met het pestveld te maken had’. (The Times, 27 september 1854.)"
+   },
+   "rarity": "common",
+   "find": 34.3
+  },
+  {
+   "id": "order",
+   "page": 7,
+   "where": "text",
+   "icon": "quill",
+   "name": {
+    "en": "The Commission’s Order",
+    "nl": "De opdracht van de Commissie"
+   },
+   "riddle": {
+    "en": "Every death, every grating, by Wednesday. Facts are our friends.",
+    "nl": "Elke dode, elk rooster, uiterlijk woensdag. Feiten zijn onze vrienden."
+   },
+   "lore": {
+    "en": "The Metropolitan Commission of Sewers did investigate the outbreak, and its engineer reported the sewers clean. Its chairman blamed ‘the filthy and undrained state of the houses’: bad air, rising from poverty. Mr Tench and his order are invented. The conclusion is real, and so is how wrong it was.",
+    "nl": "De Rioolcommissie van Londen deed echt onderzoek naar de uitbraak, en haar ingenieur meldde dat de riolen schoon waren. De voorzitter gaf de schuld aan ‘de vuile en ongedraineerde staat van de huizen’: kwade lucht die uit armoede opsteeg. Meneer Tench en zijn opdracht zijn verzonnen. De conclusie is echt, en hoe fout die was ook."
+   },
+   "rarity": "common",
+   "find": 41.4
+  },
+  {
+   "id": "register",
+   "page": 22,
+   "where": "text",
+   "icon": "window",
+   "name": {
+    "en": "The Workhouse Register",
+    "nl": "Het register van het werkhuis"
+   },
+   "riddle": {
+    "en": "Five hundred and thirty-five of the poorest people in London, and five crosses.",
+    "nl": "Vijfhonderdvijfendertig van de armste mensen van Londen, en vijf kruisjes."
+   },
+   "lore": {
+    "en": "The St James’s workhouse in Poland Street stood in the middle of the outbreak. Of its 535 inmates, five died of cholera. If it had suffered like the streets around it, Snow reckoned, more than a hundred would have died. The workhouse had its own pump-well and never sent to Broad Street. (Snow, 1855.)",
+    "nl": "Het werkhuis van St James in Poland Street stond midden in de uitbraak. Van de 535 bewoners stierven er vijf aan cholera. Was het net zo getroffen als de straten eromheen, rekende Snow uit, dan waren er meer dan honderd gestorven. Het werkhuis had een eigen pompput en haalde nooit water uit Broad Street. (Snow, 1855.)"
+   },
+   "rarity": "rare",
+   "find": 3.8
+  },
+  {
+   "id": "tub",
+   "page": 24,
+   "where": "text",
+   "icon": "chisel",
+   "name": {
+    "en": "The Water Tub",
+    "nl": "De waterton"
+   },
+   "riddle": {
+    "en": "Two tubs by the door, kept full for anyone thirsty.",
+    "nl": "Twee tonnen bij de deur, altijd vol voor wie dorst had."
+   },
+   "lore": {
+    "en": "At the percussion-cap works at No. 37 Broad Street, about two hundred people worked, and two tubs of pump water stood ready for them to drink. Eighteen of the workpeople died of cholera, sixteen men and two women, each at their own home. (Snow, 1855.)",
+    "nl": "In de slaghoedjesfabriek op Broad Street nr. 37 werkten zo’n tweehonderd mensen, en voor hen stonden twee tonnen pompwater klaar. Achttien van hen stierven aan cholera, zestien mannen en twee vrouwen, elk in hun eigen huis. (Snow, 1855.)"
+   },
+   "rarity": "rare",
+   "find": 3.8
+  },
+  {
+   "id": "bottle",
+   "page": 25,
+   "where": "text",
+   "icon": "lantern",
+   "name": {
+    "en": "The Stone Bottle",
+    "nl": "De stenen kruik"
+   },
+   "riddle": {
+    "en": "Sent up the hill every day, because she liked the taste.",
+    "nl": "Elke dag de heuvel op gebracht, omdat ze de smaak lekker vond."
+   },
+   "lore": {
+    "en": "A widow in West End, Hampstead, had not set foot in Broad Street for months. She simply preferred its water, and a cart brought her a large bottle of it every day. She drank it on 31 August and 1 September and died on 2 September; a niece who visited and drank it died at home in Islington. Snow called it perhaps the most conclusive of all. (Snow, 1855.)",
+    "nl": "Een weduwe in West End, Hampstead, was al maanden niet in Broad Street geweest. Ze vond het water gewoon lekkerder, en een kar bracht haar er elke dag een grote kruik van. Ze dronk het op 31 augustus en 1 september en stierf op 2 september; een nicht die op bezoek kwam en ervan dronk, stierf thuis in Islington. (Snow, 1855.)"
+   },
+   "rarity": "rare",
+   "find": 4.6
+  },
+  {
+   "id": "lamp",
+   "page": 12,
+   "where": "text",
+   "icon": "lantern",
+   "name": {
+    "en": "The Curate’s Lamp",
+    "nl": "De lamp van de hulppredikant"
+   },
+   "riddle": {
+    "en": "It went up every dark stair in the parish, four times a day.",
+    "nl": "Hij ging elke donkere trap van de parochie op, vier keer per dag."
+   },
+   "lore": {
+    "en": "Henry Whitehead, curate of St Luke’s, Berwick Street, was not yet thirty in 1854 and spent the outbreak nursing and comforting the sick. He believed in bad air. When he later set out to disprove Snow, he did it so thoroughly that he proved him right instead. (E. Chave, Medical History, 1958.)",
+    "nl": "Henry Whitehead, hulppredikant van St Luke’s in Berwick Street, was in 1854 nog geen dertig en bracht de uitbraak door met het verplegen en troosten van zieken. Hij geloofde in kwade lucht. Toen hij later Snow wilde weerleggen, deed hij dat zo grondig dat hij hem juist gelijk gaf. (E. Chave, Medical History, 1958.)"
+   },
+   "rarity": "common",
+   "find": 15.4
+  },
+  {
+   "id": "flocculent",
+   "page": 37,
+   "where": "text",
+   "icon": "eye",
+   "name": {
+    "en": "Flocculent",
+    "nl": "Vlokkig"
+   },
+   "riddle": {
+    "en": "Clean to the eye, until you looked closer.",
+    "nl": "Schoon voor het oog, tot je beter keek."
+   },
+   "lore": {
+    "en": "On the evening of 3 September Snow examined water from the Broad Street pump. It looked so clean that he hesitated. Over the next two days he looked again and saw it vary, with ‘small white, flocculent particles’. He could not see what caused cholera; nobody in London could yet. He followed the people instead. (Snow, 1855.)",
+    "nl": "Op de avond van 3 september onderzocht Snow water uit de pomp in Broad Street. Het zag er zo schoon uit dat hij aarzelde. In de twee dagen daarna keek hij opnieuw en zag hij het wisselen, met ‘kleine witte, vlokkige deeltjes’. Wat cholera veroorzaakte kon hij niet zien; niemand in Londen kon dat nog. Dus volgde hij de mensen. (Snow, 1855.)"
+   },
+   "rarity": "common",
+   "find": 15.4
+  },
+  {
+   "id": "weeklyreturn",
+   "page": 13,
+   "where": "text",
+   "icon": "quill",
+   "name": {
+    "en": "The Weekly Return",
+    "nl": "De weeklijst"
+   },
+   "riddle": {
+    "en": "Name, age, address, cause, in a clerk’s best copperplate.",
+    "nl": "Naam, leeftijd, adres, oorzaak, in het mooiste klerkenschrift."
+   },
+   "lore": {
+    "en": "Snow asked the General Register Office for the list of cholera deaths in the week ending 2 September, and went through the 83 deaths registered in the last three days of that week, house by house, asking where each family got its water. That you walked to Somerset House with him is invented.",
+    "nl": "Snow vroeg het Bureau van de Burgerlijke Stand om de lijst van choleradoden in de week tot en met 2 september, en ging de 83 sterfgevallen uit de laatste drie dagen van die week langs, huis voor huis, met de vraag waar elk gezin zijn water haalde. Dat jij met hem naar Somerset House liep, is verzonnen."
+   },
+   "rarity": "silver",
+   "find": 1.8
+  },
+  {
+   "id": "ninecustomers",
+   "page": 23,
+   "where": "text",
+   "icon": "bell",
+   "name": {
+    "en": "Nine Customers",
+    "nl": "Negen klanten"
+   },
+   "riddle": {
+    "en": "She counted them on her fingers, and had to start again.",
+    "nl": "Ze telde ze op haar vingers, en moest opnieuw beginnen."
+   },
+   "lore": {
+    "en": "On 6 September the keeper of a coffee shop near the pump, which served pump water with dinners, told Snow she already knew of nine of her customers who had died. (Snow, 1855.) Her name is not recorded, and her later sherbet business is entirely invented.",
+    "nl": "Op 6 september vertelde de uitbaatster van een koffiehuis bij de pomp, waar bij het middageten pompwater werd geschonken, aan Snow dat ze al van negen klanten wist die waren gestorven. (Snow, 1855.) Haar naam is niet bewaard gebleven, en haar latere sherbethandel is helemaal verzonnen."
+   },
+   "rarity": "rare",
+   "find": 3.0
+  },
+  {
+   "id": "dotmap",
+   "page": 15,
+   "where": "text",
+   "icon": "map",
+   "name": {
+    "en": "The Map of Black Bars",
+    "nl": "De kaart met zwarte streepjes"
+   },
+   "riddle": {
+    "en": "No theory, no air, no opinions. Only where people died.",
+    "nl": "Geen theorie, geen lucht, geen meningen. Alleen waar mensen stierven."
+   },
+   "lore": {
+    "en": "Snow’s map, printed in 1855, marks each death with a small black bar at its house, and every pump in the district. The bars pile up around Broad Street. It is now one of the most famous maps in the history of science. Your map in this book is invented; his is real, and you can look it up.",
+    "nl": "Snows kaart, gedrukt in 1855, geeft elke dode aan met een klein zwart streepje bij het huis, en elke pomp in de wijk. De streepjes stapelen zich op rond Broad Street. Het is nu een van de beroemdste kaarten uit de geschiedenis van de wetenschap. Jouw kaart in dit boek is verzonnen; de zijne is echt, en je kunt hem opzoeken."
+   },
+   "rarity": "common",
+   "find": 23.4
+  },
+  {
+   "id": "twofeet",
+   "page": 38,
+   "where": "text",
+   "icon": "compass",
+   "name": {
+    "en": "Two Feet Eight Inches",
+    "nl": "Twee voet acht duim"
+   },
+   "riddle": {
+    "en": "The distance between a baby’s illness and the best water in the parish.",
+    "nl": "De afstand tussen een ziek baby’tje en het beste water van de parochie."
+   },
+   "lore": {
+    "en": "In April 1855 a surveyor opened the ground in front of 40 Broad Street. He found the house drain and the cesspool beside it decayed, with only 2 feet 8 inches between the drain and the brickwork of the pump well, and was sure of ‘constant percolation’ into the well. A five-month-old girl in that house had fallen ill on 28 August, just before the outbreak; Whitehead came to see her as its likely source. (York’s report to the Cholera Inquiry Committee, 1855.)",
+    "nl": "In april 1855 maakte een landmeter de grond voor Broad Street nr. 40 open. Hij vond de huisafvoer en de beerput ernaast vergaan, met maar 2 voet 8 duim tussen de afvoer en het metselwerk van de pompput, en was zeker van ‘voortdurende doorsijpeling’ naar de put. Een meisje van vijf maanden in dat huis was op 28 augustus ziek geworden, vlak voor de uitbraak; Whitehead ging haar zien als de waarschijnlijke bron. (Rapport van York aan de Onderzoekscommissie Cholera, 1855.)"
+   },
+   "rarity": "silver",
+   "find": 0.1
+  },
+  {
+   "id": "handle",
+   "page": 34,
+   "where": "text",
+   "icon": "chisel",
+   "name": {
+    "en": "The Handle",
+    "nl": "De zwengel"
+   },
+   "riddle": {
+    "en": "The most famous piece of ironmongery in London, locked in a chest.",
+    "nl": "Het beroemdste stuk ijzerwaren van Londen, opgesloten in een kist."
+   },
+   "lore": {
+    "en": "On Thursday 7 September 1854 Snow put his evidence to the Guardians of St James’s parish, and the next day the pump handle was removed. The outbreak was already falling. But on that same day the father at No. 40 fell ill. Whitehead later argued that his illness went into the same leaking cesspool, and that the missing handle probably prevented a second outbreak. (Snow, 1855; Whitehead, 1867.) The three brass wheels are invented.",
+    "nl": "Op donderdag 7 september 1854 legde Snow zijn bewijs voor aan het Armbestuur van St James, en de volgende dag werd de zwengel verwijderd. De uitbraak nam al af. Maar diezelfde dag werd de vader op nummer 40 ziek. Whitehead betoogde later dat zijn ziekte in dezelfde lekkende beerput belandde, en dat de verdwenen zwengel waarschijnlijk een tweede uitbraak voorkwam. (Snow, 1855; Whitehead, 1867.) De drie koperen wieltjes zijn verzonnen."
+   },
+   "rarity": "gold",
+   "find": 1.9
+  }
+ ],
+ "secret": {
+  "title": {
+   "en": "Page 0 · The Corner Today",
+   "nl": "Bladzijde 0 · De hoek vandaag"
+  },
+  "label": {
+   "en": "A page from much later",
+   "nl": "Een bladzijde van veel later"
+  },
+  "text": {
+   "en": "Broad Street is called Broadwick Street now. The pump is gone; a pink granite kerbstone marks the place where it stood, and a replica, with no handle, stands nearby. On the corner is a pub. In 1954, a hundred years after the handle came off, it was renamed the John Snow, after a doctor who campaigned for temperance. The history in this book is real. Only your story was made up. Go and stand there, if you like. The water is safe now.",
+   "nl": "Broad Street heet nu Broadwick Street. De pomp is weg; een roze granieten stoeprand markeert de plek waar hij stond, en vlakbij staat een replica, zonder zwengel. Op de hoek zit een kroeg. In 1954, honderd jaar nadat de zwengel eraf ging, werd hij omgedoopt tot de John Snow, naar een dokter die campagne voerde tegen drankgebruik. De geschiedenis in dit boek is echt. Alleen jouw verhaal was verzonnen. Ga er gerust eens staan. Het water is nu veilig."
+  }
+ }
+}

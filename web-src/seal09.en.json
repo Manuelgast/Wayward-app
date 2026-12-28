@@ -1,0 +1,338 @@
+{
+ "id": "seal-09",
+ "title": "Thirty Men Running",
+ "series": "The True Histories · Sealed Story",
+ "imprint": "A True History",
+ "tagline": "Stockholm, 1628. Thirty men ran across the king’s new warship, and stopped. She sailed anyway.",
+ "start": 1,
+ "scenes": {
+  "s09cover": {
+   "title": "Vasa at the quay below the palace, 1628",
+   "focus": "50% 55%"
+  },
+  "s09deck": {
+   "title": "Thirty men running across the upper deck",
+   "focus": "50% 55%"
+  },
+  "s09harbour": {
+   "title": "Stockholm harbour at Tegelviken, the second gust",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "July 1628 · The Navy Yard",
+   "scene": "s09cover",
+   "tag": "Stockholm. Ship: Vasa. Paint: wet.",
+   "text": [
+    "She lies at the quay below the palace, newly gilded, the biggest thing in Stockholm: two decks of guns, carved lions with their tongues out, a stern so crowded with painted kings and sea-gods it looks like a fairground that has learned to float. You fitted her lower gunport lids yourself, at the navy yard, and you are prouder of them than of anything in your life.",
+    "The king is away in Prussia, winning a war, and wants his ship. This morning Captain Söfring Hansson needs thirty men to run back and forth across her upper deck, all together, while Vice Admiral Fleming watches from the quay. A test, he says, to see how she rolls. He looks as if he would rather not know."
+   ],
+   "choices": [
+    {
+     "text": "If you join the thirty runners,",
+     "short": "Run with the thirty",
+     "to": 2
+    },
+    {
+     "text": "If you watch from the quay with the Vice Admiral,",
+     "short": "Watch from the quay",
+     "to": 3
+    },
+    {
+     "text": "If you stay at your bench; the king himself approved her measurements,",
+     "short": "Stay at your bench",
+     "to": 4,
+     "looks": "safe"
+    }
+   ],
+   "fact": {
+    "t": "Vasa was designed by the Dutch master shipwright Henrik Hybertsson, who fell ill and died before she was finished. Another Dutch shipwright, Hein Jacobsson, completed her at the Stockholm navy yard.",
+    "src": "Vasa Museum, ‘Timeline’"
+   },
+   "nr": 1
+  },
+  "2": {
+   "chapter": "The Upper Deck · Thirty Men Running",
+   "scene": "s09deck",
+   "tag": "Upper deck. Runners: thirty. Runs: three.",
+   "text": [
+    "Thirty of you line up along the starboard rail, and at the captain’s shout you run, all together, boots thundering, to the port rail. The deck tilts under you like a table someone has leaned on. You run back. It tilts further, and comes back slower. Once more, and the whole ship leans so far that the men at the rail grab for it and the quay goes quiet, and someone calls a halt. Enough.",
+    "Nobody cheers. On the quay the ship’s master, Jöran Matsson, is standing near the Vice Admiral, and you hear Fleming say, to no one, “If only His Majesty were at home!” Then everyone goes back to work, as if nothing has been decided, because nothing has."
+   ],
+   "choices": [
+    {
+     "text": "If you go and tell the shipbuilder what you felt under your feet,",
+     "short": "Tell the shipbuilder",
+     "to": 5
+    },
+    {
+     "text": "If you keep quiet, like everyone else on the quay,",
+     "short": "Keep quiet",
+     "to": 6
+    }
+   ],
+   "fact": {
+    "t": "Before Vasa sailed, thirty men ran back and forth across her upper deck to test her stability. She heeled one plank, then two, then three, and the test was stopped. The ship’s master later testified he heard Vice Admiral Klas Fleming say, ‘If only His Majesty were at home!’",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 12
+  },
+  "3": {
+   "chapter": "The Quay · Watching",
+   "scene": "s09cover",
+   "tag": "Quay. Masts: swinging. Mouths: shut.",
+   "text": [
+    "From the quay you see it better than the runners can. Thirty men run to one side and the tall masts swing across the sky like the hands of a clock gone mad. They run back and the masts swing back, slower, and a little less far each time, as if the ship were tired of getting up. On the next run the Vice Admiral takes a step forward without meaning to.",
+    "Everybody saw it. The master, the captain, the carpenters, the boys who sweep up the shavings. Not one of them says anything out loud, because there is nothing to say that does not end with the word king."
+   ],
+   "choices": [
+    {
+     "text": "If you go and tell the shipbuilder what you saw,",
+     "short": "Tell the shipbuilder",
+     "to": 5
+    },
+    {
+     "text": "If you go back to work like everybody else,",
+     "short": "Go back to work",
+     "to": 6
+    }
+   ],
+   "nr": 8
+  },
+  "4": {
+   "chapter": "The Bench · Oak Shavings",
+   "scene": "s09cover",
+   "tag": "Navy yard. Bench: yours. Rumour: loud.",
+   "text": [
+    "You stay at your bench and plane oak, because the king approved her measurements himself, and who are you to doubt a king who is winning a war. By noon the whole yard is whispering anyway. She rolled. She rolled like a barrel. They stopped after three runs. The whisper goes round the yard twice and comes back to you each time a little worse.",
+    "Your gunport lids hang on her lower deck, the ones nearest the water. You made them fit like a cupboard door. It occurs to you, for the first time, that a cupboard door is only any use when it is shut."
+   ],
+   "choices": [
+    {
+     "text": "If you go to the shipbuilder and ask him straight out,",
+     "short": "Ask the shipbuilder",
+     "to": 5
+    },
+    {
+     "text": "If you put it out of your mind; she sails in August,",
+     "short": "Put it out of your mind",
+     "to": 6
+    }
+   ],
+   "nr": 2
+  },
+  "5": {
+   "chapter": "The Shipbuilder · Master Henrik’s Design",
+   "scene": "s09cover",
+   "tag": "Drawing loft. Design: approved. Builder: tired.",
+   "text": [
+    "Hein Jacobsson hears you out in the drawing loft, among the moulds. He is not angry. He is tired. He built her to Master Henrik’s design, he says, and the king approved it. He even made her a little broader than the plan, as much as he dared. Master Henrik is dead, God rest him, and cannot be asked. The king is in Prussia and cannot be argued with.",
+    "“She is the king’s ship,” he says, “and she sails when the king says.” Then he goes back to his moulds, and you go down the loft stairs thinking about Brita the gunner’s wife, who is taking her two small ones on the maiden voyage as far as Vaxholm, in their best clothes."
+   ],
+   "choices": [
+    {
+     "text": "If you sail in her on the maiden voyage, as your work requires,",
+     "short": "Sail on the maiden voyage",
+     "to": 6
+    },
+    {
+     "text": "If you refuse to set foot aboard her,",
+     "short": "Refuse to sail",
+     "to": 12
+    }
+   ],
+   "fact": {
+    "t": "At the inquest, Hein Jacobsson said Vasa was built to Master Henrik’s design, which the king had approved, and that he had made her about 40 centimetres broader.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 4
+  },
+  "6": {
+   "chapter": "Sunday 10 August 1628 · Under the Palace",
+   "scene": "s09cover",
+   "tag": "Sunday. Wind: light, south. Gunports: open.",
+   "text": [
+    "The whole of Stockholm has come down to the water in its Sunday clothes, and foreign envoys are on the quay with their hats off. There are families aboard: crew are allowed to bring wives and children as far as Vaxholm; the soldiers will join her later, at Älvsnabben. Brita, a gunner’s wife, has her two small ones with her, Elin and Nils, in their best, and has made them promise not to touch the guns.",
+    "The ship is warped along the waterfront on ropes, slowly, to the south of the city. The lower gunports stand open, your lids hooked up against the hull. Then she is free, the guns fire a salute, the smoke blows back over the decks, and four of her ten sails fill."
+   ],
+   "choices": [
+    {
+     "text": "If you go below to the lower gundeck, to see to your gunport lids,",
+     "short": "Go below to the gunports",
+     "to": 8
+    },
+    {
+     "text": "If you stay on the upper deck, near Brita and the children,",
+     "short": "Stay with Brita’s children",
+     "to": 7
+    }
+   ],
+   "fact": {
+    "t": "On Sunday 10 August 1628 Vasa set off on her maiden voyage with her lower gunports open, and fired a salute as she left the quay. Crew had been allowed to bring families and guests as far as Vaxholm; the 300 soldiers were not yet aboard.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 7
+  },
+  "7": {
+   "chapter": "Tegelviken · The First Gust",
+   "scene": "s09harbour",
+   "tag": "Gust: one. Heel: slow to recover.",
+   "text": [
+    "Under the bluffs of Södermalm the wind is barely enough to fill the sails. Then, at the gap by Tegelviken, a small gust finds her. She leans, a long way, and comes back up, slowly, like a woman getting up from a low chair. Brita laughs, uncertainly. Elin is holding your sleeve.",
+    "The second gust is not small. The deck tips away under your feet and keeps tipping, and from below, through the open gunports, you hear a sound you have never heard a ship make: the sea coming in like a crowd through a door. The masts are leaning out over the water. The rigging is right there, above you, a ladder into the sky."
+   ],
+   "choices": [
+    {
+     "text": "If you put the children into the shrouds and climb after them,",
+     "short": "Climb with the children",
+     "to": 11
+    },
+    {
+     "text": "If you jump and swim for the shore of Beckholmen,",
+     "short": "Jump and swim",
+     "to": 10
+    }
+   ],
+   "moment": {
+    "line": "The deck is tipping. Elin is holding your sleeve.",
+    "seconds": 9,
+    "default": 10,
+    "head": "Choose before she goes over",
+    "sub": "Wait, and the sea chooses for you.",
+    "defaultLabel": "THE SEA’S CHOICE",
+    "timeout": "The ship is going over…"
+   },
+   "fact": {
+    "t": "Vasa sank after about 1,300 metres, in full view of Stockholm. A first gust heeled her and she recovered slowly; a stronger one pushed her far over, and water poured in through the open lower gunports. She settled 32 metres down, with her masts still above the surface.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 9
+  },
+  "8": {
+   "chapter": "The Lower Gundeck · Your Lids",
+   "scene": "s09deck",
+   "tag": "Lower gundeck. Ports: open. Water: coming.",
+   "text": [
+    "You are halfway down the ladder when the second gust comes, and the deck below you turns into a hillside. Every gunport on the low side is underwater, and the sea is pouring through them, green and white and enormous, through the very openings you made the lids for. Somewhere above, the captain is shouting for the ports to be shut.",
+    "Your lids are right there, hooked up against the hull. Your hands know exactly how they swing. The ladder behind you is still there too, and above it, a square of sky."
+   ],
+   "choices": [
+    {
+     "text": "If you wade to the nearest port and swing your lid shut,",
+     "short": "Shut the gunport",
+     "to": 9
+    },
+    {
+     "text": "If you climb back up toward the sky,",
+     "short": "Climb back up",
+     "to": 10
+    }
+   ],
+   "nr": 10
+  },
+  "9": {
+   "chapter": "An ending",
+   "scene": "s09deck",
+   "tag": "Lid: shut. Too late.",
+   "text": [
+    "You get one lid shut. It fits like a cupboard door, exactly as you made it, and for a moment you feel the old pride. Then the ship lies down on her side, slowly, almost politely, and all the other ports are underwater at once.",
+    "The water is very cold and very green, and then it is very quiet.",
+    "~ Of everyone aboard, about thirty did not come up. Most of them were below decks, inside the ship. Three hundred and thirty-three years later, the ship came up again."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "The Lower Gundeck",
+    "kind": "bad",
+    "epilogue": "Your lid fitted perfectly. It was the only one shut.",
+    "hint": "A good lid is no use once the sea is already in. Get people into the air."
+   },
+   "nr": 5
+  },
+  "10": {
+   "chapter": "An ending",
+   "scene": "s09harbour",
+   "tag": "Swum: 120 metres. Inquest: nobody to blame.",
+   "text": [
+    "You go over the side and swim, with your Sunday coat dragging at you, the hundred and twenty metres to the shore of Beckholmen, and crawl out onto the stones and turn round. The masts are standing straight up out of the harbour, and people are clinging to them like washing, and small boats are rowing out from every quay.",
+    "The captain is locked up before his clothes are dry, and swears the crew were sober and the guns lashed. In September there is an inquest at the castle: the builder points to the dead designer, and the master tells them about the thirty men running. Nobody asks you. Nobody is blamed. Everyone questioned is, in time, promoted.",
+    "~ You go back to the yard and build another ship. You make her lids exactly the same. You never stop thinking about the run you saw, and the word nobody said."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "Nobody to Blame",
+    "kind": "silver",
+    "epilogue": "You swam ashore with the truth, and nobody asked you for it.",
+    "hint": "The masts stayed above the water. Somebody could have been up there."
+   },
+   "fact": {
+    "t": "The inquest opened on 5 September 1628. Officially no one was blamed or punished, and everyone questioned was eventually promoted.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 6
+  },
+  "11": {
+   "chapter": "An ending",
+   "scene": "s09harbour",
+   "tag": "Shrouds: climbed. Masts: above water.",
+   "text": [
+    "You put Elin into the shrouds, then Nils, and push Brita after them, and climb, and the ship goes down under your feet like a stair in a dream. The water comes up the rigging after you, cold to the knees, to the waist, and then stops. She has touched the bottom, thirty-two metres down. Her masts are still standing up out of Stockholm harbour, and you are on them.",
+    "A boat comes for you, rowed by two fishermen who have never worked so hard in their lives. Elin is sick over the side. Nils wants to know if it happens every Sunday.",
+    "~ In September the inquest blames nobody. Three hundred and thirty-three years later, in April 1961, the ship comes up out of the harbour mud, and today anybody can stand beside her and see what thirty men felt under their feet."
+   ],
+   "ending": {
+    "no": "III",
+    "title": "Above the Water",
+    "kind": "good",
+    "epilogue": "The ship went down. The masts stayed up, and so did you.",
+    "hint": "When the deck goes, go up.",
+    "star": true
+   },
+   "fact": {
+    "t": "Survivors clung to Vasa’s masts, which stayed above the surface, or were picked up by boats. She was raised from Stockholm harbour on 24 April 1961, after 333 years on the sea bed.",
+    "src": "Vasa Museum, ‘The disaster’ and ‘Timeline’"
+   },
+   "nr": 11
+  },
+  "12": {
+   "chapter": "An ending",
+   "scene": "s09cover",
+   "tag": "Quay. Bag: packed. Ship: going.",
+   "text": [
+    "You refuse to set foot aboard her, and are docked a week’s pay for it, and stand on the quay on Sunday with your bag between your feet while the whole of Stockholm cheers. You watch her warped along the waterfront, fire her salute, set four sails and drift south on the current, so beautiful that for a moment you think you were wrong.",
+    "Then she leans at Tegelviken, and comes back, slowly, and leans again, and does not come back.",
+    "~ You were right. Nobody asks you about that, either. At the inquest everyone else is promoted, and you go and build fishing boats in Norrland, where nobody has ever heard of a king."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "From the Quay",
+    "kind": "strange",
+    "epilogue": "You saw it coming, and watched it come.",
+    "hint": "Knowing is not the same as being there to help."
+   },
+   "nr": 3
+  }
+ },
+ "history": {
+  "title": "What really happened",
+  "lead": "The ship, the test, the sinking and the inquest are real. You, Brita and her children were made up.",
+  "true": [
+   "Vasa was built in Stockholm for King Gustav II Adolf, to the design of the Dutch master shipwright Henrik Hybertsson, who died before she was finished. Hein Jacobsson completed her.",
+   "Before she sailed, thirty men ran back and forth across her upper deck while Vice Admiral Klas Fleming watched. She heeled one plank, then two, then three, and the test was stopped. The ship’s master heard Fleming say, ‘If only His Majesty were at home!’ The master did not report it to the king, who was at war in Prussia.",
+   "On Sunday 10 August 1628 she sailed from below the palace with her lower gunports open. At Tegelviken a gust heeled her; a second pushed her over, and water poured in through the gunports. She sank after about 1,300 metres, in full view of the city. About thirty people died.",
+   "The captain, questioned straight after the sinking, swore the crew had been sober. At the inquest, which began on 5 September, the builder said he had followed the design the king approved; the master told them about the test. No one was blamed, and everyone questioned was later promoted.",
+   "Vasa was raised from Stockholm harbour on 24 April 1961, after 333 years, and stands today in the Vasa Museum."
+  ],
+  "invented": [
+   "You, Brita, Elin and Nils are invented. Every word spoken by Hein Jacobsson and Captain Söfring Hansson in this story is invented, except what the record says they testified.",
+   "Which side the runners started from is not recorded. The inquest record says they ran three times, and she heeled one plank, then two, then three."
+  ],
+  "uncertain": [
+   "The exact number of dead is not known; it is usually given as about thirty."
+  ],
+  "sources": [
+   "Vasa Museum, Stockholm: ‘The disaster’, ‘The inquest’, ‘Timeline’ (vasamuseet.se).",
+   "The Council of State’s letter to the king, 12 August 1628, and the interrogation of Söfring Hansson, 11 August 1628 (Vasa Museum transcriptions)."
+  ]
+ }
+}

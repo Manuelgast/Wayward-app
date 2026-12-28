@@ -573,5 +573,83 @@
   ],
   "why": "Answer: Church, Square, No. 14. p19#10: “She reads them out oldest first, like a register: the church’s first, then the square’s. The youngest, born this summer, is in the lane outside No. 14” (NL: “de oudste eerst, als een presentielijst: eerst die van de kerk, dan die van het plein … in het laantje voor nummer 14”). p19#10 is before p41#12 for 40 % of readers (p19 offers p41 directly). Decoys are real cracks with no stated age (the Grin in the forge step, Mr Fenn’s Eyebrow in his wall) and Lower Row, which has none at all (p30#17). The order traces the hidden water line from the church to the fields, where the card’s hole opens. Six tiles, three taps: blind odds 1 in 120. Mark (no picture yet): on the hairline crack in the lane in front of Agathe’s gate.",
   "plant": null
+ },
+ "sweetest-water": {
+  "relic": "handle",
+  "type": "dial",
+  "page": 34,
+  "scene": "nohandle",
+  "x": null,
+  "y": null,
+  "object": {
+   "en": "the vestry chest with three brass wheels",
+   "nl": "de kist in het parochiehuis met drie koperen wieltjes"
+  },
+  "title": {
+   "en": "The Vestry Chest",
+   "nl": "De kist van het parochiehuis"
+  },
+  "prompt": {
+   "en": "Set the wheels to the number of souls in the Poland Street workhouse.",
+   "nl": "Zet de wieltjes op het aantal zielen in het werkhuis in Poland Street."
+  },
+  "dial": {
+   "wheels": [
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   ],
+   "answer": [
+    5,
+    3,
+    5
+   ]
+  },
+  "success": {
+   "en": "The lid lifts. On top of the parish linen, wrapped in a duster, lies the handle, and beside it a card.",
+   "nl": "Het deksel gaat open. Boven op het linnen van de parochie ligt de zwengel, in een stofdoek, en ernaast een kaart."
+  },
+  "hint": {
+   "en": "The beadle chose the number of the house that never sent to Broad Street.",
+   "nl": "De bode koos het getal van het huis dat nooit water uit Broad Street haalde."
+  },
+  "clue_pages": [
+   22
+  ],
+  "why": "Answer 5 3 5: the Poland Street workhouse held 535 inmates (p22 text ‘five hundred and thirty-five’, tag ‘Workhouse: 535 souls’; NL ‘vijfhonderdvijfendertig’, ‘Werkhuis: 535 zielen’). Three wheels: blind odds 1 in 1000. Mark: the chest is not in the picture; the puzzle opens from the page (x/y null), like Book VI.",
+  "plant": null
  }
 }

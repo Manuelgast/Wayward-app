@@ -1,0 +1,338 @@
+{
+ "id": "seal-09",
+ "title": "Dertig man rennen",
+ "series": "De Ware Geschiedenissen · Verzegeld verhaal",
+ "imprint": "Een ware geschiedenis",
+ "tagline": "Stockholm, 1628. Dertig man renden over het nieuwe oorlogsschip van de koning, en stopten. Ze voer toch uit.",
+ "start": 1,
+ "scenes": {
+  "s09cover": {
+   "title": "De Vasa aan de kade onder het paleis, 1628",
+   "focus": "50% 55%"
+  },
+  "s09deck": {
+   "title": "Dertig man rennen over het bovendek",
+   "focus": "50% 55%"
+  },
+  "s09harbour": {
+   "title": "De haven van Stockholm bij Tegelviken, de tweede windvlaag",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "Juli 1628 · De marinewerf",
+   "scene": "s09cover",
+   "tag": "Stockholm. Schip: Vasa. Verf: nat.",
+   "text": [
+    "Ze ligt aan de kade onder het paleis, pas verguld, het grootste ding van Stockholm: twee dekken vol kanonnen, gesneden leeuwen met de tong uit de bek, een achtersteven zo vol beschilderde koningen en zeegoden dat hij eruitziet als een kermis die heeft leren drijven. De luiken van de onderste geschutspoorten heb je zelf gemaakt, op de marinewerf, en je bent er trotser op dan op wat ook in je leven.",
+    "De koning is in Pruisen een oorlog aan het winnen en wil zijn schip. Vanochtend heeft kapitein Söfring Hansson dertig man nodig die allemaal tegelijk heen en weer over het bovendek rennen, terwijl vice-admiraal Fleming vanaf de kade toekijkt. Een proef, zegt hij, om te zien hoe ze slingert. Hij kijkt alsof hij het liever niet wil weten."
+   ],
+   "choices": [
+    {
+     "text": "Als je meerent met de dertig,",
+     "short": "Ren mee met de dertig",
+     "to": 2
+    },
+    {
+     "text": "Als je vanaf de kade toekijkt, met de vice-admiraal,",
+     "short": "Kijk vanaf de kade",
+     "to": 3
+    },
+    {
+     "text": "Als je bij je werkbank blijft; de koning keurde haar maten zelf goed,",
+     "short": "Blijf bij je werkbank",
+     "to": 4,
+     "looks": "safe"
+    }
+   ],
+   "fact": {
+    "t": "De Vasa werd ontworpen door de Nederlandse meester-scheepsbouwer Henrik Hybertsson, die ziek werd en stierf voordat ze af was. Een andere Nederlandse scheepsbouwer, Hein Jacobsson, bouwde haar af op de marinewerf van Stockholm.",
+    "src": "Vasa Museum, ‘Timeline’"
+   },
+   "nr": 1
+  },
+  "2": {
+   "chapter": "Het bovendek · Dertig man rennen",
+   "scene": "s09deck",
+   "tag": "Bovendek. Renners: dertig. Rondes: drie.",
+   "text": [
+    "Met z’n dertigen sta je langs de stuurboordreling, en op het commando van de kapitein ren je, allemaal tegelijk, laarzen als donder, naar de bakboordreling. Het dek kantelt onder je als een tafel waar iemand op leunt. Je rent terug. Het kantelt verder, en komt langzamer terug. Nog één keer, en het hele schip helt zo ver over dat de mannen bij de reling zich vastgrijpen en het op de kade stil wordt, en de kapitein steekt zijn hand op. Genoeg.",
+    "Niemand juicht. Op de kade staat schipper Jöran Matsson vlak bij de vice-admiraal, en je hoort Fleming tegen niemand in het bijzonder zeggen: ‘Was Zijne Majesteit maar thuis!’ Dan gaat iedereen weer aan het werk, alsof er niets is besloten, want er is niets besloten."
+   ],
+   "choices": [
+    {
+     "text": "Als je de scheepsbouwer gaat vertellen wat je onder je voeten voelde,",
+     "short": "Vertel het de scheepsbouwer",
+     "to": 5
+    },
+    {
+     "text": "Als je je mond houdt, zoals iedereen op de kade,",
+     "short": "Houd je mond",
+     "to": 6
+    }
+   ],
+   "fact": {
+    "t": "Voordat de Vasa uitvoer, renden dertig man heen en weer over haar bovendek om haar stabiliteit te testen. Ze helde één plank over, toen twee, toen drie, en de proef werd gestaakt. De schipper verklaarde later dat hij vice-admiraal Klas Fleming hoorde zeggen: ‘Was Zijne Majesteit maar thuis!’",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 12
+  },
+  "3": {
+   "chapter": "De kade · Toekijken",
+   "scene": "s09cover",
+   "tag": "Kade. Masten: zwaaien. Monden: dicht.",
+   "text": [
+    "Vanaf de kade zie je het beter dan de renners. Dertig man rennen naar één kant en de hoge masten zwaaien langs de hemel als de wijzers van een klok die gek is geworden. Ze rennen terug en de masten zwaaien terug, langzamer, en elke keer een beetje minder ver, alsof het schip moe wordt van opstaan. Bij de volgende ronde doet de vice-admiraal onwillekeurig een stap naar voren.",
+    "Iedereen zag het. De schipper, de kapitein, de timmerlieden, de jongens die de krullen vegen. Niemand zegt er iets over, hardop, want er valt niets te zeggen wat niet eindigt met het woord koning."
+   ],
+   "choices": [
+    {
+     "text": "Als je de scheepsbouwer gaat vertellen wat je zag,",
+     "short": "Vertel het de scheepsbouwer",
+     "to": 5
+    },
+    {
+     "text": "Als je weer aan het werk gaat, zoals iedereen,",
+     "short": "Ga weer aan het werk",
+     "to": 6
+    }
+   ],
+   "nr": 8
+  },
+  "4": {
+   "chapter": "De werkbank · Eikenkrullen",
+   "scene": "s09cover",
+   "tag": "Marinewerf. Werkbank: de jouwe. Gerucht: luid.",
+   "text": [
+    "Je blijft bij je werkbank eiken schaven, want de koning heeft haar maten zelf goedgekeurd, en wie ben jij om te twijfelen aan een koning die een oorlog aan het winnen is. Tegen de middag fluistert toch de hele werf. Ze slingerde. Ze slingerde als een ton. Na een paar rondes zijn ze gestopt. Het gefluister gaat twee keer de werf rond en komt elke keer een beetje erger bij je terug.",
+    "Jouw luiken hangen op haar onderste dek, het dichtst bij het water. Je hebt ze laten sluiten als een kastdeurtje. Voor het eerst bedenk je dat een kastdeurtje alleen iets uithaalt als het dicht is."
+   ],
+   "choices": [
+    {
+     "text": "Als je naar de scheepsbouwer gaat en het hem op de man af vraagt,",
+     "short": "Vraag het de scheepsbouwer",
+     "to": 5
+    },
+    {
+     "text": "Als je het uit je hoofd zet; ze vaart in augustus,",
+     "short": "Zet het uit je hoofd",
+     "to": 6
+    }
+   ],
+   "nr": 2
+  },
+  "5": {
+   "chapter": "De scheepsbouwer · Het ontwerp van meester Henrik",
+   "scene": "s09cover",
+   "tag": "Tekenzolder. Ontwerp: goedgekeurd. Bouwer: moe.",
+   "text": [
+    "Hein Jacobsson hoort je aan op de tekenzolder, tussen de mallen. Hij is niet boos. Hij is moe. Hij heeft haar gebouwd naar het ontwerp van meester Henrik, zegt hij, en de koning heeft dat goedgekeurd. Hij heeft haar zelfs iets breder gemaakt dan het plan, zoveel als hij durfde. Meester Henrik is dood, God hebbe zijn ziel, en kan niets meer gevraagd worden. De koning is in Pruisen en valt niet mee te praten.",
+    "‘Het is het schip van de koning,’ zegt hij, ‘en ze vaart wanneer de koning het zegt.’ Dan buigt hij zich weer over zijn mallen, en jij loopt de zoldertrap af en denkt aan Brita, de vrouw van de kanonnier, die haar twee kleintjes op de eerste reis meeneemt tot Vaxholm, in hun mooiste kleren."
+   ],
+   "choices": [
+    {
+     "text": "Als je meevaart op de eerste reis, zoals je werk vraagt,",
+     "short": "Vaar mee op de eerste reis",
+     "to": 6
+    },
+    {
+     "text": "Als je weigert een voet aan boord te zetten,",
+     "short": "Weiger mee te varen",
+     "to": 12
+    }
+   ],
+   "fact": {
+    "t": "Bij het onderzoek verklaarde Hein Jacobsson dat de Vasa was gebouwd naar het ontwerp van meester Henrik, dat de koning had goedgekeurd, en dat hij haar ongeveer 40 centimeter breder had gemaakt.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 4
+  },
+  "6": {
+   "chapter": "Zondag 10 augustus 1628 · Onder het paleis",
+   "scene": "s09cover",
+   "tag": "Zondag. Wind: zwak, zuid. Geschutspoorten: open.",
+   "text": [
+    "Heel Stockholm is in zondagse kleren naar het water gekomen, en buitenlandse gezanten staan met hun hoed in de hand op de kade. Er zijn gezinnen aan boord: de bemanning mag vrouw en kinderen meenemen tot Vaxholm; de soldaten komen later aan boord, bij Älvsnabben. Brita, de vrouw van een kanonnier, heeft haar twee kleintjes bij zich, Elin en Nils, op hun paasbest, en heeft ze laten beloven niet aan de kanonnen te komen.",
+    "Het schip wordt langzaam aan touwen langs de kade gewarpt, naar het zuiden van de stad. De onderste geschutspoorten staan open, jouw luiken opgehaakt tegen de romp. Dan is ze los, de kanonnen schieten een saluut, de rook waait terug over de dekken, en vier van haar tien zeilen vullen zich."
+   ],
+   "choices": [
+    {
+     "text": "Als je naar het onderste kanondek gaat, om naar je luiken te kijken,",
+     "short": "Ga naar de geschutspoorten",
+     "to": 8
+    },
+    {
+     "text": "Als je op het bovendek blijft, bij Brita en de kinderen,",
+     "short": "Blijf bij Brita’s kinderen",
+     "to": 7
+    }
+   ],
+   "fact": {
+    "t": "Op zondag 10 augustus 1628 begon de Vasa aan haar eerste reis met haar onderste geschutspoorten open, en schoot een saluut bij het vertrek. De bemanning mocht familie en gasten meenemen tot Vaxholm; de 300 soldaten waren nog niet aan boord.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 7
+  },
+  "7": {
+   "chapter": "Tegelviken · De eerste windvlaag",
+   "scene": "s09harbour",
+   "tag": "Windvlaag: één. Slagzij: traag herstel.",
+   "text": [
+    "Onder de rotsen van Södermalm is er nauwelijks genoeg wind om de zeilen te vullen. Dan vindt een kleine vlaag haar, bij de opening bij Tegelviken. Ze helt over, ver, en komt weer overeind, langzaam, als een vrouw die uit een lage stoel opstaat. Brita lacht, onzeker. Elin houdt je mouw vast.",
+    "De tweede vlaag is niet klein. Het dek kantelt onder je voeten weg en blijft kantelen, en van beneden, door de open geschutspoorten, hoor je een geluid dat je nog nooit een schip hebt horen maken: de zee die naar binnen komt als een menigte door een deur. De masten hangen schuin boven het water. Het want is vlak boven je, een ladder de lucht in."
+   ],
+   "choices": [
+    {
+     "text": "Als je de kinderen in het want zet en achter ze aan klimt,",
+     "short": "Klim met de kinderen",
+     "to": 11
+    },
+    {
+     "text": "Als je springt en naar de oever van Beckholmen zwemt,",
+     "short": "Spring en zwem",
+     "to": 10
+    }
+   ],
+   "moment": {
+    "line": "Het dek kantelt. Elin houdt je mouw vast.",
+    "seconds": 9,
+    "default": 10,
+    "head": "Kies voordat ze omslaat",
+    "sub": "Wacht je, dan kiest de zee voor je.",
+    "defaultLabel": "DE KEUZE VAN DE ZEE",
+    "timeout": "Het schip slaat om…"
+   },
+   "fact": {
+    "t": "De Vasa zonk na ongeveer 1300 meter, in het volle zicht van Stockholm. Een eerste windvlaag deed haar overhellen en ze herstelde traag; een sterkere duwde haar ver om, en het water stroomde door de open onderste geschutspoorten naar binnen. Ze kwam op 32 meter diepte te liggen, met haar masten nog boven water.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 9
+  },
+  "8": {
+   "chapter": "Het onderste kanondek · Jouw luiken",
+   "scene": "s09deck",
+   "tag": "Onderste kanondek. Poorten: open. Water: komt.",
+   "text": [
+    "Je bent halverwege de ladder als de tweede vlaag komt, en het dek onder je verandert in een helling. Elke geschutspoort aan de lage kant ligt onder water, en de zee stroomt erdoor naar binnen, groen en wit en enorm, door precies de openingen waar jij de luiken voor maakte. Ergens boven je schreeuwt de kapitein dat de poorten dicht moeten.",
+    "Jouw luiken hangen vlak bij je, opgehaakt tegen de romp. Je handen weten precies hoe ze draaien. De ladder achter je is er ook nog, en daarboven een vierkantje lucht."
+   ],
+   "choices": [
+    {
+     "text": "Als je naar de dichtstbijzijnde poort waadt en je luik dichtzwaait,",
+     "short": "Sluit de geschutspoort",
+     "to": 9
+    },
+    {
+     "text": "Als je terug omhoogklimt, naar de lucht,",
+     "short": "Klim terug omhoog",
+     "to": 10
+    }
+   ],
+   "nr": 10
+  },
+  "9": {
+   "chapter": "Een einde",
+   "scene": "s09deck",
+   "tag": "Luik: dicht. Te laat.",
+   "text": [
+    "Eén luik krijg je dicht. Het sluit als een kastdeurtje, precies zoals je het maakte, en even voel je de oude trots. Dan gaat het schip op haar zij liggen, langzaam, bijna beleefd, en liggen alle andere poorten tegelijk onder water.",
+    "Het water is heel koud en heel groen, en dan is het heel stil.",
+    "~ Van iedereen aan boord kwamen er ongeveer dertig niet boven. De meesten waren benedendeks, binnen in het schip. Driehonderddrieëndertig jaar later kwam het schip weer boven."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "Het onderste kanondek",
+    "kind": "bad",
+    "epilogue": "Jouw luik sloot perfect. Het was het enige dat dicht was.",
+    "hint": "Een goed luik helpt niet meer als de zee al binnen is. Breng mensen naar de lucht."
+   },
+   "nr": 5
+  },
+  "10": {
+   "chapter": "Een einde",
+   "scene": "s09harbour",
+   "tag": "Gezwommen: 120 meter. Onderzoek: niemand schuldig.",
+   "text": [
+    "Je gaat overboord en zwemt, met je zondagse jas die aan je trekt, de honderdtwintig meter naar de oever van Beckholmen, kruipt op de stenen en draait je om. De masten staan recht omhoog uit de haven, en er hangen mensen aan als wasgoed, en vanaf elke kade roeien kleine bootjes uit.",
+    "De kapitein wordt opgesloten voordat zijn kleren droog zijn, en zweert dat de bemanning nuchter was en de kanonnen vastgesjord. In september is er een onderzoek op het slot: de bouwer wijst naar de dode ontwerper, en de schipper vertelt over de dertig man die renden. Niemand vraagt het jou. Niemand krijgt de schuld. Iedereen die is ondervraagd, wordt mettertijd bevorderd.",
+    "~ Je gaat terug naar de werf en bouwt een ander schip. Haar luiken maak je precies hetzelfde. Je blijft altijd denken aan de rondes die je zag, en het woord dat niemand zei."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "Niemand schuldig",
+    "kind": "silver",
+    "epilogue": "Je zwom met de waarheid aan land, en niemand vroeg erom.",
+    "hint": "De masten bleven boven water. Daar had iemand kunnen zitten."
+   },
+   "fact": {
+    "t": "Het onderzoek begon op 5 september 1628. Officieel kreeg niemand de schuld of straf, en iedereen die werd ondervraagd, werd uiteindelijk bevorderd.",
+    "src": "Vasa Museum, Stockholm: ‘The inquest’ and ‘The disaster’"
+   },
+   "nr": 6
+  },
+  "11": {
+   "chapter": "Een einde",
+   "scene": "s09harbour",
+   "tag": "Want: beklommen. Masten: boven water.",
+   "text": [
+    "Je zet Elin in het want, dan Nils, en duwt Brita achter ze aan, en klimt, en het schip zakt onder je voeten weg als een trap in een droom. Het water komt achter je aan het want in, koud tot de knieën, tot je middel, en houdt dan op. Ze raakt de bodem, tweeëndertig meter diep. Haar masten staan nog rechtop in de haven van Stockholm, en jij zit erin.",
+    "Er komt een boot voor jullie, geroeid door twee vissers die nog nooit zo hard hebben gewerkt. Elin geeft over, over de rand. Nils wil weten of dit elke zondag gebeurt.",
+    "~ In september geeft het onderzoek niemand de schuld. Driehonderddrieëndertig jaar later, in april 1961, komt het schip omhoog uit de havenmodder, en vandaag kan iedereen naast haar staan en zien wat dertig man onder hun voeten voelden."
+   ],
+   "ending": {
+    "no": "III",
+    "title": "Boven water",
+    "kind": "good",
+    "epilogue": "Het schip ging onder. De masten bleven staan, en jij ook.",
+    "hint": "Als het dek gaat, ga dan omhoog.",
+    "star": true
+   },
+   "fact": {
+    "t": "Overlevenden klampten zich vast aan de masten van de Vasa, die boven water bleven, of werden door bootjes opgepikt. Ze werd op 24 april 1961 uit de haven van Stockholm gelicht, na 333 jaar op de zeebodem.",
+    "src": "Vasa Museum, ‘The disaster’ and ‘Timeline’"
+   },
+   "nr": 11
+  },
+  "12": {
+   "chapter": "Een einde",
+   "scene": "s09cover",
+   "tag": "Kade. Tas: gepakt. Schip: gaat.",
+   "text": [
+    "Je weigert een voet aan boord te zetten, krijgt er een week loon voor ingehouden, en staat zondag op de kade met je tas tussen je voeten terwijl heel Stockholm juicht. Je ziet hoe ze langs de kade wordt gewarpt, haar saluut schiet, vier zeilen zet en met de stroom naar het zuiden drijft, zo mooi dat je even denkt dat je het mis had.",
+    "Dan helt ze over bij Tegelviken, en komt terug, langzaam, en helt weer over, en komt niet meer terug.",
+    "~ Je had gelijk. Ook daar vraagt niemand naar. Bij het onderzoek wordt iedereen bevorderd, en jij gaat vissersboten bouwen in Norrland, waar niemand ooit van een koning heeft gehoord."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "Vanaf de kade",
+    "kind": "strange",
+    "epilogue": "Je zag het aankomen, en zag het komen.",
+    "hint": "Iets weten is niet hetzelfde als erbij zijn om te helpen."
+   },
+   "nr": 3
+  }
+ },
+ "history": {
+  "title": "Wat er echt gebeurde",
+  "lead": "Het schip, de proef, het zinken en het onderzoek zijn echt. Jij, Brita en haar kinderen zijn verzonnen.",
+  "true": [
+   "De Vasa werd in Stockholm gebouwd voor koning Gustaaf II Adolf, naar een ontwerp van de Nederlandse meester-scheepsbouwer Henrik Hybertsson, die stierf voordat ze af was. Hein Jacobsson bouwde haar af.",
+   "Voordat ze uitvoer, renden dertig man heen en weer over haar bovendek terwijl vice-admiraal Klas Fleming toekeek. Ze helde één plank over, toen twee, toen drie, en de proef werd gestaakt. De schipper hoorde Fleming zeggen: ‘Was Zijne Majesteit maar thuis!’ De schipper meldde het niet aan de koning, die in Pruisen oorlog voerde.",
+   "Op zondag 10 augustus 1628 vertrok ze van onder het paleis met haar onderste geschutspoorten open. Bij Tegelviken deed een windvlaag haar overhellen; een tweede duwde haar om, en het water stroomde door de geschutspoorten naar binnen. Ze zonk na ongeveer 1300 meter, in het volle zicht van de stad. Ongeveer dertig mensen kwamen om.",
+   "De kapitein, direct na het zinken verhoord, zwoer dat de bemanning nuchter was geweest. Bij het onderzoek, dat op 5 september begon, de bouwer zei dat hij het ontwerp had gevolgd dat de koning goedkeurde; de schipper vertelde over de proef. Niemand kreeg de schuld, en iedereen die werd ondervraagd, werd later bevorderd.",
+   "De Vasa werd op 24 april 1961 uit de haven van Stockholm gelicht, na 333 jaar, en staat nu in het Vasamuseum."
+  ],
+  "invented": [
+   "Jij, Brita, Elin en Nils zijn verzonnen. Elk woord dat Hein Jacobsson en kapitein Söfring Hansson in dit verhaal zeggen, is verzonnen, behalve wat ze volgens de bronnen verklaarden.",
+   "Van welke kant de renners begonnen en hoeveel rondes ze precies liepen, is niet bekend. Het museum zegt ‘een paar’."
+  ],
+  "uncertain": [
+   "Het precieze aantal doden is niet bekend; meestal wordt ‘ongeveer dertig’ genoemd."
+  ],
+  "sources": [
+   "Vasa Museum, Stockholm: ‘The disaster’, ‘The inquest’, ‘Timeline’ (vasamuseet.se).",
+   "The Council of State’s letter to the king, 12 August 1628, and the interrogation of Söfring Hansson, 11 August 1628 (Vasa Museum transcriptions)."
+  ]
+ }
+}
