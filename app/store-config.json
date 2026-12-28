@@ -25,6 +25,9 @@
     { "id": "book_rollers", "type": "book", "kind": "inapp" },
     { "id": "book_rollers_b", "type": "book", "kind": "inapp" },
     { "id": "book_rollers_c", "type": "book", "kind": "inapp" },
+    { "id": "book_water", "type": "book", "kind": "inapp" },
+    { "id": "book_water_b", "type": "book", "kind": "inapp" },
+    { "id": "book_water_c", "type": "book", "kind": "inapp" },
     { "id": "pass_monthly", "type": "pass", "kind": "subs", "plan": "monthly", "period": "month" },
     { "id": "pass_lifetime", "type": "pass", "kind": "inapp", "period": "lifetime" }
   ],

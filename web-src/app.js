@@ -1423,6 +1423,10 @@
     P.pct = Math.round(100 * (P.ends + P.cardsN + P.seals) / Math.max(1, P.endsT + P.cardsT + P.sealsT));
     return P;
   }
+  function nextCard() { // 1.7: The True Histories is an open series, so the next one is a new story in it, not a new series
+    var last = SERIES[SERIES.length - 1], open = !!last && last.id === 'true-histories';
+    return '<div class="ser next"><span class="caps">' + esc(t('serNo', { n: ROMAN[open ? last.no - 1 : SERIES.length] })) + '</span><b>' + esc(t(open ? 'serMore' : 'serNext')) + '</b><span class="dim">' + esc(t(open ? 'serMoreSub' : 'serNextSub')) + '</span></div>';
+  }
   function renderCollection() {
     var today = isoDay(new Date()), sealsOn = SEALS.length > 0;
     $('#colList').innerHTML = SERIES.map(function (sr) {
@@ -1446,7 +1450,7 @@
         '<div class="ser-label">' + esc(t('serBooks')) + '<span>' + P.books.filter(function (x) { return x.started; }).length + '/' + P.books.length + ' ' + esc(t('serStarted')) + '</span></div><div class="ser-books">' + books + '</div>' +
         '<div class="ser-grid">' + stat(P.ends, P.endsT, 'serEnds', '', 'allendings') + stat(P.gold, P.goldT, 'serGold', 'g', 'allendings') + stat(P.silver, P.silverT, 'serSilver', 's', 'allendings') + stat(P.cardsN, P.cardsT, 'serCards', '', 'allrelics') + (sealsOn ? stat(P.seals, P.sealsT, 'serSeals') : '') + stat(P.fp, P.books.length, 'serFirst', '', 'allpaths') + '</div>' +
         '<button class="ser-label ser-link" data-go="allrelics">' + esc(t('serCards')) + '<span>' + esc(t('cardsTodayLeft', { n: Math.min(cardsUsed(), cardsCap()), t: cardsCap() })) + '</span></button><button class="rchips ser-link" data-go="allrelics" aria-label="' + esc(t('ovSeeAll')) + '">' + chips + '</button>' + seals + '</section>';
-    }).join('') + '<div class="ser next"><span class="caps">' + esc(t('serNo', { n: ROMAN[SERIES.length] })) + '</span><b>' + esc(t('serNext')) + '</b><span class="dim">' + esc(t('serNextSub')) + '</span></div>';
+    }).join('') + nextCard();
   }
 
   /* ---------------- overviews of all books (1.2, Manuel 16-10): relics, endings and paths, book by book ----------------

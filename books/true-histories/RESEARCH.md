@@ -136,3 +136,11 @@ Sources: Vasa Museum (vasamuseet.se): "The disaster", "The inquest", "Timeline",
 - Cap-works dead: at their own homes, not "all over London".
 - Vasa: three runs (one, two, three planks); about 1,300 metres; soldiers to board at Älvsnabben; captain questioned straight away; Hein Jacobsson not "his assistant"; the location dispute removed (no source).
 - Minor: "more than seventy" brewery men; sherbet "preferred", not "colder"; "perhaps the most conclusive of all"; "since Friday afternoon".
+
+**28-12-2026, last reading before release** (both languages, page by page, along the routes). No new facts; corrected:
+
+- Time line: the round with the curate was dated 3 to 6 September, but one of its choices leads back to Sunday 3 September. It is now the night of Saturday 2 and Sunday 3 September, and you go on marking the deaths (p16, ending V).
+- Three pages spoke of people or things some routes never meet: the map that was ordered (p17, p41), Mr Tench (p41), Dr Snow at the vestry (p26), the three deaths in the Pest Field (p30), the curate (p35).
+- Added to "Made up": the moment at the door of No. 40.
+- Dutch: speech in “ ” like Books I to VIII; letter 9 still had "a few rounds" where the inquest record says three; a dozen clumsy sentences.
+- The history note of Book IX listed one line three times (left over from a patch script that ran more than once). The patch scripts are gone: `build.py` and the four source files are all there is.

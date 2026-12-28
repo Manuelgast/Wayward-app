@@ -138,7 +138,7 @@
    "scene": "brewery",
    "tag": "Lion Brewery. Allowance: daily. Water: none.",
    "text": [
-    "Dan pours you a pint of porter in the brewery gateway, under the painted lion over the gate. The brewery men get an allowance of beer every day, free, and Dan considers water a thing for washing horses and Methodists. “We’ve a well of our own, deep as a church,” he says, “but I’ve never drunk out of it and never will.” More than seventy men work here. You have never seen a healthier-looking lot.",
+    "Dan pours you a pint of porter in the brewery gateway, under the painted lion. The brewery men get an allowance of beer every day, free, and Dan considers water a thing for washing horses and Methodists. “We’ve a well of our own, deep as a church,” he says, “but I’ve never drunk out of it and never will.” More than seventy men work here. You have never seen a healthier-looking lot.",
     "You go to bed pleasantly heavy, and sleep through the first half of the worst night Soho will ever have. At two you half wake to doors and running feet and somebody shouting for a doctor. You tell yourself it is a fire somewhere, and that fires are not your department."
    ],
    "choices": [
@@ -386,7 +386,7 @@
    "scene": "registry",
    "tag": "General Register Office. List: week ending 2 Sept.",
    "text": [
-    "The quiet doctor has written to the General Register Office for the list of deaths in the week ending the second of September, and asks if you will walk with him to Somerset House to fetch it, since you know the streets by number now. It is a long page in a clerk’s copperplate: name, age, address, cause. Eighty-three of them died in the last three days of that week, in the three districts around the pump.",
+    "The quiet doctor has written to the General Register Office for the list of deaths in the week ending the second of September, and asks if you will walk with him to Somerset House to fetch it, since you know the streets by number now. It is a long page in a clerk’s copperplate: name, age, address, cause. Eighty-three of the people on it died in the last three days of that week, in the three districts around the pump.",
     "He reads it standing up, in the corridor, and every few lines he stops and looks at you, because you have been in these houses. You know which ones fetched from Broad Street. You know which ones fetched from somewhere else, and who did not fetch at all."
    ],
    "choices": [
@@ -428,7 +428,7 @@
   "15": {
    "chapter": "Saturday 2 – Sunday 3 September · Door to Door",
    "scene": "emptystreet",
-   "tag": "Notebook: forty pages. Dots: crowding.",
+   "tag": "Notebook: forty pages. Marks: crowding.",
    "text": [
     "You go door to door with your notebook, as ordered, and put a small black mark on the sheet for every death, at the house where it happened. Nobody refuses you. People want somebody to write it down. By Sunday night your sheet looks as if somebody has spilled ink at the corner of Broad Street and Cambridge Street and let it run.",
     "The marks are thickest at the pump and thin out as you walk away from it, street by street, like ripples. You notice that, and do not know what to do with it. On Sunday evening, at the pump itself, there is a quiet man in a dark coat holding a glass bottle of its water up to the last of the light."
@@ -452,12 +452,12 @@
    "nr": 42
   },
   "16": {
-   "chapter": "Sunday 3 – Wednesday 6 September · The Curate’s Round",
+   "chapter": "Saturday 2 – Sunday 3 September · The Curate’s Round",
    "scene": "stlukes",
    "tag": "Rounds: four a day. Sleep: little.",
    "text": [
-    "You carry the curate’s basket for four days: broth, clean linen, a prayer book, the lamp. Mr Whitehead knows every family by name and every stair by its broken step. One evening, at No. 40 Broad Street, a young policeman’s wife opens the door with red eyes and a baby’s cap in her hand, and Mr Whitehead goes in alone.",
-    "He is certain it is the air. You are less certain. Why so many in this house, and none in that? Why are the brewery men untouched? You turn these over at night like stones in a pocket. Then you hear that a quiet doctor has been going from door to door, asking about the water. The curate is sure a careful inquiry would prove him wrong."
+    "You carry the curate’s basket all that night and all Sunday: broth, clean linen, a prayer book, the lamp. Mr Whitehead knows every family by name and every stair by its broken step. For every death you put a small black mark on your sheet, as ordered. At No. 40 Broad Street a young policeman’s wife opens the door with red eyes and a baby’s cap in her hand, and Mr Whitehead goes in alone.",
+    "He is certain it is the air. You are less certain. Why so many in this house, and none in that? Why are the brewery men untouched? You turn these over like stones in a pocket. On Sunday evening you hear that a quiet doctor is at the pump, asking about the water. The curate is sure a careful inquiry would prove the doctor wrong."
    ],
    "choices": [
     {
@@ -480,7 +480,7 @@
    "text": [
     "The cab takes you north to the Middlesex Hospital, where the cholera wards have been filling with Soho since Friday afternoon. They find Mrs Dunmore a bed. They do not find you a chair, but they do find you a bucket, an apron and a great deal to do, and you stay.",
     "For eight days you carry, lift, fetch and fold. You get very good at it. You hear the same two words, Broad Street, from every bed, and never once think to ask why. Mrs Dunmore lives. Kit sleeps in the porter’s lodge and is fed by everybody.",
-    "~ On the ninth day you go back to Greek Street. Your map was due a week ago. Somebody else has drawn it."
+    "~ On the ninth day you go back to Greek Street. The office had wanted a map by Wednesday, every death in Soho, with your name on the order. Somebody else has drawn it."
    ],
    "ending": {
     "no": "III",
@@ -571,8 +571,8 @@
     "no": "V",
     "title": "The Curate’s Round",
     "kind": "silver",
-    "epilogue": "Four days of kindness. The answer was two streets away.",
-    "hint": "The curate notices things that don’t fit. Walk with him when he does."
+    "epilogue": "A week of kindness. The answer was two streets away.",
+    "hint": "He was honest enough to prove himself wrong. Follow the doctor first, then come back to him."
    },
    "nr": 34
   },
@@ -582,7 +582,7 @@
    "tag": "Workhouse: 535 souls. Dead: five. Pump: their own.",
    "text": [
     "The St James’s workhouse in Poland Street stands a few minutes from the pump, surrounded by the dying, and holds five hundred and thirty-five of the poorest people in the parish, packed as close as people can be packed. By every doctor’s rule it should be a charnel house. The master shows you the register. Five have died.",
-    "The workhouse has its own pump-well in the yard, he says. They have never sent out to Broad Street. At the Lion Brewery, Mr Huggins tells the doctor the same story in other words: not one of his men has had it badly. They have their beer and their own deep well, and have never tasted the street pump."
+    "The workhouse has its own pump-well in the yard, he says. They have never sent out to Broad Street. At the Lion Brewery the owner, Mr Huggins, tells the doctor the same story in other words: not one of his men has had it badly. They have their beer and their own deep well, and have never tasted the street pump."
    ],
    "choices": [
     {
@@ -638,7 +638,7 @@
    ],
    "choices": [
     {
-     "text": "If you take him next door, to the coffee shop by the pump,",
+     "text": "If you go with him on Wednesday to the coffee shop by the pump,",
      "short": "Go to the coffee shop",
      "to": 23
     },
@@ -686,7 +686,7 @@
    "scene": "vestry",
    "tag": "Vestry. Board of Guardians. Evening.",
    "text": [
-    "On Thursday evening the Board of Guardians of St James’s parish meets by candlelight, and the quiet doctor goes in with his list and his notebook and asks them to take the handle off the Broad Street pump. You wait in the corridor with your sheet rolled under your arm. Through the door you hear chairs creak, and voices go up, and come down again.",
+    "On Thursday evening the Board of Guardians of St James’s parish meets by candlelight. Dr Snow, the quiet man who has been asking everybody about the water, goes in with his list and his notebook, and asks them to take the handle off the Broad Street pump. You wait in the corridor with your sheet rolled under your arm. Through the door you hear chairs creak, and voices go up, and come down again.",
     "The door opens. A Guardian with a gold watch-chain looks along the corridor. “Is there a man here from the Sewers office? We are told the sewers are to blame. Or the plague pit. Or the air.” Everybody on the bench looks at you, and you feel the sheet under your arm, every black mark on it."
    ],
    "choices": [
@@ -790,7 +790,7 @@
    "scene": "vestry",
    "tag": "Guardians: listening. Sheet: unrolled.",
    "text": [
-    "You step forward and unroll the sheet on the end of their table, between the candles. You tell them what is true. The sewers are clean; the Commission’s engineer has been down them. In the old Pest Field, which the newspapers blame, you found three deaths. Then you put your finger on the corner of Broad Street, where the black marks stand so thick you cannot see the street between them.",
+    "You step forward and unroll the sheet on the end of their table, between the candles. You tell them what is true. The sewers are clean; the Commission’s engineer has been down them. In the old Pest Field, which the newspapers blame, there are three marks. Then you put your finger on the corner of Broad Street, where the black marks stand so thick you cannot see the street between them.",
     "Nobody speaks. The quiet doctor does not look at you; he looks at the map, as if he had been waiting for it. The chairman thanks you in the voice chairmen use, the door closes, and you are back in the corridor with the rest of the parish, waiting."
    ],
    "choices": [
@@ -895,7 +895,7 @@
    "tag": "Handle: off. Street: quiet. You: asleep.",
    "text": [
     "You go home and sleep fourteen hours. When you wake, the deaths are falling, as they were already falling, because so many have fled and the worst is past. People will argue for a century about how much the handle did.",
-    "In the spring, when they open the ground at No. 40, the curate works out what it may have stopped. The young policeman fell ill on the very day the handle came off, and his illness, the curate will argue, went into the same leaking cesspool as his daughter’s, a yard from the well. The curate, so sure it was the air, will write that taking off the handle had probably everything to do with preventing a new outbreak.",
+    "In the spring, when they open the ground at No. 40, the curate of St Luke’s works out what it may have stopped. The young policeman fell ill on the very day the handle came off, and his illness, the curate will argue, went into the same leaking cesspool as his daughter’s, a yard from the well. The curate, who had been so sure it was the air, will write that taking off the handle had probably everything to do with preventing a new outbreak.",
     "~ You held it in your hands, for one minute, in an empty street."
    ],
    "ending": {
@@ -1046,7 +1046,7 @@
    "tag": "Bucket: daily. Dunmores: well. Post: lost.",
    "text": [
     "You fetch every drop the Dunmores drink from Dan’s well, twice a day, all week. Mrs Dunmore says it tastes of iron and Methodists, and drinks it. Kit helps you carry. On Friday the pump loses its handle on a doctor’s advice, and you think: good, somebody else had the same idea.",
-    "You lose your post at Greek Street. A map was due on Wednesday and you never drew it. Mr Tench is quite right to be annoyed.",
+    "You lose your post at Greek Street. The office wanted a map of every death in Soho by Wednesday, and you were not there to draw it. The senior clerk is quite right to be annoyed.",
     "~ The Dunmores live, and so do you. You never knew why the brewery water was safe, only that it was. You think about that for years: how close you came to knowing, with a bucket in each hand."
    ],
    "ending": {
@@ -1151,9 +1151,7 @@
    "You, the Dunmores, Mr Orme, Dan Mulvey, Mr Tench, Mr Prosser, Bert the flusher and the carter are invented.",
    "Real people (John Snow, Henry Whitehead, Mr Huggins, the surveyor Mr York) do what the record says they did. Every word they speak in this book is invented.",
    "The vestry chest with its three brass wheels, and who physically took the handle off, are invented. The record says only that it was removed on 8 September.",
-   "The baby at No. 40 and her parents were real. We have kept to what the record says about them, and named no one who is not named in it.",
-   "The coffee-shop keeper is real but her name is not recorded. That she stopped serving the water, and everything she does here beyond telling Snow about her nine customers, is invented. So are your talks with Snow and Whitehead.",
-   "The coffee-shop keeper is real but her name is not recorded. That she stopped serving the water, and everything she does here beyond telling Snow about her nine customers, is invented. So are your talks with Snow and Whitehead.",
+   "The baby at No. 40 and her parents were real. The moment at their door is invented; for the rest we have kept to what the record says about them, and named no one who is not named in it.",
    "The coffee-shop keeper is real but her name is not recorded. That she stopped serving the water, and everything she does here beyond telling Snow about her nine customers, is invented. So are your talks with Snow and Whitehead."
   ],
   "uncertain": [
