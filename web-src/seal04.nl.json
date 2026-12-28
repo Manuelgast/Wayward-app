@@ -1,0 +1,271 @@
+{
+ "id": "seal-04",
+ "title": "De weesboom",
+ "series": "De Veyra-cyclus · Verzegeld verhaal",
+ "imprint": "A Wayward Original",
+ "tagline": "Een appelboom zonder huis, een waard die een stal nodig heeft, en nog één week augustus.",
+ "start": 1,
+ "scenes": {
+  "orchard": {
+   "title": "De boomgaard in de herfst",
+   "focus": "50% 55%"
+  },
+  "drawingoffice": {
+   "title": "De tekenkamer van de Maatschappij",
+   "focus": "50% 55%"
+  },
+  "square": {
+   "title": "Het marktplein met de scheur",
+   "focus": "50% 55%"
+  },
+  "s04cover": {
+   "title": "This is also the envelope art of a collectible sealed story, shown small",
+   "focus": "50% 55%"
+  },
+  "s04office": {
+   "title": "The Company's drawing office in Grauwijk on an August afternoon, years before th",
+   "focus": "50% 55%"
+  },
+  "s04square": {
+   "title": "Grauwijk's market square in late August, years before the move",
+   "focus": "50% 55%"
+  },
+  "s04yard": {
+   "title": "The yard of the Lamb inn in August",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "Nr. 63 · De weesboom",
+   "scene": "s04cover",
+   "tag": "Nr. 63. Afgebroken. Boom: onopgeëist.",
+   "text": [
+    "In Grauwijk heeft elk huis volgens oud gebruik zijn eigen boom in de gemeenteboomgaard, en elke boom is ouder dan zijn huis. Eén boom heeft geen huis. Nummer 63 is veertig jaar geleden afgebroken; zijn grote renet staat nu binnen de erfmuur van het Lam, en de waard wil hem weg voor een stal. Een boom op zijn erf, zegt meneer Coker, is zijn boom.",
+    "De hoeders van de boomgaard willen het met een kaart beslecht zien en hebben jou laten komen. Bij het hek zet een scharensliep die al veertig jaar elke augustus komt een snede op de entmessen van het dorp en toetst elk mes op zijn duimnagel. “Die wil wel,” zegt hij."
+   ],
+   "choices": [
+    {
+     "text": "Als je in de tekenkamer van de Maatschappij de oudste kaart van Grauwijk zoekt,",
+     "short": "Zoek de oudste kaart",
+     "to": 2
+    },
+    {
+     "text": "Als je de scharensliep vraagt wat hij zich herinnert,",
+     "short": "Vraag de scharensliep",
+     "to": 3
+    },
+    {
+     "text": "Als je de muur opmeet zoals hij er staat; een muur is een feit,",
+     "short": "Meet de muur op",
+     "to": 8,
+     "looks": "safe"
+    }
+   ],
+   "nr": 1
+  },
+  "2": {
+   "chapter": "De tekenkamer · De oudste kaart",
+   "scene": "s04office",
+   "tag": "Tekenkamer van de Maatschappij. Kast: donker.",
+   "text": [
+    "Boven de schouw hangt de oudste kaart van Grauwijk, met de initialen E.M.; de boomgaard is erop zo groot als een duimnagel. De oude meneer Hale, die het kantoor veertig jaar beheerde, doet de kast naast de schoorsteen open, waar haar veldbladen liggen.",
+    "Je houdt de lantaarn omhoog: de boomgaard, elke boom genummerd naar zijn huis; naast de renet 63, de muur van het Lam ruim ervandaan. Eraan vastgespeld haar rekening, met een aparte regel voor de inkt. “Negentien was ze,” zegt meneer Hale. “Op de dag dat ze haar blauwe lijn moest weggummen, ging ze op die kruk zitten, schreef één regel achter in haar notitieboekje en zette er een streep onder.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je nummer 63 opzoekt in het kerkboek,",
+     "short": "Lees het kerkboek",
+     "to": 4
+    },
+    {
+     "text": "Als je ‘van de boomgaard’ bij de boom schrijft; nummer 63 bestaat allang niet meer,",
+     "short": "Geef hem aan de boomgaard",
+     "to": 9
+    }
+   ],
+   "nr": 11
+  },
+  "3": {
+   "chapter": "Het boomgaardhek · Veertig zomers",
+   "scene": "s04cover",
+   "tag": "Boomgaardhek. Messen: veertig. Snedes: gewillig.",
+   "text": [
+    "De scharensliep heet Isidore Quayle. Nummer 63? Pargeter, zegt hij zonder op te kijken. Vertrokken de winter voordat hij hier voor het eerst kwam, in allerijl, over de lange weg naar Ellery, en hun ent hebben ze nooit meegenomen. “Ellery,” zegt hij erbij. “Daar ben ik in september. Messen voor de ciderpers.”",
+    "Aan zijn kar hangt een koperen lantaarn met een kleine, keurige deuk in het hengsel. Hij was van blik toen hij op een nacht op een berg ging slapen, zegt hij, en van koper toen hij wakker werd. De deuk heeft hij er nooit uit laten kloppen. “Niks mis mee,” zegt hij, en hij toetst nog een snede op zijn duimnagel. Die wil wel."
+   ],
+   "choices": [
+    {
+     "text": "Als je de boom gaat bekijken vanaf de kant van het Lam,",
+     "short": "Ga naar het Lam",
+     "to": 5
+    },
+    {
+     "text": "Als je de boom aan de boomgaard laat; zijn huis is allang weg,",
+     "short": "Laat hem aan de boomgaard",
+     "to": 9
+    }
+   ],
+   "nr": 8
+  },
+  "4": {
+   "chapter": "De sacristie · Het kerkboek",
+   "scene": "s04square",
+   "tag": "Sacristie. Boek: op slot. Sleutel: kwijt.",
+   "text": [
+    "Het kerkboek woont in de sacristie, in een kist waarvan de sleutel al sinds de oude koning zoek is. Je maakt hem open met de haarspeld van de koster. In een bruin, zorgvuldig handschrift: Nr. 63. Pargeter, William en Ruth, en Ruth de jongere, negen jaar. Vertrokken naar Ellery over de lange weg, februari. Daaronder, in andere inkt: Boom achtergelaten.",
+    "“In allerijl vertrokken,” zegt de koster. “Dat gebeurde veel, de winter dat de mijn stillag.” Door het raam ligt de boomgaard zwaar en goudgeel, en bij het hek zingt de slijpsteen. Enten worden in augustus gesneden en reizen in nat mos. Augustus heeft nog een week."
+   ],
+   "choices": [
+    {
+     "text": "Als je vandaag een ent snijdt, nu het nog augustus is,",
+     "short": "Snijd nu een ent",
+     "to": 6
+    },
+    {
+     "text": "Als je eerst met het kerkboek naar de hoeders gaat,",
+     "short": "Ga naar de hoeders",
+     "to": 7
+    }
+   ],
+   "nr": 7
+  },
+  "5": {
+   "chapter": "Het Lam · Stal gezocht",
+   "scene": "s04yard",
+   "tag": "Het Lam. Erfmuur: vuursteen. Brandnetels: genoeg.",
+   "text": [
+    "Meneer Coker van het Lam is geen schurk, alleen een man die een stal nodig heeft. Hij laat je zijn akten zien, zijn muur en zijn boom, in die volgorde, en de twee paarden van de vrachtrijder, die zullen wonen waar de boom nu staat. De muur is van goede vuursteen, veertig jaar oud, en ligt om de renet als een arm om een schouder.",
+    "~ Dan zie je in het hoge gras binnen de muur de brandnetels: een rechte groene streep, tussen de herberg en de boom. Brandnetels zijn dol op oude kalk. Ze groeien al veertig jaar op de fundering van de eerste muur, als een getuige die niemand heeft opgeroepen."
+   ],
+   "choices": [
+    {
+     "text": "Als je met die streep brandnetels naar de hoeders gaat,",
+     "short": "Ga naar de hoeders",
+     "to": 7
+    },
+    {
+     "text": "Als je de boom aan de hele boomgaard geeft en de ruzie beëindigt,",
+     "short": "Geef hem aan iedereen",
+     "to": 9
+    }
+   ],
+   "nr": 5
+  },
+  "6": {
+   "chapter": "De boomgaard · Nat mos",
+   "scene": "s04cover",
+   "tag": "Ent gesneden. Mos: nat. Post: traag.",
+   "text": [
+    "De scharensliep, Isidore Quayle, leent je zijn oculeermes. “Die wil wel.” Je snijdt aan de zonkant van de renet een oog met een reepje bast en wikkelt het in nat mos en een puntzakje papier, zoals Grauwijk het deed voor elke familie die ooit vertrok. Het is erg klein, voor een boom.",
+    "In nat mos, zegt Isidore, blijft een ent veertien dagen goed. De post van de Maatschappij naar Ellery gaat via de stad en doet er drie weken over. Zelf vertrekt hij morgenvroeg naar Ellery: negen dagen over de lange weg. Hij biedt het niet aan. Hij trekt een riem op zijn kar aan en bestudeert het weer, dat goed is."
+   ],
+   "choices": [
+    {
+     "text": "Als je de ent aan Isidore meegeeft,",
+     "short": "Geef hem aan Isidore",
+     "to": 11
+    },
+    {
+     "text": "Als je hem met de post stuurt, keurig geadresseerd en gefrankeerd,",
+     "short": "Stuur hem per post",
+     "to": 10,
+     "looks": "safe"
+    }
+   ],
+   "nr": 3
+  },
+  "7": {
+   "chapter": "Het plein · De hoeders",
+   "scene": "s04square",
+   "tag": "Bank van de hoeders. Uitspraak: gebruik. Termijn: Sint-Michiel.",
+   "text": [
+    "De hoeders van de boomgaard zitten op de bank voor de kerk: mevrouw Gale, die negentig is en overal een mening over heeft, en meneer Penhallow, die zeventig is en het met haar eens is. Ze horen je aan. Ze horen meneer Coker aan, wat langer duurt. Dan zegt mevrouw Gale wat heel Grauwijk weet: elke boom hoort bij een huis, en elk huis bij zijn familie, waar die ook heen is gegaan.",
+    "“Pargeter,” zegt meneer Penhallow. “Ellery.” Coker spreidt zijn handen. “Laat ze hem dan vóór Sint-Michiel komen halen, dan bouw ik eromheen.” Bij het hek pakt de scharensliep zijn slijpsteen in, en het entseizoen wacht op niemand."
+   ],
+   "choices": [
+    {
+     "text": "Als je vandaag een ent snijdt en de boom naar hen toe stuurt,",
+     "short": "Snijd vandaag een ent",
+     "to": 6
+    },
+    {
+     "text": "Als je de Pargeters een brief schrijft en hen laat beslissen,",
+     "short": "Schrijf de Pargeters",
+     "to": 10
+    }
+   ],
+   "nr": 10
+  },
+  "8": {
+   "chapter": "Een einde",
+   "scene": "s04cover",
+   "tag": "Muur gemeten. Boom: van het Lam. Vuur: heerlijk.",
+   "text": [
+    "Je meet de muur op zoals hij er staat, want een muur is een feit, en deze ligt om de boom heen. Je kaart klopt tot op de duim. Hij geeft de renet aan het Lam, en de hoeders, die om een kaart hebben gevraagd, kunnen er moeilijk tegenin gaan. Meneer Coker bedankt je hartelijk en velt de boom in september.",
+    "~ Appelhout brandt zoet. De hele winter ruikt de gelagkamer van het Lam naar augustus, en de drinkers zeggen wat een heerlijk vuur, en niemand zegt van wie. Ergens woont een familie die veertig jaar geleden in allerijl vertrok en nog altijd geen boom uit Grauwijk heeft, en nu nooit meer."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "Bezit",
+    "kind": "bad",
+    "epilogue": "Tot op de duim nauwkeurig, en veertig jaar ernaast.",
+    "hint": "Muren verhuizen. Vraag wat er eerst stond."
+   },
+   "nr": 4
+  },
+  "9": {
+   "chapter": "Een einde",
+   "scene": "s04cover",
+   "tag": "Boom: van de boomgaard. Appels: op. Enten: overal.",
+   "text": [
+    "Je schrijft ‘van de boomgaard’ bij de renet, omdat zijn huis er niet meer is, en Grauwijk neemt je op je woord. In september is elk kind erin geklommen, heeft elke wesp ervan gesmuld en zijn de appels een maand voordat ze rijp waren al op. Meneer Coker bouwt mopperend zijn stal ergens anders.",
+    "Binnen tien jaar heeft de helft van de tuinen in Grauwijk een tak ervan geënt, voor het geluk. De weesboom heeft meer familie dan welke boom in het dal ook, en geen eigen. Elke augustus kijkt de scharensliep er een hele tijd naar en zegt niets, wat voor hem heel veel is."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "Ieders boom",
+    "kind": "strange",
+    "epilogue": "Van iedereen, en nog altijd van niemand.",
+    "hint": "In Grauwijk hoort een boom bij een huis, ook bij een huis dat er niet meer is."
+   },
+   "nr": 2
+  },
+  "10": {
+   "chapter": "Een einde",
+   "scene": "s04square",
+   "tag": "Op de post. Drie weken. Seizoen: voorbij.",
+   "text": [
+    "De post naar Ellery gaat via de stad en doet er drie weken over. Augustus wacht daar niet op. Ruth Pargeter schrijft in oktober terug, in een zorgvuldig, oud handschrift. Ze was een jonge vrouw toen ze vertrokken. Ze herinnert zich de boom, en de haast, en hoe ze vanaf de kar niet omkeek.",
+    "“Te laat voor dit jaar, denk ik,” schrijft ze, “en voor volgend jaar ben ik te oud. Zeg tegen de boom dat we hem niet vergeten zijn.” Je kaart gaat naar de hoeders, met de eerste muur gestippeld en 63 naast de renet.",
+    "~ De boom blijft staan, gered, en hoort bij een familie die er nooit meer van zal eten."
+   ],
+   "ending": {
+    "no": "III",
+    "title": "Te laat voor dit jaar",
+    "kind": "silver",
+    "epilogue": "Gered op papier. De post was trager dan augustus.",
+    "hint": "Vraag wie er toch al die kant op gaat."
+   },
+   "nr": 6
+  },
+  "11": {
+   "chapter": "Een einde",
+   "scene": "s04cover",
+   "tag": "Ent meegegeven. Negen dagen. Aangeslagen.",
+   "text": [
+    "Isidore neemt het pakje aan, weegt het in zijn hand alsof het een snede nodig heeft, en stopt het in zijn jas. “Die wil wel,” zegt hij. ’s Ochtends duwt hij zijn kar de lange weg op en zingt iets met heel veel coupletten, allemaal over Ellery.",
+    "~ In oktober komt er een brief uit Ellery, in een zorgvuldig, oud handschrift. Ruth Pargeter was een jonge vrouw toen ze vertrokken. De ent is aangeslagen, op de oude wilde appel in haar tuin; ze hoopt dat de boom in Grauwijk het delen niet erg vindt. Meneer Coker bekijkt je kaart en bouwt zijn stal om de renet heen, met een gat in het dak."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "Die wil wel",
+    "kind": "good",
+    "epilogue": "Eén Grauwijk-appel meer in de wereld, en de oude boom nog altijd thuis.",
+    "hint": "Oud gebruik, een scherp mes, de goede weg.",
+    "star": true
+   },
+   "nr": 9
+  }
+ }
+}

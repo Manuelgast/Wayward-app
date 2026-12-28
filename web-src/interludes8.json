@@ -1,0 +1,447 @@
+{
+ "1": {
+  "type": "letter",
+  "lines": {
+   "en": [
+    "A still Sunday in October. Nothing moves.",
+    "The letter in your pocket is in a child’s careful hand."
+   ],
+   "nl": [
+    "Een stille zondag in oktober. Niets verhuist.",
+    "De brief in je zak is in een zorgvuldig kinderhandschrift."
+   ]
+  },
+  "prompt": {
+   "en": "Unfold the letter",
+   "nl": "Vouw de brief open"
+  },
+  "done": {
+   "en": "So here you are: Graywick.",
+   "nl": "Dus ben je hier: Grauwijk."
+  },
+  "text": {
+   "en": [
+    "Please send somebody",
+    "to remember where everything was."
+   ],
+   "nl": [
+    "Stuur alstublieft iemand",
+    "die onthoudt waar alles stond."
+   ]
+  },
+  "sign": "T.",
+  "addr": {
+   "en": "To a Mapmaker. Urgent.",
+   "nl": "Aan een kaartenmaker. Dringend."
+  },
+  "seal": {
+   "color": "none"
+  },
+  "addrNamed": {
+   "en": "To {n}, Mapmaker. Urgent.",
+   "nl": "Aan {n}, kaartenmaker. Dringend."
+  }
+ },
+ "2": {
+  "type": "rope",
+  "lines": {
+   "en": [
+    "Forty hands on one wet rope.",
+    "The bakery creaks like a ship leaving harbour."
+   ],
+   "nl": [
+    "Veertig handen aan één nat touw.",
+    "De bakkerij kraakt als een schip dat de haven uit gaat."
+   ]
+  },
+  "prompt": {
+   "en": "Haul on the rope",
+   "nl": "Trek aan het touw"
+  },
+  "done": {
+   "en": "Up it comes, floury and astonished.",
+   "nl": "Daar komt ze, onder het meel en stomverbaasd."
+  },
+  "x": 80,
+  "y": 47,
+  "bell": [
+   73,
+   49
+  ]
+ },
+ "4": {
+  "type": "wipe",
+  "lines": {
+   "en": [
+    "Fifty winters of coal smoke on the glass.",
+    "Under it, a younger hand than you expected."
+   ],
+   "nl": [
+    "Vijftig winters kolenrook op het glas.",
+    "Daaronder een jongere hand dan je had verwacht."
+   ]
+  },
+  "prompt": {
+   "en": "Wipe the glass",
+   "nl": "Veeg het glas schoon"
+  },
+  "done": {
+   "en": "A thin blue line, and a question.",
+   "nl": "Een dunne blauwe lijn, en een vraag."
+  },
+  "x": null,
+  "y": null
+ },
+ "9": {
+  "type": "turn",
+  "lines": {
+   "en": [
+    "Forty linen sheets, stiff as sails.",
+    "Every gallery signed by the man who cut it."
+   ],
+   "nl": [
+    "Veertig vellen linnen, stijf als zeilen.",
+    "Elke gang gesigneerd door wie hem uithakte."
+   ]
+  },
+  "prompt": {
+   "en": "Turn the sheets",
+   "nl": "Sla de vellen om"
+  },
+  "done": {
+   "en": "North, north, north. Under the town, nothing.",
+   "nl": "Noord, noord, noord. Onder het dorp: niets."
+  },
+  "x": 35,
+  "y": 45
+ },
+ "13": {
+  "type": "trace",
+  "lines": {
+   "en": [
+    "Brule puffs up the headframe ladder ahead of you.",
+    "From up here, the town is a tray of chalk."
+   ],
+   "nl": [
+    "Brule klimt puffend voor je uit de ladder op.",
+    "Van hierboven is het dorp een dienblad van krijt."
+   ]
+  },
+  "prompt": {
+   "en": "Trace the beeches",
+   "nl": "Volg de beuken"
+  },
+  "done": {
+   "en": "From the church, west, into the fields.",
+   "nl": "Van de kerk naar het westen, de velden in."
+  },
+  "path": [
+   [
+    79,
+    20.5
+   ],
+   [
+    73,
+    19
+   ],
+   [
+    67,
+    18.5
+   ],
+   [
+    61,
+    18
+   ],
+   [
+    55,
+    17.5
+   ],
+   [
+    49,
+    16.5
+   ],
+   [
+    43,
+    15.5
+   ],
+   [
+    37,
+    14.5
+   ],
+   [
+    31,
+    14
+   ],
+   [
+    25,
+    14.5
+   ],
+   [
+    19,
+    15.5
+   ]
+  ],
+  "x": 79,
+  "y": 20.5
+ },
+ "14": {
+  "type": "lantern",
+  "lines": {
+   "en": [
+    "The cord pays out through your fingers.",
+    "White chalk, and handwriting, all the way down."
+   ],
+   "nl": [
+    "Het koord glijdt door je vingers.",
+    "Wit krijt, en handschrift, helemaal naar beneden."
+   ]
+  },
+  "prompt": {
+   "en": "Lower the lantern",
+   "nl": "Laat de lantaarn zakken"
+  },
+  "done": {
+   "en": "Fifty years of someone paying attention.",
+   "nl": "Vijftig jaar dat iemand goed oplette."
+  },
+  "x": 20,
+  "y": 47
+ },
+ "16": {
+  "type": "hold",
+  "lines": {
+   "en": [
+    "The church is very quiet without its floor.",
+    "Somewhere under your cheek, something is busy."
+   ],
+   "nl": [
+    "De kerk is heel stil zonder haar vloer.",
+    "Ergens onder je wang is iets druk bezig."
+   ]
+  },
+  "prompt": {
+   "en": "Hold still and listen",
+   "nl": "Houd je stil"
+  },
+  "done": {
+   "en": "Water. Not loud. Not stopping.",
+   "nl": "Water. Zacht. Het houdt niet op."
+  },
+  "x": 55,
+  "y": 54
+ },
+ "17": {
+  "type": "tap",
+  "lines": {
+   "en": [
+    "Twelve cottages under the pit, shoulder to shoulder.",
+    "Crockery in straw. A doorstep scrubbed white."
+   ],
+   "nl": [
+    "Twaalf huisjes onder de mijn, schouder aan schouder.",
+    "Serviesgoed in stro. Een witgeschrobde stoep."
+   ]
+  },
+  "prompt": {
+   "en": "Measure the walls",
+   "nl": "Meet de muren op"
+  },
+  "done": {
+   "en": "Every wall true. Not one crack.",
+   "nl": "Elke muur recht. Geen enkele scheur."
+  },
+  "x": 70,
+  "y": 42
+ },
+ "19": {
+  "type": "trace",
+  "lines": {
+   "en": [
+    "Peg after peg across the wet grass.",
+    "The line does not care about her flowerbeds."
+   ],
+   "nl": [
+    "Knijper na knijper over het natte gras.",
+    "De lijn trekt zich niets aan van haar bloemperken."
+   ]
+  },
+  "prompt": {
+   "en": "Trace the pegs",
+   "nl": "Volg de knijpers"
+  },
+  "done": {
+   "en": "Through the gate, and on down the lane.",
+   "nl": "Het hek door, en verder het laantje in."
+  },
+  "x": 27,
+  "y": 64,
+  "path": [
+   [
+    27,
+    64
+   ],
+   [
+    35,
+    63
+   ],
+   [
+    43,
+    62
+   ],
+   [
+    49,
+    61
+   ],
+   [
+    54,
+    60.5
+   ],
+   [
+    60,
+    59.5
+   ],
+   [
+    65,
+    59
+   ],
+   [
+    69,
+    58
+   ],
+   [
+    73,
+    57.5
+   ],
+   [
+    77,
+    56.5
+   ],
+   [
+    80,
+    56
+   ],
+   [
+    83,
+    55
+   ]
+  ]
+ },
+ "29": {
+  "type": "tap",
+  "lines": {
+   "en": [
+    "Crane’s mallet, Crane’s pegs, Crane’s frown.",
+    "Wet ground takes a peg like a spoon in cream."
+   ],
+   "nl": [
+    "Cranes hamer, Cranes piketten, Cranes frons.",
+    "Natte grond neemt een piket als een lepel in room."
+   ]
+  },
+  "prompt": {
+   "en": "Tap them straight",
+   "nl": "Tik ze recht"
+  },
+  "done": {
+   "en": "Straight. Straight. Leaning again.",
+   "nl": "Recht. Recht. En weer scheef."
+  },
+  "x": 54,
+  "y": 68
+ },
+ "37": {
+  "type": "hold",
+  "lines": {
+   "en": [
+    "The cord is greasy and warm.",
+    "Mags’s eyebrows have gone up into her hat."
+   ],
+   "nl": [
+    "Het koord is vettig en warm.",
+    "Mags’ wenkbrauwen zijn in haar hoed verdwenen."
+   ]
+  },
+  "prompt": {
+   "en": "Hold the whistle",
+   "nl": "Houd de fluit vast"
+  },
+  "done": {
+   "en": "A mile of Graywick, standing still.",
+   "nl": "Een mijl Grauwijk, stokstil."
+  },
+  "x": 44,
+  "y": 62
+ },
+ "46": {
+  "type": "follow",
+  "lines": {
+   "en": [
+    "Grey light, frost on the grass.",
+    "Brule’s lamp goes from leaning peg to leaning peg."
+   ],
+   "nl": [
+    "Grijs licht, rijp op het gras.",
+    "Brules lamp gaat van scheef piket naar scheef piket."
+   ]
+  },
+  "prompt": {
+   "en": "Follow the line",
+   "nl": "Volg de lijn"
+  },
+  "done": {
+   "en": "It stops at a round black hole.",
+   "nl": "Hij houdt op bij een rond, zwart gat."
+  },
+  "seconds": 6,
+  "path": [
+   [
+    54,
+    68
+   ],
+   [
+    51,
+    63
+   ],
+   [
+    49,
+    59
+   ],
+   [
+    48,
+    55
+   ],
+   [
+    48,
+    51
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    48,
+    43
+   ],
+   [
+    49,
+    39
+   ],
+   [
+    50,
+    36
+   ]
+  ],
+  "door": [
+   42,
+   32,
+   60,
+   37
+  ],
+  "keep": {
+   "en": "Keep your finger on Brule’s lamp",
+   "nl": "Houd je vinger op Brules lamp"
+  },
+  "x": 54,
+  "y": 68
+ }
+}

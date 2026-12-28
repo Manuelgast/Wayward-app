@@ -1,0 +1,340 @@
+{
+ "tiers": [
+  {
+   "count": 4,
+   "id": "chalk",
+   "name": {
+    "en": "Chalk Dust",
+    "nl": "Krijtstof"
+   },
+   "desc": {
+    "en": "The page edges dust over chalk-white, with one thin blue line running through them.",
+    "nl": "De randen van de bladzijden worden krijtwit bestoven, met één dunne blauwe lijn erdoorheen."
+   }
+  },
+  {
+   "count": 8,
+   "id": "streetplan",
+   "name": {
+    "en": "The Street Plan",
+    "nl": "Het stratenplan"
+   },
+   "desc": {
+    "en": "Your path map shows the pages you have not found yet as houses still on their rollers.",
+    "nl": "Je padenkaart toont de bladzijden die je nog niet hebt gevonden als huizen die nog op hun rollen staan."
+   }
+  },
+  {
+   "count": 12,
+   "id": "page0",
+   "name": {
+    "en": "Page 0 · Return Address",
+    "nl": "Bladzijde 0 · Afzender"
+   },
+   "desc": {
+    "en": "A page with no house number opens at last.",
+    "nl": "Eindelijk gaat een bladzijde open zonder huisnummer."
+   }
+  }
+ ],
+ "relics": [
+  {
+   "id": "postbox",
+   "page": 1,
+   "where": "text",
+   "icon": "window",
+   "name": {
+    "en": "The Postbox",
+    "nl": "De Brievenbus"
+   },
+   "riddle": {
+    "en": "Graywick’s busiest letterbox has no lid, no slot and no postman.",
+    "nl": "De drukste brievenbus van Grauwijk heeft geen klep, geen gleuf en geen postbode."
+   },
+   "lore": {
+    "en": "The crack in Graywick square opened eleven winters ago: a hair, then a finger, then wide enough for a folded letter. The first person to post one was a boy who owed his sister an apology and could not say it aloud. After that, everybody did. Wishes, debts, a recipe for seed cake, love letters unsigned. Nobody has ever heard one land. The town considers this good manners.",
+    "nl": "De scheur in het plein van Grauwijk ging elf winters geleden open: eerst een haar, dan een vinger, toen breed genoeg voor een opgevouwen brief. De eerste die er een in postte, was een jongen die zijn zus excuses schuldig was en ze niet hardop kon zeggen. Daarna deed iedereen het. Wensen, schulden, een recept voor karwijkoek, ongetekende liefdesbrieven. Niemand heeft er ooit een horen landen. Het dorp vindt dat getuigen van goede manieren."
+   },
+   "rarity": "common",
+   "find": 100.0
+  },
+  {
+   "id": "edda",
+   "page": 4,
+   "where": "text",
+   "icon": "map",
+   "name": {
+    "en": "The Oldest Map",
+    "nl": "De oudste kaart"
+   },
+   "riddle": {
+    "en": "Under fifty winters of smoke, a young hand drew a river where there is none, and then asked it a question.",
+    "nl": "Onder vijftig winters rook tekende een jonge hand een rivier waar er geen is, en stelde haar toen een vraag."
+   },
+   "lore": {
+    "en": "The oldest map of Graywick was made for the Company by a surveyor of nineteen, initialled E.M., who charged by the day and worked fast. It is right to the yard everywhere but one place. Under the market square she drew a thin blue line, and beside it a question mark. The Company asked her to take it out. She did not. Her invoice has a separate line for the ink.",
+    "nl": "De oudste kaart van Grauwijk werd voor de Maatschappij gemaakt door een landmeter van negentien, met de initialen E.M., die per dag rekende en snel werkte. Ze klopt overal tot op de el, op één plek na. Onder het marktplein trok ze een dunne blauwe lijn, met een vraagteken erbij. De Maatschappij vroeg haar die weg te halen. Dat deed ze niet. Op haar rekening staat de inkt op een aparte regel."
+   },
+   "rarity": "common",
+   "find": 33.0
+  },
+  {
+   "id": "drafts",
+   "page": 5,
+   "where": "text",
+   "icon": "quill",
+   "name": {
+    "en": "Eleven Drafts",
+    "nl": "Elf kladjes"
+   },
+   "riddle": {
+    "en": "A careful letter takes a dozen tries, and only the last one gets away.",
+    "nl": "Een zorgvuldige brief kost een dozijn pogingen, en alleen de laatste ontsnapt."
+   },
+   "lore": {
+    "en": "Tilda Fenn found your name in the back of her father’s atlas, in very small print, under “Corrections”. She wrote to you twelve times. The first eleven were not careful enough, or had too many cracks drawn in the margin, or said please only once. Her father posted the twelfth without reading it, as promised. The other eleven are in her desk, in order, as evidence.",
+    "nl": "Tilda Fenn vond jouw naam achter in de atlas van haar vader, in heel kleine letters, onder “Verbeteringen”. Ze schreef je twaalf keer. De eerste elf waren niet zorgvuldig genoeg, of hadden te veel scheuren in de kantlijn, of zeiden maar één keer alsjeblieft. Haar vader postte de twaalfde zonder hem te lezen, zoals beloofd. De andere elf liggen in haar lessenaar, op volgorde, als bewijs."
+   },
+   "rarity": "common",
+   "find": 33.5
+  },
+  {
+   "id": "tally",
+   "page": 6,
+   "where": "text",
+   "icon": "quill",
+   "name": {
+    "en": "The Roller Tally",
+    "nl": "De turflijst"
+   },
+   "riddle": {
+    "en": "Thirty children, one wall, four hundred and six, and an argument.",
+    "nl": "Dertig kinderen, één muur, vierhonderdzes, en ruzie."
+   },
+   "lore": {
+    "en": "Mr Fenn holds that anything counted aloud is learnt twice. His class counted the bakery’s rollers in chorus, chalked the total on its back wall and lost it to the rain two days later. The figure is still disputed. The Haddow twins say four hundred and six. Everyone else says the Haddow twins cannot count past their own fingers, which is true, but unkind, and beside the point.",
+    "nl": "Meester Fenn vindt dat je wat je hardop telt, twee keer leert. Zijn klas telde de rollen onder de bakkerij in koor, zette het totaal met krijt op de achtermuur en raakte het twee dagen later aan de regen kwijt. Over het getal wordt nog altijd gestreden. De tweeling Haddow zegt vierhonderdzes. Alle anderen zeggen dat de tweeling Haddow niet verder kan tellen dan hun eigen vingers, en dat is waar, maar onaardig, en het doet niet ter zake."
+   },
+   "rarity": "rare",
+   "find": 22.5
+  },
+  {
+   "id": "song",
+   "page": 8,
+   "where": "text",
+   "icon": "star",
+   "name": {
+    "en": "The Forty-First Verse",
+    "nl": "Het eenenveertigste couplet"
+   },
+   "riddle": {
+    "en": "Twelve tons pull better for a tune, and the last verse is the one nobody hears.",
+    "nl": "Twaalf ton trekt beter op een deuntje, en het laatste couplet hoort niemand."
+   },
+   "lore": {
+    "en": "“The Long Road to Ellery” has forty-one verses, and Big Mags Ollier knows all of them, though she admits that nineteen to twenty-six may be her own work. An engine pulls better for a song, she says, because a steady tune keeps a steady fire. The last verse is about a house that gets up one night and walks home. She learnt it from her grandmother, who drove horses, and sang it to them.",
+    "nl": "“De lange weg naar Ellery” heeft eenenveertig coupletten, en Grote Mags Ollier kent ze allemaal, al geeft ze toe dat negentien tot en met zesentwintig misschien van haarzelf zijn. Een machine trekt beter op een lied, zegt ze, want een vaste wijs geeft een vast vuur. Het laatste couplet gaat over een huis dat op een nacht opstaat en naar huis loopt. Ze leerde het van haar grootmoeder, die met paarden reed en het voor ze zong."
+   },
+   "rarity": "silver",
+   "find": 11.2
+  },
+  {
+   "id": "plans",
+   "page": 9,
+   "where": "text",
+   "icon": "chisel",
+   "name": {
+    "en": "The Pit Plans",
+    "nl": "De mijnkaarten"
+   },
+   "riddle": {
+    "en": "Forty linen sheets all point one way, and the cleanest is the one under your feet.",
+    "nl": "Veertig vellen linnen wijzen allemaal één kant op, en het schoonste ligt onder je voeten."
+   },
+   "lore": {
+    "en": "Graywick pit was sunk by men who drew as carefully as they cut. Every gallery on the linen sheets is signed by its overman and dated, and the sheets live rolled in a cupboard that smells of camphor. Brule unrolls them on the anniversary of every accident, to read the names. The town sheet has been blank since the day it was drawn. It is the cleanest sheet in the cupboard.",
+    "nl": "De mijn van Grauwijk werd gegraven door mannen die even zorgvuldig tekenden als hakten. Elke gang op de linnen vellen is getekend en gedateerd door de opzichter, en de vellen liggen opgerold in een kast die naar kamfer ruikt. Brule rolt ze uit op de verjaardag van elk ongeluk, om de namen te lezen. Het vel van het dorp is blanco sinds de dag dat het gemaakt werd. Het is het schoonste vel in de kast."
+   },
+   "rarity": "silver",
+   "find": 11.1
+  },
+  {
+   "id": "birthdays",
+   "page": 10,
+   "where": "text",
+   "icon": "brush",
+   "name": {
+    "en": "Tilda’s Register",
+    "nl": "Tilda’s presentielijst"
+   },
+   "riddle": {
+    "en": "A girl who will not count keeps the most exact record in town.",
+    "nl": "Een meisje dat niet wil tellen, houdt de nauwkeurigste boekhouding van het dorp bij."
+   },
+   "lore": {
+    "en": "Tilda Fenn began naming cracks the year the wall above her father’s desk split. She called that one Mr Fenn’s Eyebrow, and he laughed, so she went on. She writes each one down with a name and the day she first saw it, which she calls its birthday. She does not count them. Counting, she says, is for rollers. A crack deserves a name, like anything else that is still growing.",
+    "nl": "Tilda Fenn begon scheuren namen te geven in het jaar dat de muur boven het bureau van haar vader openbarstte. Die noemde ze de Wenkbrauw van meester Fenn, en hij moest lachen, dus ging ze door. Ze schrijft ze allemaal op, met een naam en de dag dat ze hem voor het eerst zag: zijn verjaardag. Tellen doet ze niet. Tellen, zegt ze, is voor rollen. Een scheur verdient een naam, net als alles wat nog groeit."
+   },
+   "rarity": "common",
+   "find": 26.1
+  },
+  {
+   "id": "wellpost",
+   "page": 14,
+   "where": "text",
+   "icon": "lantern",
+   "name": {
+    "en": "The Well Marks",
+    "nl": "De putstrepen"
+   },
+   "riddle": {
+    "en": "Lower a light into the town’s oldest diary, written in chalk by fifty years of thirsty people.",
+    "nl": "Laat een licht zakken in het oudste dagboek van het dorp, met krijt geschreven door vijftig jaar dorstige mensen."
+   },
+   "lore": {
+    "en": "The Graywick well is ninety feet deep and older than the church. For as long as anyone remembers, whoever drew the most water has kept its record on the shaft in chalk: a mark for the height, a date, and now and then a word about the weather on the high moor. The oldest mark anyone can read says only “Wet. Very.” The newest is in Mrs Dunning’s hand.",
+    "nl": "De put van Grauwijk is negentig voet diep en ouder dan de kerk. Zolang iemand zich herinnert, houdt wie er het meeste water put het peil bij, met krijt op de schachtwand: een streep voor de hoogte, een datum, en af en toe een woord over het weer op de hoge heide. De oudste streep die nog te lezen is, zegt alleen: “Nat. Erg.” De nieuwste staat er in het handschrift van mevrouw Dunning."
+   },
+   "rarity": "common",
+   "find": 22.9
+  },
+  {
+   "id": "murmur",
+   "page": 16,
+   "where": "text",
+   "icon": "boat",
+   "name": {
+    "en": "The Humming Church",
+    "nl": "De neuriënde kerk"
+   },
+   "riddle": {
+    "en": "Take up the floor of a quiet building and listen to what keeps it company.",
+    "nl": "Til de vloer op van een stil gebouw en luister naar wie het gezelschap houdt."
+   },
+   "lore": {
+    "en": "Old Pask’s father, sexton before him, said the church hummed, and the town took it as a compliment. Brides were told it was lucky. Children dropped pins between the flagstones to hear them go. The man who came each spring to tune the harmonium tuned it a quarter-tone flat, in sympathy. Pask finds it restful. On still nights, he says, the church sounds like a kettle thinking about it.",
+    "nl": "De vader van de oude Pask, koster vóór hem, zei dat de kerk neuriede, en het dorp vatte dat op als een compliment. Bruiden kregen te horen dat het geluk bracht. Kinderen lieten spelden tussen de vloerstenen vallen om ze te horen gaan. De man die elk voorjaar het harmonium kwam stemmen, stemde het een kwarttoon lager, uit medeleven. Pask vindt het rustgevend. Op windstille avonden, zegt hij, klinkt de kerk als een ketel die erover nadenkt."
+   },
+   "rarity": "rare",
+   "find": 16.1
+  },
+  {
+   "id": "fork",
+   "page": 19,
+   "where": "text",
+   "icon": "compass",
+   "name": {
+    "en": "The Hazel Fork",
+    "nl": "De wichelroede"
+   },
+   "riddle": {
+    "en": "Two arms, one stem, a widow’s grip, and a town that laughs at it kindly.",
+    "nl": "Twee armen, één steel, de greep van een weduwe, en een dorp dat er vriendelijk om lacht."
+   },
+   "lore": {
+    "en": "A dowsing fork is cut from hazel in winter, two arms and a stem, and held palms up, loosely, as if it might fly. Agathe Lusk cut hers at fourteen and has found forty-one wells with it, every one still drawing. Her husband carried her lunch on the long jobs and never once laughed. After he died, people stopped asking. She dowses her own garden every spring, to keep her hand in.",
+    "nl": "Een wichelroede snijd je in de winter uit hazelaar, twee armen en een steel, en je houdt hem losjes vast, handpalmen omhoog, alsof hij kan wegvliegen. Agathe Lusk sneed de hare op haar veertiende en vond er eenenveertig putten mee, die allemaal nog water geven. Haar man bracht haar eten bij de lange klussen en lachte nooit één keer. Na zijn dood vroeg niemand haar meer. Elk voorjaar loopt ze haar eigen tuin af, om het niet te verleren."
+   },
+   "rarity": "rare",
+   "find": 19.0
+  },
+  {
+   "id": "grafts",
+   "page": 23,
+   "where": "text",
+   "icon": "moon",
+   "name": {
+    "en": "Graywick Grafts",
+    "nl": "Grauwijkse enten"
+   },
+   "riddle": {
+    "en": "Every house takes its tree with it, one green twig at a time.",
+    "nl": "Elk huis neemt zijn boom mee, één groen twijgje tegelijk."
+   },
+   "lore": {
+    "en": "Graywick’s orchard belongs to nobody and everybody: each house has a tree by custom, and each tree is older than the house it belongs to. When a family left the valley, they always took a graft in wet moss, to start their tree again wherever they ended up. There are Graywick apples in three countries. Nobody had ever thought of a whole town taking grafts at once. The knives have been sharpened since August.",
+    "nl": "De boomgaard van Grauwijk is van niemand en van iedereen: elk huis heeft volgens oud gebruik een boom, en elke boom is ouder dan zijn huis. Als een gezin het dal verliet, nam het altijd een entrijs in nat mos mee, om zijn boom opnieuw te beginnen waar het ook terechtkwam. Er groeien Grauwijkse appels in drie landen. Dat een heel dorp tegelijk zou enten, was nog nooit iemand ingevallen. De messen worden al sinds augustus geslepen."
+   },
+   "rarity": "common",
+   "find": 38.0
+  },
+  {
+   "id": "leaning",
+   "page": 29,
+   "where": "text",
+   "icon": "compass",
+   "name": {
+    "en": "The Leaning Pegs",
+    "nl": "De scheve piketten"
+   },
+   "riddle": {
+    "en": "Knock them straight as often as you like; they keep turning to listen.",
+    "nl": "Sla ze zo vaak recht als je wilt; ze draaien zich steeds weer om om te luisteren."
+   },
+   "lore": {
+    "en": "Survey pegs are cut from ash, a foot long, pointed at one end and whitewashed at the other, and driven in with a mallet by a man counting under his breath. A good peg stands as long as it is needed and comes out clean. Mr Crane has driven, by his own count, nine thousand and four. He keeps a record of every one that leaned. Until Wednesday, the record ran to two.",
+    "nl": "Landmeterspiketten worden uit essenhout gesneden, een voet lang, aan de ene kant gepunt en aan de andere kant gewit, en ingeslagen met een houten hamer door een man die binnensmonds telt. Een goed piket blijft staan zolang het nodig is en komt er schoon weer uit. Meneer Crane heeft er naar eigen telling negenduizendvier ingeslagen. Hij houdt bij welke scheef gingen staan. Tot woensdag stond de teller op twee."
+   },
+   "rarity": "rare",
+   "find": 12.7
+  },
+  {
+   "id": "cartwheel",
+   "page": 30,
+   "where": "text",
+   "icon": "eye",
+   "name": {
+    "en": "Plough-Down",
+    "nl": "Ploegzak"
+   },
+   "riddle": {
+    "en": "In the next field, after rain, the ground opens a mouth and minds its manners.",
+    "nl": "In het volgende veld doet de grond na regen een mond open, en blijft daarbij keurig."
+   },
+   "lore": {
+    "en": "Farmers west of Graywick have always had holes. They open after heavy rain, round and neat, and close again over a year or two, stuffed with brush, stones and the occasional regretted bicycle. Mr Abbott’s grandfather lost a plough in one and named the field after it: on the old maps it is still Plough-Down. Nobody thinks much of them. Round here they are as ordinary as rain.",
+    "nl": "De boeren ten westen van Grauwijk hebben altijd gaten gehad. Ze gaan open na zware regen, rond en keurig, en sluiten zich weer in een jaar of twee, volgestopt met rijshout, stenen en af en toe een fiets waar iemand spijt van had. De grootvader van meneer Abbott verloor er een ploeg in en noemde het veld ernaar: op de oude kaarten heet het nog altijd Ploegzak. Niemand maalt erom. Hier zijn ze zo gewoon als regen."
+   },
+   "rarity": "gold",
+   "find": 9.7
+  },
+  {
+   "id": "beacon",
+   "page": 33,
+   "where": "text",
+   "icon": "lantern",
+   "name": {
+    "en": "The Beacon Stone",
+    "nl": "De bakensteen"
+   },
+   "riddle": {
+    "en": "On the hill nobody wants, something has stood up straight for three hundred years.",
+    "nl": "Op de heuvel die niemand wil, staat al driehonderd jaar iets kaarsrecht."
+   },
+   "lore": {
+    "en": "In the old wars the beacons on the hills carried news faster than any rider: a fire on one hill, then the next, all the way to the capital within the hour. Beacon Hill’s stone was set to hold the fire-basket. Nobody has lit it for three hundred years. It stands as straight as the day it was raised. The sheep use it to scratch against, and it lets them.",
+    "nl": "In de oude oorlogen brachten de bakens op de heuvels het nieuws sneller over dan welke ruiter ook: een vuur op de ene heuvel, dan op de volgende, binnen het uur tot in de hoofdstad. De steen op de Bakenheuvel werd gezet om de vuurkorf te dragen. Al driehonderd jaar heeft niemand hem aangestoken. Hij staat zo recht als op de dag dat hij werd opgericht. De schapen schuren zich ertegen, en hij laat ze."
+   },
+   "rarity": "common",
+   "find": 29.5
+  }
+ ],
+ "secret": {
+  "title": {
+   "en": "Page 0 · Return Address",
+   "nl": "Bladzijde 0 · Afzender"
+  },
+  "label": {
+   "en": "A parcel, addressed to you",
+   "nl": "Een pakje, aan jou geadresseerd"
+  },
+  "text": {
+   "en": "Weeks later, somewhere else, a parcel finds you: brown paper, string, a postmark too frosted to read. Inside is a map, beautifully drawn, of a place that has no name yet: a coast, a valley, a road that simply stops. Nothing on it is labelled. You turn the wrapping over for the sender and read the return address twice. It is yours, in your own hand.",
+   "nl": "Weken later, ergens anders, vindt een pakje je: bruin papier, touw, een poststempel die te berijpt is om te lezen. Erin zit een kaart, prachtig getekend, van een plek die nog geen naam heeft: een kust, een dal, een weg die gewoon ophoudt. Er staat nergens iets bij. Je draait het pakpapier om, op zoek naar de afzender, en leest het adres twee keer. Het is het jouwe, in je eigen handschrift."
+  },
+  "sign": {
+   "en": "The Wayward story continues.",
+   "nl": "Het Wayward-verhaal gaat verder."
+  }
+ }
+}

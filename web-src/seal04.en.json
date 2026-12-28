@@ -1,0 +1,271 @@
+{
+ "id": "seal-04",
+ "title": "The Orphan Tree",
+ "series": "The Veyra Cycle · Sealed Story",
+ "imprint": "A Wayward Original",
+ "tagline": "An apple tree with no house, an innkeeper who needs a stable, and one week of August left.",
+ "start": 1,
+ "scenes": {
+  "orchard": {
+   "title": "The common orchard in autumn",
+   "focus": "50% 55%"
+  },
+  "drawingoffice": {
+   "title": "The Company’s drawing office",
+   "focus": "50% 55%"
+  },
+  "square": {
+   "title": "The market square with the crack",
+   "focus": "50% 55%"
+  },
+  "s04cover": {
+   "title": "This is also the envelope art of a collectible sealed story, shown small",
+   "focus": "50% 55%"
+  },
+  "s04office": {
+   "title": "The Company's drawing office in Graywick on an August afternoon, years before th",
+   "focus": "50% 55%"
+  },
+  "s04square": {
+   "title": "Graywick's market square in late August, years before the move",
+   "focus": "50% 55%"
+  },
+  "s04yard": {
+   "title": "The yard of the Lamb inn in August",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "No. 63 · The Orphan Tree",
+   "scene": "s04cover",
+   "tag": "No. 63. Pulled down. Tree: unclaimed.",
+   "text": [
+    "In Graywick every house has its tree in the common orchard, and every tree is older than its house. One tree has no house. No. 63 came down forty years ago; its big russet stands inside the yard wall of the Lamb, whose landlord wants it down for a stable. A tree in his yard, says Mr Coker, is his tree.",
+    "The orchard wardens want it settled by map, and have sent for you. At the gate a knife-grinder who has come every August for forty years is putting an edge on the town’s grafting knives, testing each on his thumbnail. “Willing,” he says."
+   ],
+   "choices": [
+    {
+     "text": "If you look for the oldest map of Graywick in the Company’s drawing office,",
+     "short": "Find the oldest map",
+     "to": 2
+    },
+    {
+     "text": "If you ask the knife-grinder what he remembers,",
+     "short": "Ask the knife-grinder",
+     "to": 3
+    },
+    {
+     "text": "If you measure the wall as it stands; a wall is a fact,",
+     "short": "Measure the wall",
+     "to": 8,
+     "looks": "safe"
+    }
+   ],
+   "nr": 1
+  },
+  "2": {
+   "chapter": "The Drawing Office · The Oldest Map",
+   "scene": "s04office",
+   "tag": "Company drawing office. Cupboard: dark.",
+   "text": [
+    "Over the fireplace hangs the oldest map of Graywick, initialled E.M., with the orchard the size of a thumbnail. Old Mr Hale, who kept the office forty years, opens the cupboard beside the chimney, where her field sheets are.",
+    "You raise the lantern: the orchard, every tree numbered with its house; beside the russet, 63, the Lamb’s wall well short of it. Pinned to it, her invoice, with a separate line for the ink. “Nineteen, she was,” says Mr Hale. “The day they asked her to rub out her blue line, she sat on that stool, wrote one line in the back of her notebook and underlined it.”"
+   ],
+   "choices": [
+    {
+     "text": "If you look up No. 63 in the parish book,",
+     "short": "Read the parish book",
+     "to": 4
+    },
+    {
+     "text": "If you write “the orchard’s” beside the tree; No. 63 is long gone,",
+     "short": "Give it to the orchard",
+     "to": 9
+    }
+   ],
+   "nr": 11
+  },
+  "3": {
+   "chapter": "The Orchard Gate · Forty Augusts",
+   "scene": "s04cover",
+   "tag": "Orchard gate. Knives: forty. Edges: willing.",
+   "text": [
+    "The knife-grinder is Isidore Quayle. No. 63? Pargeter, he says, without looking up. Gone the winter before he first came, to Ellery by the long road, in a hurry, and never took their graft. “Ellery,” he adds. “I’m there by September. Cider knives.”",
+    "On his barrow hangs a brass lantern with a small, neat dent in its handle. It was tin when he went to sleep one night on a mountain, he says, and brass when he woke. He has never had the dent knocked out. “Nothing wrong with it,” he says, and tests another edge on his thumbnail, and finds it willing."
+   ],
+   "choices": [
+    {
+     "text": "If you go and look at the tree from the Lamb’s side of the wall,",
+     "short": "Visit the Lamb’s yard",
+     "to": 5
+    },
+    {
+     "text": "If you leave the tree to the orchard; its house is long gone,",
+     "short": "Leave it to the orchard",
+     "to": 9
+    }
+   ],
+   "nr": 8
+  },
+  "4": {
+   "chapter": "The Vestry · The Parish Book",
+   "scene": "s04square",
+   "tag": "Vestry. Book: locked. Key: lost.",
+   "text": [
+    "The parish book lives in the vestry in a box whose key has been lost since the old king. You open it with the verger’s hairpin. In a brown, careful hand: No. 63. Pargeter, William and Ruth, and Ruth the younger, aged nine. Gone to Ellery by the long road, February. Below, in another ink: Tree left.",
+    "“Left in a hurry,” says the verger. “There was a lot of that, the winter the pit stood idle.” Through the window the orchard is heavy and gold, and the grinder’s wheel is singing at the gate. Grafts are cut in August and travel in wet moss. August has a week left."
+   ],
+   "choices": [
+    {
+     "text": "If you cut a graft today, while it is still August,",
+     "short": "Cut a graft now",
+     "to": 6
+    },
+    {
+     "text": "If you take the parish book’s word to the wardens first,",
+     "short": "Go to the wardens",
+     "to": 7
+    }
+   ],
+   "nr": 7
+  },
+  "5": {
+   "chapter": "The Lamb · A Stable Wanted",
+   "scene": "s04yard",
+   "tag": "The Lamb. Yard wall: flint. Nettles: plenty.",
+   "text": [
+    "Mr Coker of the Lamb is not a villain, only a man who needs a stable. He shows you his deeds, his wall and his tree, in that order, and the carrier’s two horses who will live where the tree stands. The wall is good flint, forty years old, and goes round the russet like an arm round a shoulder.",
+    "~ Then, in the long grass inside it, you see the nettles: a straight green line of them, running between the inn and the tree. Nettles love old mortar. They have grown on the footings of the first wall for forty years, like a witness nobody thought to call."
+   ],
+   "choices": [
+    {
+     "text": "If you take the line of nettles to the orchard wardens,",
+     "short": "Go to the wardens",
+     "to": 7
+    },
+    {
+     "text": "If you give the tree to the whole orchard and end the quarrel,",
+     "short": "Give it to everyone",
+     "to": 9
+    }
+   ],
+   "nr": 5
+  },
+  "6": {
+   "chapter": "The Orchard · Wet Moss",
+   "scene": "s04cover",
+   "tag": "Graft cut. Moss: wet. Post: slow.",
+   "text": [
+    "The knife-grinder, Isidore Quayle, lends you his budding knife. “Willing.” You cut a bud and a sliver of bark from the russet’s sunny side and wrap it in wet moss and a twist of paper, as Graywick has done for every family that ever left. It is very small, to be a tree.",
+    "In wet moss, says Isidore, a graft keeps a fortnight. The Company’s post to Ellery goes round by the city and takes three weeks. He himself leaves for Ellery in the morning: nine days by the long road. He does not offer. He tightens a strap on his barrow and studies the weather, which is fine."
+   ],
+   "choices": [
+    {
+     "text": "If you give the graft to Isidore to carry,",
+     "short": "Give it to Isidore",
+     "to": 11
+    },
+    {
+     "text": "If you send it by the post, properly addressed and paid,",
+     "short": "Send it by post",
+     "to": 10,
+     "looks": "safe"
+    }
+   ],
+   "nr": 3
+  },
+  "7": {
+   "chapter": "The Square · The Wardens",
+   "scene": "s04square",
+   "tag": "Wardens’ bench. Verdict: custom. Deadline: Michaelmas.",
+   "text": [
+    "The orchard wardens sit on the bench outside the church: Mrs Gale, who is ninety and has opinions, and Mr Penhallow, who is seventy and agrees with them. They hear you out. They hear Mr Coker out, which takes longer. Then Mrs Gale says what all Graywick knows: every tree belongs to a house, and every house to its family, wherever it has gone.",
+    "“Pargeters,” says Mr Penhallow. “Ellery.” Coker spreads his hands. “Then let them come for it by Michaelmas, and I’ll build round it.” By the gate the knife-grinder is packing up his wheel, and the grafting season waits for nobody."
+   ],
+   "choices": [
+    {
+     "text": "If you cut a graft today and send the tree to them,",
+     "short": "Cut a graft today",
+     "to": 6
+    },
+    {
+     "text": "If you write to the Pargeters and let them decide,",
+     "short": "Write to them",
+     "to": 10
+    }
+   ],
+   "nr": 10
+  },
+  "8": {
+   "chapter": "An ending",
+   "scene": "s04cover",
+   "tag": "Wall measured. Tree: the Lamb’s. Fire: lovely.",
+   "text": [
+    "You measure the wall as it stands, because a wall is a fact, and this one goes round the tree. Your map is accurate to the inch. It gives the russet to the Lamb, and the wardens, who asked for a map, cannot very well argue with one. Mr Coker thanks you warmly and fells the tree in September.",
+    "~ Apple wood burns sweet. All that winter the Lamb’s parlour smells of August, and the drinkers say what a lovely fire, and nobody says whose. Somewhere, a family who left in a hurry forty years ago still has no Graywick tree, and now never will."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "Possession",
+    "kind": "bad",
+    "epilogue": "Accurate to the inch, and wrong by forty years.",
+    "hint": "Walls move. Ask what stood there first."
+   },
+   "nr": 4
+  },
+  "9": {
+   "chapter": "An ending",
+   "scene": "s04cover",
+   "tag": "Tree: the orchard’s. Apples: gone. Grafts: everywhere.",
+   "text": [
+    "You write “the orchard’s” beside the russet, since its house is gone, and Graywick takes you at your word. By September every child has climbed it, every wasp has dined on it, and the apples have gone a month before they were ripe. Mr Coker builds his stable somewhere else, muttering.",
+    "Within ten years half the gardens in Graywick have a branch of it grafted on, for luck. The orphan tree has more family than any tree in the valley, and none of it its own. Every August the knife-grinder looks at it a long moment and says nothing, which from him is a great deal."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "Everybody’s Tree",
+    "kind": "strange",
+    "epilogue": "Everyone’s tree, and still nobody’s.",
+    "hint": "In Graywick a tree belongs to a house, even a house that has gone."
+   },
+   "nr": 2
+  },
+  "10": {
+   "chapter": "An ending",
+   "scene": "s04square",
+   "tag": "Posted. Three weeks. Season: over.",
+   "text": [
+    "The post to Ellery goes round by the city and takes three weeks. August does not wait for it. Ruth Pargeter writes back in October in a careful, elderly hand. She was a young wife when they left. She remembers the tree, and the hurry, and not looking back from the cart.",
+    "“Too late for this year, I think,” she writes, “and I am too old for next. Tell the tree we did not forget it.” Your map goes to the wardens with the first wall dotted in and 63 beside the russet.",
+    "~ The tree stands, saved, belonging to a family who will never eat from it again."
+   ],
+   "ending": {
+    "no": "III",
+    "title": "Too Late for This Year",
+    "kind": "silver",
+    "epilogue": "Saved on paper. The post was slower than August.",
+    "hint": "Ask who is already going that way."
+   },
+   "nr": 6
+  },
+  "11": {
+   "chapter": "An ending",
+   "scene": "s04cover",
+   "tag": "Graft carried. Nine days. Taken.",
+   "text": [
+    "Isidore takes the little parcel, weighs it in his palm as if it might want an edge, and tucks it in his coat. “Willing,” he says. In the morning he wheels his barrow up the long road, singing something with a great many verses, all about Ellery.",
+    "~ In October a letter comes from Ellery in a careful, elderly hand. Ruth Pargeter was a young wife when they left. The graft has taken, on the old crab in her yard; she hopes the tree in Graywick does not mind sharing. Mr Coker, shown your map, builds his stable round the russet, with a hole in the roof."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "Willing",
+    "kind": "good",
+    "epilogue": "One more Graywick apple in the world, and the old tree still at home.",
+    "hint": "Old custom, a sharp knife, the right road.",
+    "star": true
+   },
+   "nr": 9
+  }
+ }
+}

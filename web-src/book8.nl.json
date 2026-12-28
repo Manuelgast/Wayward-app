@@ -1,0 +1,1241 @@
+{
+ "id": "town-on-rollers",
+ "title": "Het Dorp op Rollen",
+ "series": "De Veyra-cyclus · Boek VIII",
+ "imprint": "Een Wayward-uitgave",
+ "tagline": "Negentig huizen. Eén week. Twee mijl stoppelveld. Teken alles voordat het verhuist.",
+ "warning": "Lees dit boek niet van voor naar achter. Aan het eind van elke bladzijde beslis jij wat er gebeurt. Sommige keuzes verhuizen een heel dorp. Andere laten één huis achter.",
+ "start": 1,
+ "scenes": {
+  "square": {
+   "title": "Het marktplein met de scheur",
+   "focus": "50% 55%"
+  },
+  "lowerrow": {
+   "title": "De Benedenrij, de mijnwerkershuisjes",
+   "focus": "50% 55%"
+  },
+  "pithead": {
+   "title": "De schachtbok op de heuvel",
+   "focus": "50% 55%"
+  },
+  "rollers": {
+   "title": "Een huis op rollen in de stoppels",
+   "focus": "50% 55%"
+  },
+  "traction": {
+   "title": "De stoomtrekker Volharding",
+   "focus": "50% 55%"
+  },
+  "orchard": {
+   "title": "De boomgaard in de herfst",
+   "focus": "50% 55%"
+  },
+  "church": {
+   "title": "De kerk op rails",
+   "focus": "50% 55%"
+  },
+  "drawingoffice": {
+   "title": "De tekenkamer van de Maatschappij",
+   "focus": "50% 55%"
+  },
+  "newsite": {
+   "title": "De Lange Braak en haar piketten",
+   "focus": "50% 55%"
+  },
+  "schoolroom": {
+   "title": "Het schoollokaal",
+   "focus": "50% 55%"
+  },
+  "agathe": {
+   "title": "Nummer 14 en de tuin van Agathe",
+   "focus": "50% 55%"
+  },
+  "crack": {
+   "title": "De scheuren van Tilda",
+   "focus": "50% 55%"
+  },
+  "beaconhill": {
+   "title": "De ruwe helling van de Bakenheuvel",
+   "focus": "50% 55%"
+  },
+  "parade": {
+   "title": "Het hele dorp over de velden bij zonsondergang",
+   "focus": "50% 55%"
+  },
+  "hilltown": {
+   "title": "Sunset on Beacon Hill",
+   "focus": "50% 55%"
+  },
+  "leaningpegs": {
+   "title": "Long Fallow at first grey light after rain, frost on the grass",
+   "focus": "50% 55%"
+  },
+  "sinkhole": {
+   "title": "In the next field after rain",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "Zondag · Niets verhuist",
+   "scene": "square",
+   "tag": "Zondag. Niets verhuist. Alles ingepakt.",
+   "text": [
+    "De brief in je zak is geschreven in een zorgvuldig kinderhandschrift. Het kind vraagt om “iemand die onthoudt waar alles stond”, en dus ben je hier: Grauwijk, een dorp van krijt en kolen in een dal vol bruine beuken, op een stille zondag in oktober. Alle huizen zijn ingepakt, op één na. De andere dragen hun nummer in verse witkalk, als pakketten. Morgen gaan ze op rollen naar het westen, twee mijl, een voor een.",
+    "Hector Brule, mijndirecteur van de Maatschappij, laat je het plein zien en [[postbox|een scheur waar je een brief in kunt posten]].",
+    "~ Iemand heeft dat ook gedaan. “De mijn, denken we,” zegt hij. “Dus de Maatschappij betaalt.” Hij neemt je aan om het dorp precies op te meten, zodat het straks net zo kan worden neergezet."
+   ],
+   "choices": [
+    {
+     "text": "Als je begint waar het schema begint, bij nummer 1, de bakkerij,",
+     "short": "Begin bij de bakkerij",
+     "to": 2
+    },
+    {
+     "text": "Als je wilt zien wat het kantoor van de Maatschappij al heeft,",
+     "short": "Ga naar het kantoor",
+     "to": 4
+    },
+    {
+     "text": "Als je het kind gaat zoeken dat je heeft geschreven,",
+     "short": "Zoek het kind op",
+     "to": 5
+    }
+   ],
+   "nr": 1
+  },
+  "2": {
+   "chapter": "Nr. 1 · De bakkerij verhuist",
+   "scene": "rollers",
+   "tag": "Nr. 1. De bakkerij. Verhuist maandag, als eerste.",
+   "text": [
+    "Nell Tunney heeft deze maandagochtend om drie uur gebakken, in de oude oven, op de oude plek, en de broden koelen af op de vensterbanken terwijl de dommekrachten eronder gaan. De halve straat is komen trekken. Je neemt een plaats in aan het touw, tussen de smid en een jongen die steeds sorry zegt voor zijn ellebogen.",
+    "Op het teken komt de bakkerij een duim omhoog, zucht meel uit elke naad en zakt op haar rollen neer als een kip op haar eieren. Grote Mags Ollier rijdt haar stoomtrekker zingend achteruit, tot vlak ervoor. Nell loopt naast haar huis en houdt de voordeur open, zodat het brood kan zien waar het heen gaat."
+   ],
+   "choices": [
+    {
+     "text": "Als je naast de bakkerij over de stoppels meeloopt,",
+     "short": "Loop mee met de bakkerij",
+     "to": 6
+    },
+    {
+     "text": "Als je naast Grote Mags op haar stoomtrekker klimt,",
+     "short": "Rijd mee met Mags",
+     "to": 8
+    },
+    {
+     "text": "Als je achterblijft om de kale grond op te meten waar ze stond,",
+     "short": "Meet de kale grond op",
+     "to": 10
+    }
+   ],
+   "nr": 29
+  },
+  "3": {
+   "chapter": "Een einde",
+   "scene": "traction",
+   "tag": "Volharding. Nu twee machinisten.",
+   "text": [
+    "Mags leert je haar te besturen: de regulateur, het stuurwiel waar je allebei je armen voor nodig hebt, de manier om een heuvel om te praten. Woensdag kun je twaalf ton op een rechte lijn houden. Vrijdag kun je drie coupletten zingen zonder rook in te slikken.",
+    "Het dorp verhuist zonder zijn kaart. Brule tekent er een uit zijn hoofd, vriendelijk en verkeerd, en niemand vindt het erg, want de ruzie erover houdt iedereen warm. Als Mags doortrekt naar haar volgende klus, een steengroeve in het noorden, ga je mee als stoker. Je leert alle eenenveertig coupletten. Bij het laatste schiet je nog altijd vol."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "Stoker",
+    "kind": "strange",
+    "epilogue": "Je kwam om een dorp te onthouden en leerde in plaats daarvan een lied.",
+    "hint": "Meerijden op de machine is nog niet de weg kiezen."
+   },
+   "nr": 38
+  },
+  "4": {
+   "chapter": "Nr. 40 · Het kantoor van de Maatschappij",
+   "scene": "drawingoffice",
+   "tag": "Nr. 40. Kantoor. Verhuist vrijdag.",
+   "text": [
+    "De tekenkamer ruikt naar pijptabak en puntenslijpsel. Meneer Cranes plan van het nieuwe dorp is over twee tafels gespeld: de oude straten precies op de nieuwe grond gelegd, kavel voor kavel, met in de kantlijn, in zijn kaarsrechte hand: “vlak, droog, ideaal”. Je instructies zitten in de hoek geklemd. Alles opmeten. Niets veranderen.",
+    "Boven de schouw hangt [[edda|de oudste kaart van Grauwijk, met de initialen E.M.]], achter glas dat grijs is van de kolenrook. Onder het marktplein heeft iemand een dunne blauwe lijn getekend, met ernaast, heel klein, een vraagteken. Brule slaapt in zijn stoel bij het haardscherm, een koude pijp in de hand."
+   ],
+   "choices": [
+    {
+     "text": "Als je meteen alles begint op te meten,",
+     "short": "Begin met meten",
+     "to": 21
+    },
+    {
+     "text": "Als je Brule wekt voor de mijnkaarten,",
+     "short": "Vraag naar de mijnkaarten",
+     "to": 9
+    },
+    {
+     "text": "Als je de grond gaat bekijken die Crane koos,",
+     "short": "Bekijk de nieuwe grond",
+     "to": 24
+    }
+   ],
+   "nr": 36
+  },
+  "5": {
+   "chapter": "Nr. 31 · De school",
+   "scene": "schoolroom",
+   "tag": "Nr. 31. De school. Verhuist woensdag.",
+   "text": [
+    "De klas van meester Fenn telt rollen door het raam, in koor, en raakt in koor de tel kwijt. Op het bord staat de aardrijkskunde van maandag: “De Loze. Ontspringt op de hoge heide. Gaat onder bij de Slokgaten. Komt boven bij Ebmond, negen mijl verder. Niemand weet de weg.” Daaronder heeft iemand een vis met een hoed getekend.",
+    "Tilda Fenn, negen, telt niet mee. Zij tekent een scheur. In haar lessenaar liggen onder de kleurkrijtjes [[drafts|elf kladjes van één brief]]; de twaalfde zit in jouw zak. Ze kijkt je aan alsof je te laat bent, en volgens haar ben je dat ook. “Mevrouw Lusk op nummer 14 gaat niet mee,” zegt ze. “Niemand krijgt haar weg.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je Tilda haar scheuren laat aanwijzen,",
+     "short": "Volg Tilda",
+     "to": 10
+    },
+    {
+     "text": "Als je met de klas naar buiten gaat om rollen te tellen,",
+     "short": "Tel de rollen",
+     "to": 6
+    },
+    {
+     "text": "Als je mevrouw Lusk opzoekt op nummer 14, die niet wil verhuizen,",
+     "short": "Ga naar nummer 14",
+     "to": 12
+    }
+   ],
+   "nr": 45
+  },
+  "6": {
+   "chapter": "Nr. 1 · Over de stoppels",
+   "scene": "rollers",
+   "tag": "Nr. 1. Onderweg. Brood nog warm.",
+   "text": [
+    "De bakkerij steekt het eerste veld over in wandeltempo, met rokende schoorsteen. Telkens als achteraan een rol vrijkomt, rennen twee jongens hem naar voren, en zo verder, het hele eind: een huis dat loopt op stammen die het zelf voor zich neerlegt. Roeken vliegen op en strijken weer neer. De stoppels knerpen als beschuit.",
+    "De klas van meester Fenn houdt [[tally|de turflijst van de rollen]] bij in krijt op de achtermuur van de bakkerij: vierhonderdzes bij het tweede hek, en ruzie. Nell deelt de gebroken broden uit. Voor je ligt de nieuwe grond, bleek en vlak onder een wijde lucht. Achter je wacht het dal met zijn ingepakte huizen, als een gezin op een perron."
+   ],
+   "choices": [
+    {
+     "text": "Als je met de bakkerij doorgaat naar haar nieuwe kavel,",
+     "short": "Ga door naar de kavel",
+     "to": 24
+    },
+    {
+     "text": "Als je met de lege rollen teruggaat voor de volgende huizen,",
+     "short": "Ga terug voor meer",
+     "to": 23
+    },
+    {
+     "text": "Als je langs de mijnwerkershuisjes naar huis loopt,",
+     "short": "Loop langs de huisjes",
+     "to": 17
+    }
+   ],
+   "nr": 2
+  },
+  "7": {
+   "chapter": "Een einde",
+   "scene": "pithead",
+   "tag": "De mijn. Gesloten. Bij besluit.",
+   "text": [
+    "Je naam staat heel officieel onder die van Brule. Het bestuur leest het rapport, sluit de mijn en betaalt alles, royaal, zoals besturen doen als ze bang zijn. Tegen midwinter zitten tweehonderd man zonder werk. Het dorp verhuist toch, naar de Lange Braak, precies volgens plan.",
+    "In het voorjaar begint de nieuwe kerkdeur te klemmen. Niemand geeft de mijn nog de schuld; er is geen mijn meer om de schuld te geven. Boven op de heuvel staat de schachtbok stil boven het lege dal, als een hond die de kamer uit is gestuurd voor iets wat hij niet heeft gedaan."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "Het was de mijn",
+    "kind": "bad",
+    "epilogue": "Iedereen was het eens, en de grond werd niets gevraagd.",
+    "hint": "Lees de kaarten voordat je eronder tekent."
+   },
+   "nr": 15
+  },
+  "8": {
+   "chapter": "Volharding · Twaalf ton",
+   "scene": "traction",
+   "tag": "Volharding. Twaalf ton. Eén lied.",
+   "text": [
+    "De stoomtrekker heet Volharding: twaalf ton groene verf en koper, met wielen hoger dan jij en een schoorsteen met meningen. Grote Mags Ollier bestuurt haar staand, met één hand aan het wiel en de andere dirigerend. Ze zingt de hele dag voor haar machine: “De lange weg naar Ellery”, dat eenenveertig coupletten heeft en geen slot waar iedereen het over eens is.",
+    "“Ze trekt beter op een deuntje,” zegt Mags. Je rijdt naast haar mee, aan de voorkant gebraden en aan de achterkant bevroren. Voorbij het tweede hek laat ze je [[song|het eenenveertigste couplet]] horen, dat ze nog nooit voor een mens heeft gezongen. Het gaat over een huis dat over de velden naar huis loopt."
+   ],
+   "choices": [
+    {
+     "text": "Als je met haar meerijdt naar de nieuwe grond,",
+     "short": "Rijd naar de nieuwe grond",
+     "to": 24
+    },
+    {
+     "text": "Als je met haar terugrijdt voor de volgende huizen,",
+     "short": "Rijd terug voor meer",
+     "to": 23
+    },
+    {
+     "text": "Als je Mags vraagt of ze je wil leren rijden,",
+     "short": "Leer zelf rijden",
+     "to": 3
+    }
+   ],
+   "nr": 42
+  },
+  "9": {
+   "chapter": "Nr. 40 · De mijnkaarten",
+   "scene": "drawingoffice",
+   "tag": "Nr. 40. Mijnkaarten. Veertig vellen.",
+   "text": [
+    "Brule wordt wakker, verontschuldigt zich bij zijn pijp en haalt de mijnkaarten tevoorschijn: veertig vellen linnen, elke gang en elke laag, getekend door mannen die er trots op waren. Hij slaat ze een voor een voor je om. De gangen lopen naar het noorden, onder de heuvel, van het dal af. Onder het dorp loopt [[plans|op geen enkel vel ook maar één gang]].",
+    "~ “Ik weet het,” zegt Brule. “Ik heb honderd keer gekeken. En dan kijk ik naar de muren.” De scheuren begonnen in de winter dat de nieuwe schacht werd gegraven, en dat was ook, zegt hij erbij, de natste winter in mensenheugenis. Zijn rapport aan het bestuur is klaar. De mijn krijgt de schuld. Het wacht op een tweede handtekening."
+   ],
+   "choices": [
+    {
+     "text": "Als je je naam onder de zijne zet: het was de mijn,",
+     "short": "Teken het rapport",
+     "to": 7
+    },
+    {
+     "text": "Als je met hem meegaat naar de schacht op de heuvel,",
+     "short": "Ga mee naar de mijn",
+     "to": 13
+    },
+    {
+     "text": "Als je de scheuren zelf gaat bekijken,",
+     "short": "Bekijk de scheuren",
+     "to": 10
+    }
+   ],
+   "nr": 43
+  },
+  "10": {
+   "chapter": "Het plein · Tilda’s scheuren",
+   "scene": "crack",
+   "tag": "Het plein. Gescheurd. Met namen.",
+   "text": [
+    "Op het plein, waar de bakkerij stond, is alleen nog een bleke rechthoek aarde, en daarnaast ligt Tilda Fenn de Brievenbus te tekenen. Ze telt scheuren niet; ze geeft ze namen. Lange Agnes loopt langs de pomp. De Grijns zit in de stoep van de smidse. De Wenkbrauw van meester Fenn zit in de muur van meester Fenn, en dat is volgens hem toeval. In haar schrift staat [[birthdays|elke scheur met een naam en een verjaardag]].",
+    "Ze leest ze voor, de oudste eerst, als een presentielijst: eerst die van de kerk, dan die van het plein. De jongste, deze zomer geboren, zit in het laantje voor nummer 14 en heeft nog geen naam. “Die bewaar ik,” zegt Tilda, “voor een goeie.” Ze leent je een kleurkrijtje, en dat is een eer."
+   ],
+   "choices": [
+    {
+     "text": "Als je in de oude put bij de pomp kijkt,",
+     "short": "Kijk in de put",
+     "to": 14
+    },
+    {
+     "text": "Als je naar de kerk gaat, waar de oudste zitten,",
+     "short": "Ga naar de kerk",
+     "to": 16
+    },
+    {
+     "text": "Als je naar nummer 14 gaat, waar de jongste zit,",
+     "short": "Ga naar nummer 14",
+     "to": 12
+    }
+   ],
+   "nr": 19
+  },
+  "11": {
+   "chapter": "Een einde",
+   "scene": "newsite",
+   "tag": "Lange Braak. Negentig huizen. Zoals ze waren.",
+   "text": [
+    "Zaterdag komt de kerk als laatste, op haar rails over het lange veld, en tegen de schemering staat Grauwijk op de Lange Braak precies zoals het in het dal stond: elke stoep, elke scheefte, de deur van de smidse die klemt, de roos bij Nells raam. De mensen huilen een beetje, zo goed klopt het. Je krijgt een diner en een dankwoord.",
+    "~ In maart komt er een brief in een zorgvuldig kinderhandschrift. De nieuwe kerkdeur klemt. Lange Agnes, de scheur bij de oude pomp, is terug bij de nieuwe, een stukje langer. “Ik heb haar opnieuw een naam gegeven,” schrijft Tilda. “Anders was het zo onbeleefd.”"
+   ],
+   "ending": {
+    "no": "III",
+    "title": "Precies zoals het was",
+    "kind": "silver",
+    "epilogue": "Je onthield waar alles stond, tot en met de scheuren.",
+    "hint": "De brief vroeg je te onthouden. Niet te herhalen."
+   },
+   "nr": 25
+  },
+  "12": {
+   "chapter": "Nr. 14 · Agathe blijft",
+   "scene": "agathe",
+   "tag": "Nr. 14. Agathe Lusk. Verhuist niet.",
+   "text": [
+    "Nummer 14, met een nieuwe scheur in het laantje ervoor, is het enige huis in Grauwijk zonder geschilderd nummer. Agathe Lusk, tachtig, zit in haar deuropening in haar goede jas, als een vrouw die wacht op een trein die ze van plan is te missen. Haar perenboom hangt vol. Haar man plantte hem in het jaar dat ze trouwden, zegt ze, en hij heeft nooit een stap verzet, en zij ook niet.",
+    "Op het bankje naast haar ligt een gevorkte hazeltak. Ze zoekt er water mee, voor boeren, voor het plezier van gelijk krijgen. Het hele dorp lacht erom, vriendelijk. “Al dertig jaar vraagt niemand me meer,” zegt ze. “Ze graven waar het uitkomt en betalen een man uit de stad.” Ze biedt je een peer aan."
+   ],
+   "choices": [
+    {
+     "text": "Als je haar vraagt de tak eens aan het werk te laten zien,",
+     "short": "Kijk hoe de tak werkt",
+     "to": 19
+    },
+    {
+     "text": "Als je haar buren helpt haar om te praten, voor haar eigen bestwil,",
+     "short": "Praat haar om",
+     "to": 20
+    },
+    {
+     "text": "Als je haar met rust laat en nummer 14 vanaf het laantje opmeet,",
+     "short": "Meet op vanaf het laantje",
+     "to": 21
+    }
+   ],
+   "nr": 41
+  },
+  "13": {
+   "chapter": "De mijn · Verhuist niet",
+   "scene": "pithead",
+   "tag": "De mijn. Verhuist niet.",
+   "text": [
+    "De schachtbok staat op de heuvel boven Grauwijk als een grote ijzeren schildersezel. Brule neemt je mee de ladder op, puffend, want hij ziet zijn dal graag in zijn geheel. “Droogste mijn van de hele streek,” zegt hij. “De pompen slapen half. Je zou denken dat me dat geruststelt.”",
+    "Van hierboven is het dorp een dienblad van krijt en lei, met op elk dak een nummer. Dwars erdoorheen, van de kerk naar het westen de velden in, loopt een kromme rij van de hoogste bruine beuken, alsof iemand ze heeft geplant op weg naar huis uit het Lam. In het noorden rijst de Bakenheuvel op: gaspeldoorn, schapen, steen. “Grond van de Maatschappij,” zegt Brule. “Niemand wil hem.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je de schacht in gaat om te vinden wat het veroorzaakt,",
+     "short": "Daal af in de schacht",
+     "to": 22
+    },
+    {
+     "text": "Als je naar de Bakenheuvel loopt, die niemand wil hebben,",
+     "short": "Loop naar de Bakenheuvel",
+     "to": 33
+    },
+    {
+     "text": "Als je via de mijnwerkershuisjes naar beneden gaat,",
+     "short": "Ga naar de Benedenrij",
+     "to": 17
+    }
+   ],
+   "nr": 12
+  },
+  "14": {
+   "chapter": "Het plein · De put",
+   "scene": "square",
+   "tag": "De put. Kan niet verhuizen.",
+   "text": [
+    "De dorpsput staat naast de pomp onder een hoedje van lei. Hij blijft achter: een put zet je niet op rollen, al heeft Mags het aangeboden. Je laat je lantaarn aan het koord zakken. De schacht is wit krijt, en helemaal naar beneden staan, in allerlei handschriften, [[wellpost|krijtstrepen, elk met een datum]].",
+    "Mevrouw Dunning, die hier al vijftig jaar water put, leest ze over je schouder voor. “Regen op de hoge heide op een dinsdag, dan staat de put donderdag een voet hoger. Regen hier: niks. Altijd zo geweest.” Ze zegt het zoals mensen zeggen dat de kerkklok achterloopt. Diep beneden rimpelt het water af en toe, al raakt niemand het aan."
+   ],
+   "choices": [
+    {
+     "text": "Als je met je lantaarn doorloopt naar de kerk,",
+     "short": "Ga door naar de kerk",
+     "to": 16
+    },
+    {
+     "text": "Als je gaat helpen met de huizen die door de boomgaard trekken,",
+     "short": "Help in de boomgaard",
+     "to": 23
+    },
+    {
+     "text": "Als je op het plein blijft en elke scheur in het dorp in kaart brengt,",
+     "short": "Teken elke scheur",
+     "to": 15
+    }
+   ],
+   "nr": 4
+  },
+  "15": {
+   "chapter": "Een einde",
+   "scene": "crack",
+   "tag": "Elke scheur in Grauwijk. Met naam.",
+   "text": [
+    "Je blijft op het plein en tekent elke scheur in Grauwijk, terwijl Tilda Fenn, het meisje van de brief, ze sneller een naam geeft dan jij kunt inkten: Lange Agnes, de Grijns, Ouwe Donderdag, de Kleine Schande. Vrijdag is het dorp zonder zijn kaart naar het westen vertrokken en zit jij nog op je knieën in een leeg dal, aan de mooiste kaart van niets die ooit is gemaakt.",
+    "De Maatschappij wil er niet voor betalen. Een museum wel, uiteindelijk, en het hangt hem in goed licht. Elke midwinter, jarenlang, stuurt Tilda je een nieuwe in haar zorgvuldige handschrift: een scheur in het nieuwe dorp, met een naam en een verjaardag."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "De namen van scheuren",
+    "kind": "strange",
+    "epilogue": "De mooiste kaart van Grauwijk toont alleen wat er brak.",
+    "hint": "Iets een naam geven is waar het werk begint, niet waar het ophoudt."
+   },
+   "nr": 27
+  },
+  "16": {
+   "chapter": "Nr. 90 · De kerk",
+   "scene": "church",
+   "tag": "Nr. 90. De kerk. Verhuist zaterdag, als laatste.",
+   "text": [
+    "De kerk maakt zich klaar voor de reis, scheuren en al. De banken staan opgestapeld in het portaal, de vloerstenen zijn er rij voor rij uit gelicht, en onder de muren door lopen twee ijzeren rails, waar de oude Pask, de koster, steeds over struikelt, waarna hij het gebouw zijn excuses aanbiedt. De torenklok is stilgezet op tien over vier, om zijn krachten te sparen voor onderweg.",
+    "~ In de stilte kniel je op het kale krijt waar de kachel stond en leg je je oor ertegen. Onder de vloer hoor je, heel duidelijk, [[murmur|water, stromend, ergens onder de kerk]]. Pask knikt. “Altijd al. Mijn vader zei dat de kerk neuriede. Wij vinden het niet erg. Het is gezelschap.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je een bezoek brengt aan de weduwe op nummer 14,",
+     "short": "Ga langs op nummer 14",
+     "to": 12
+    },
+    {
+     "text": "Als je meegaat met de huizen van woensdag, regen of niet,",
+     "short": "Ga mee met de huizen",
+     "to": 27
+    },
+    {
+     "text": "Als je weer aan het meten gaat; de kerk gaat als laatste,",
+     "short": "Ga weer meten",
+     "to": 21
+    }
+   ],
+   "nr": 24
+  },
+  "17": {
+   "chapter": "Nrs. 50–61 · De Benedenrij",
+   "scene": "lowerrow",
+   "tag": "Nrs. 50–61. Benedenrij. Verhuist donderdag.",
+   "text": [
+    "De Benedenrij is het rijtje van de mijnwerkers: twaalf huisjes dicht onder de mijn, schouder aan schouder, als om elkaar warm te houden. De vrouwen pakken serviesgoed in stro terwijl de mannen in de mijn zijn, dus de ruzies zijn kort en doelmatig. De dochter van mevrouw Dunning schrobt haar stoep wit, rollen of geen rollen, want het is dinsdag.",
+    "Je meet alle twaalf op. Elke muur staat recht. Elke deur sluit met één duw. In de hele rij, het dichtst van allemaal bij de mijn, zit niet één scheur. “Het is de mijn,” zegt de dochter van mevrouw Dunning, terwijl ze haar dweil uitwringt. “Dat weet iedereen. Pas op de stoep.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je woensdag meegaat met de volgende huizen,",
+     "short": "Rol woensdag mee",
+     "to": 27
+    },
+    {
+     "text": "Als je je aansluit bij de buren die mevrouw Lusk gaan ompraten,",
+     "short": "Ga mee met de buren",
+     "to": 20
+    },
+    {
+     "text": "Als je naar de boomgaard gaat, waar de volgende huizen langskomen,",
+     "short": "Ga naar de boomgaard",
+     "to": 23
+    }
+   ],
+   "nr": 30
+  },
+  "18": {
+   "chapter": "Een einde",
+   "scene": "agathe",
+   "tag": "Nr. 14. Verhuisd. Tegen advies in.",
+   "text": [
+    "Samen til je haar stoel op, voorzichtig, Brule aan de achterkant, en jullie dragen Agathe Lusk haar huis uit als een koningin die niemand iets heeft gevraagd. Ze verzet zich niet. Ze houdt de hazeltak over haar knieën en kijkt recht voor zich uit, en dat is erger. Die middag gaat haar huis op de rollen. Haar perenboom blijft.",
+    "Op de Lange Braak zit ze in haar nieuwe voorkamer, precies ingericht als de oude, en gaat nooit meer met de tak op zoek naar water. Ze is heel beleefd tegen je. In het voorjaar begint haar keukendeur te klemmen, en ze zegt het tegen niemand, en in Grauwijk is dat het luidste wat een mens kan doen."
+   ],
+   "ending": {
+    "no": "V",
+    "title": "Voor haar eigen bestwil",
+    "kind": "bad",
+    "epilogue": "Je verhuisde haar huis. Haar kreeg je nooit van haar plek.",
+    "hint": "Haar eigen bestwil was het enige waar niemand haar naar vroeg."
+   },
+   "nr": 44
+  },
+  "19": {
+   "chapter": "Nr. 14 · De wichelroede",
+   "scene": "agathe",
+   "tag": "Nr. 14. Tuin. Eén roede, veel knijpers.",
+   "text": [
+    "Agathe pakt [[fork|een wichelroede van hazelaar, bleek gesleten aan de greep]], houdt hem met de handpalmen omhoog alsof hij zou kunnen wegvliegen, en loopt. Halverwege het gazon duikt de punt omlaag, alsof iemand eraan trok. Daar steekt ze een wasknijper in de grond. Dan nog een, en nog een: een kromme rij knijpers over haar gras, onder het keukenraam door, het hek uit en het laantje in.",
+    "“Ligt daar al sinds ik een meisje was,” zegt ze. “Dwaalt een beetje, als een kat.” Er zijn twee plekken in de streek, zegt ze erbij, waar haar roede nog nooit heeft getrild: het Lam, wat ze verdacht vindt, en de Bakenheuvel, “saai als een zondag, de stakker.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je haar vraagt je dan de Bakenheuvel te laten zien,",
+     "short": "Ga naar de Bakenheuvel",
+     "to": 33
+    },
+    {
+     "text": "Als je haar vraagt de roede mee te nemen naar de nieuwe grond,",
+     "short": "Neem de roede mee",
+     "to": 32
+    },
+    {
+     "text": "Als je haar lijn als curiositeit op je plan zet en verdergaat,",
+     "short": "Noteer het en ga door",
+     "to": 21
+    }
+   ],
+   "nr": 32
+  },
+  "20": {
+   "chapter": "Nr. 14 · Voor haar eigen bestwil",
+   "scene": "agathe",
+   "tag": "Nr. 14. Bezoek. Grotendeels ongewenst.",
+   "text": [
+    "Half Grauwijk is naar nummer 14 gekomen om Agathe Lusk om te praten, met taart als bewijs van goede trouw. Meester Fenn spreekt over vooruitgang. Nell spreekt over tocht. Brule, hoed in de handen, spreekt over scheuren, de mijn en zijn eigen verantwoordelijkheid, tot zijn adem op is en hij alleen nog alsjeblieft zegt.",
+    "Agathe hoort ze allemaal aan vanuit haar stoel in de deuropening, de hazeltak over haar knieën. “Het is voor je eigen bestwil,” zegt iemand achteraan, en het wordt heel stil in de tuin. Ze kijkt over al hun hoofden heen, recht naar jou, de enige vreemde hier."
+   ],
+   "choices": [
+    {
+     "text": "Als je haar stoel voorzichtig met meneer Brule optilt en haar naar buiten draagt,",
+     "short": "Draag haar naar buiten",
+     "to": 18
+    },
+    {
+     "text": "Als je haar, waar iedereen bij is, vraagt wat haar tak zegt,",
+     "short": "Vraag naar de tak",
+     "to": 19
+    },
+    {
+     "text": "Als je wegglipt en naar de nieuwe grond loopt,",
+     "short": "Loop naar de nieuwe grond",
+     "to": 24
+    }
+   ],
+   "nr": 26
+  },
+  "21": {
+   "chapter": "Elk huis · Precies",
+   "scene": "drawingoffice",
+   "tag": "Elk huis. Tot op de duim.",
+   "text": [
+    "Je meet Grauwijk op zoals er nog nooit iets is opgemeten: elke muur, elke stoep, de scheefte van elke schoorsteen, de hoogte van elke hekpaal en naar welke kant het hek opendraait. Je noteert welk raam de kat van de Dunnings verkiest. Je noteert de deur van de smidse die klemt, en hoeveel. Meneer Crane telegrafeert uit de hoofdstad: “VOORTREFFELIJK.”",
+    "’s Nachts zet je het in inkt in de tekenkamer terwijl Brule in zijn stoel slaapt. Het is het beste plan van je leven. Elke scheur staat er ook op, tot op een haar, want je mocht niets veranderen, en je bent een vakman. Aan de muur hangt het schema. Het loopt voorspoedig."
+   ],
+   "choices": [
+    {
+     "text": "Als je meneer Crane je plan geeft en het dorp ernaar ziet neerzetten,",
+     "short": "Geef het plan af",
+     "to": 44
+    },
+    {
+     "text": "Als je de boomgaard gaat tekenen terwijl de huizen erdoorheen trekken,",
+     "short": "Teken de boomgaard",
+     "to": 23
+    },
+    {
+     "text": "Als je teruggaat voor het enige wat je nog niet hebt opgemeten: de put,",
+     "short": "Meet de put op",
+     "to": 14
+    }
+   ],
+   "nr": 49
+  },
+  "22": {
+   "chapter": "Een einde",
+   "scene": "pithead",
+   "tag": "De mijn. Naar beneden. Droog.",
+   "text": [
+    "Je gaat met de opzichter van Brule in de kooi naar beneden en brengt vier dagen onder de grond door met een lamp en een notitieboek, terwijl je gangen opmeet die droog en gaaf zijn en naar het noorden lopen. Je vindt een versteende vis, een verloren pijp en een mijnkat met meningen. Je vindt niets wat een dorp kan doen scheuren.",
+    "Als je vrijdag knipperend bovenkomt, is het dal leeg. Negentig huizen zijn zonder hun kaart naar het westen vertrokken, neergezet op goed geluk en goede wil. De Maatschappij houdt je honorarium in voor de dagen in haar eigen mijn. De kat gaat met je mee. Ook hij heeft niets te melden."
+   ],
+   "ending": {
+    "no": "VI",
+    "title": "Kurkdroog",
+    "kind": "bad",
+    "epilogue": "Je zocht heel goed op de enige plek waar het niet was.",
+    "hint": "Waar iedereen de schuld legt, is een blik waard. Een korte."
+   },
+   "nr": 33
+  },
+  "23": {
+   "chapter": "Nr. 22 · Door de boomgaard",
+   "scene": "orchard",
+   "tag": "Nr. 22. Boomgaardhuisje. Bomen blijven.",
+   "text": [
+    "De weg naar het westen loopt door de gemeenschappelijke boomgaard, en de volgende huizen gaan er langzaam doorheen, langs de takken strijkend, zodat de appels op hun daken roffelen. Iedereen plukt onder het lopen. Kinderen zitten op de vensterbanken met hun hoeden vol. Eén huisje schuift zo dicht langs een oude boom dat het een appel voor onderweg lijkt mee te nemen.",
+    "Bij elk hek snijdt een vrouw met een mes [[grafts|een entrijs voor elke tuin]], gewikkeld in nat mos en gemerkt met een huisnummer, zodat elk huis aan de andere kant zijn eigen boom opnieuw kan beginnen. De oude Pask heeft er twee genomen, voor de zekerheid. Het licht is lang en goud, en voor één keer heeft niemand haast."
+   ],
+   "choices": [
+    {
+     "text": "Als je met de huizen meegaat naar het westen, het weer van woensdag tegemoet,",
+     "short": "Ga mee met de huizen",
+     "to": 27
+    },
+    {
+     "text": "Als je de Bakenheuvel op klimt om de hele weg te overzien,",
+     "short": "Klim de Bakenheuvel op",
+     "to": 33
+    },
+    {
+     "text": "Als je een entrijs brengt naar mevrouw Lusk, die niet meegaat,",
+     "short": "Breng mevrouw Lusk een ent",
+     "to": 12
+    }
+   ],
+   "nr": 7
+  },
+  "24": {
+   "chapter": "Lange Braak · Kavel 1",
+   "scene": "newsite",
+   "tag": "Lange Braak. Kavel 1. Bezet.",
+   "text": [
+    "De Lange Braak ligt twee mijl naar het westen, zo vlak als een gedekte tafel: bleek gras, een paar meidoorns en honderden witte piketten in rijen, elk met een huisnummer op een kaartje. De bakkerij staat al op kavel 1, op een nieuwe fundering, met rook die opstijgt. Ze kijkt verbaasd dat ze er is, als een gast die op de verkeerde dag is gekomen.",
+    "Meneer Abbott, die het veld heeft verkocht, leunt op het hek, blij dat hij ervan af is. “Groeide nooit veel,” zegt hij. “De regen loopt er zo doorheen.” Verderop tussen de rijen legt een lange man in een grijze jas een waterpas op elk piket om de beurt, met de tederheid van iemand die een baby sust."
+   ],
+   "choices": [
+    {
+     "text": "Als je kennismaakt met de man met het waterpas,",
+     "short": "Ga naar de landmeter",
+     "to": 25
+    },
+    {
+     "text": "Als je terugloopt langs de mijnwerkershuisjes,",
+     "short": "Loop langs de Benedenrij",
+     "to": 17
+    },
+    {
+     "text": "Als je teruggaat om het oude dorp er precies voor op te meten,",
+     "short": "Ga terug en meet op",
+     "to": 21
+    }
+   ],
+   "nr": 10
+  },
+  "25": {
+   "chapter": "Lange Braak · Meneer Crane",
+   "scene": "newsite",
+   "tag": "Kavel 1. Meneer Crane. Vlak, droog, ideaal.",
+   "text": [
+    "De man met het waterpas is meneer Ambrose Crane, landmeter van de Maatschappij. Hij koos de Lange Braak vanuit de hoofdstad uit, op de stafkaarten van de streek, en is nu eindelijk komen kijken. Hij is niet teleurgesteld. “Vlak,” zegt hij, “droog, ideaal,” zoals andere mannen de namen van hun kinderen zeggen. Hij toont je zijn waterpas in een fluwelen kistje. Op deze grond staat elke luchtbel precies in het midden.",
+    "Hij is gul over jouw instrumenten en kieskeurig over de zijne. Hij hoopt, onder ons gezegd, dat het dorp nu rechte straten wil, nu het toch verhuist, “zoals tegenwoordig gebruikelijk”. Hij heeft ze al getekend, in het rood, voor het geval iemand ernaar vraagt. Niemand heeft het gevraagd."
+   ],
+   "choices": [
+    {
+     "text": "Als je teruggaat en hem het precieze plan maakt dat hij nodig heeft,",
+     "short": "Maak hem het plan",
+     "to": 21
+    },
+    {
+     "text": "Als je op de huizen van woensdag wacht en ze tegemoet loopt,",
+     "short": "Loop de huizen tegemoet",
+     "to": 27
+    },
+    {
+     "text": "Als je zegt dat hij zijn rechte straten mag aanleggen,",
+     "short": "Laat hem recht trekken",
+     "to": 26
+    }
+   ],
+   "nr": 5
+  },
+  "26": {
+   "chapter": "Een einde",
+   "scene": "newsite",
+   "tag": "Lange Braak. Straten A tot K.",
+   "text": [
+    "Grauwijk wordt op de Lange Braak neergezet langs de rode lijnen van meneer Crane: elf rechte straten, met letters van A tot K, elk huis haaks op het volgende, de kerk op de kruising als een punt achter een zin. Het is heel modern. Er komen bezoekers uit de hoofdstad om het te bewonderen, en die verdwalen toch.",
+    "De mensen van Grauwijk verdwalen nooit. Ze lopen de oude wegen, van waar de bakkerij vroeger stond naar waar het Lam vroeger stond, schuin, over ieders gazon. Binnen een jaar zijn de kromme straten van het dal in het gras uitgesleten tussen de rechte, zo duidelijk als potlood onder inkt."
+   ],
+   "ending": {
+    "no": "VII",
+    "title": "Rechte straten",
+    "kind": "strange",
+    "epilogue": "Het dorp hield zijn oude straten, in het gras.",
+    "hint": "De echte kaart van een dorp is hoe de mensen er lopen."
+   },
+   "nr": 40
+  },
+  "27": {
+   "chapter": "Woensdag · Regen",
+   "scene": "rollers",
+   "tag": "Woensdag. Nrs. 23–31 onderweg. Regen.",
+   "text": [
+    "Om twaalf uur komt de regen als een grijze muur van de hoge heide en vindt Grauwijk uitgerekt over het tweede veld: het Lam, met de vaste klanten nog drinkend op de stoep, dan vier huisjes, een kippenhok en de school, allemaal op rollen, allemaal stapvoets. Grote Mags, op de voorste stoomtrekker, brult een couplet tegen de wind in. De stoppels worden pap.",
+    "De rollen beginnen te slippen. De waard hangt een bordje aan het Lam, GESLOTEN WEGENS WEER, en haalt het weer weg voor een klant. Voor je verdwijnen de bleke rijen piketten van de Lange Braak in de regen. Mags kijkt over haar schouder naar je om, het water loopt van haar neus, en wacht op een woord."
+   ],
+   "choices": [
+    {
+     "text": "Als je vooruitrent naar de vlakte om de kavels te bekijken,",
+     "short": "Ren vooruit naar de kavels",
+     "to": 29
+    },
+    {
+     "text": "Als je voor de rollen van het Lam uit loopt en de grond test,",
+     "short": "Loop voor het Lam uit",
+     "to": 30
+    },
+    {
+     "text": "Als je tegen Mags zegt dat ze moet doorzetten, met de lampen aan,",
+     "short": "Zet door",
+     "to": 28
+    }
+   ],
+   "moment": {
+    "line": "Mags heeft haar hand al aan de regulateur.",
+    "seconds": 10,
+    "default": 28,
+    "head": "Kies voordat Mags beslist",
+    "sub": "Wacht je te lang, dan kiest het dorp voor je.",
+    "defaultLabel": "DE KEUZE VAN HET DORP",
+    "timeout": "Het dorp kiest voor je…"
+   },
+   "nr": 21
+  },
+  "28": {
+   "chapter": "Een einde",
+   "scene": "traction",
+   "tag": "Volharding. Vast. Tot de assen.",
+   "text": [
+    "Mags zet door, met de lampen aan, en zingt harder om de regen te overstemmen. In de schemering rijdt haar stoomtrekker, Volharding, voorbij het tweede hek de zachte grond in en blijft gaan, rustig, omlaag, tot ze tot haar assen in het veld zit, nog altijd dampend, nog altijd zacht zingend door haar fluit.",
+    "Het kost negen dagen en alle paarden van de streek om haar eruit te krijgen. Het Lam, de school en vier huisjes wachten al die tijd in het veld onder dekzeilen, met lampen achter de ramen. De Maatschappij houdt jou verantwoordelijk, beleefd, schriftelijk. Mags stuurt je elke midwinter een couplet."
+   ],
+   "ending": {
+    "no": "VIII",
+    "title": "Lampen aan",
+    "kind": "bad",
+    "epilogue": "Jij had haast. De grond niet.",
+    "hint": "Regen is nieuws. Lees het voordat je erdoorheen rijdt."
+   },
+   "nr": 17
+  },
+  "29": {
+   "chapter": "Kavel 14 · Na de regen",
+   "scene": "leaningpegs",
+   "tag": "Kavel 14. Gereserveerd. Piket scheef.",
+   "text": [
+    "Je loopt vooruit, en de huizen wachten. De regen is naar het oosten getrokken en heeft de Lange Braak glanzend achtergelaten. Meneer Crane, de landmeter die deze grond heeft uitgekozen, loopt zwijgend zijn rijen af. Langs een lange, kromme reeks kavels staan de piketten niet meer rechtop: [[leaning|ze hellen allemaal dezelfde kant op]], als mensen die ergens naar luisteren. Op zijn waterpas drijft de luchtbel weg en komt niet meer terug.",
+    "Je tikt ze een voor een recht met zijn houten hamer. Binnen het uur hellen ze weer. Kavel 14 ligt er leeg tussen, bewaard voor een huis dat niet komt. “Mevrouw Lusk,” zegt Crane, en hij snuift. “Die water zoekt met een stokje.” Hij trekt zijn manchetten recht. “Nieuwe grond klinkt in. Dat is algemeen bekend.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je elk piket weer recht laat slaan en doorgaat,",
+     "short": "Sla ze recht",
+     "to": 44
+    },
+    {
+     "text": "Als je mevrouw Lusk met haar stokje naar de vlakte haalt,",
+     "short": "Haal mevrouw Lusk",
+     "to": 32
+    },
+    {
+     "text": "Als je Brule, Crane en mevrouw Lusk, stokje en al, bij het eerste licht hierheen haalt,",
+     "short": "Loop met ze bij dageraad",
+     "to": 46,
+     "hidden": true,
+     "needs": {
+      "seen": [
+       16
+      ]
+     }
+    }
+   ],
+   "nr": 47
+  },
+  "30": {
+   "chapter": "Het volgende veld · Een gat",
+   "scene": "sinkhole",
+   "tag": "Het volgende veld. Op geen enkel plan.",
+   "text": [
+    "Je loopt voor het Lam uit en stampt onderweg op de zoden. In het volgende veld, waar de regen is weggelopen, is de grond opengegaan: [[cartwheel|een rond gat zo groot als een wagenwiel]], keurig als een put, met regenwater dat er met een lang, beleefd geklok in verdwijnt. Drie koeien staan aan de rand en overwegen het. Meneer Abbott is er niet erg in geïnteresseerd. “Die komen en gaan,” zegt hij. “We gooien er rijshout in.”",
+    "Achter je komt het Lam op zijn rollen het laantje af, met een paard voorop en een vaste klant in slaap op de stoep. De waard zwaait. Het laantje loopt rechtdoor langs het gat, tussen de heggen. De voorste rollen zijn bijna bij het hek."
+   ],
+   "choices": [
+    {
+     "text": "Als je het Lam het laantje af laat gaan; het is maar een gat,",
+     "short": "Blijf op het laantje",
+     "to": 31
+    },
+    {
+     "text": "Als je het Lam tegenhoudt en de kavels verderop gaat bekijken,",
+     "short": "Stop en bekijk de kavels",
+     "to": 29
+    },
+    {
+     "text": "Als je het Lam tegenhoudt en de Bakenheuvel op klimt om te zien hoe het land ligt,",
+     "short": "Stop en klim de heuvel op",
+     "to": 33
+    }
+   ],
+   "moment": {
+    "line": "De voorste rollen van het Lam zijn bij het hek.",
+    "seconds": 10,
+    "default": 31,
+    "head": "Kies voordat het Lam bij het hek is",
+    "sub": "Wacht je te lang, dan kiest het dorp voor je.",
+    "defaultLabel": "DE KEUZE VAN HET DORP",
+    "timeout": "Het dorp kiest voor je…"
+   },
+   "nr": 14
+  },
+  "31": {
+   "chapter": "Een einde",
+   "scene": "sinkhole",
+   "tag": "Nr. 23. Het Lam. Geknield.",
+   "text": [
+    "Het Lam gaat verder het laantje af, en bij het hek naast het gat geeft de berm mee onder de voorste rollen, met een lang, zacht geluid, als een man die in een diepe stoel gaat zitten. De herberg knielt. Niemand raakt gewond. De vaste klant op de stoep glijdt rustig de sloot in en drinkt daar zijn glas leeg.",
+    "De Maatschappij legt de verhuizing stil voor een onderzoek, dat de hele winter duurt en met grote kosten vaststelt dat jij erbij was. Grauwijk brengt de midwinter half op rollen door. Het Lam verhuist nooit meer. Ze schenken nu aan de achterdeur, voor klanten die uit trouw scheef staan."
+   ],
+   "ending": {
+    "no": "IX",
+    "title": "Het Lam knielt",
+    "kind": "bad",
+    "epilogue": "Het Lam is nog open. Het knielt ook nog.",
+    "hint": "Een gat in het volgende veld hoort ook bij dit veld."
+   },
+   "nr": 11
+  },
+  "32": {
+   "chapter": "Kavel 14 · Mevrouw Lusk komt kijken",
+   "scene": "newsite",
+   "tag": "Kavel 14. Mevrouw Lusk op bezoek, ongevraagd.",
+   "text": [
+    "Agathe Lusk komt met de kar van de voerman naar de nieuwe grond op de Lange Braak, in haar goede jas, de wichelroede over haar schoot als een parasol. Ze is nog nooit ergens beroepshalve gevraagd, zegt ze, en ze is van plan ervan te genieten. Meneer Crane neemt zijn hoed voor haar af en houdt hem daarna voor zich, als een schild.",
+    "Ze loopt de rijen af met de roede omhoog. Langs een kromme reeks kavels, negen tot dertig, duikt hij, en duikt, en duikt, en bij kavel 14, de hare, trekt hij haar bijna omver. “Zo,” zegt Agathe, eerst tevreden en dan niet meer. “Laten we iets saais proberen.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je haar naar de Bakenheuvel brengt, zoals ze vraagt,",
+     "short": "Breng haar naar de heuvel",
+     "to": 33
+    },
+    {
+     "text": "Als je haar vriendelijk bedankt en het dorp neerzet zoals gepland,",
+     "short": "Bedank haar en ga door",
+     "to": 44
+    },
+    {
+     "text": "Als je de grote trek van donderdag tegemoet gaat en nog niets zegt,",
+     "short": "Ga de grote trek tegemoet",
+     "to": 35
+    }
+   ],
+   "nr": 3
+  },
+  "33": {
+   "chapter": "De Bakenheuvel · Een saaie heuvel",
+   "scene": "beaconhill",
+   "tag": "Bakenheuvel. Ongewenst. Niet verkaveld.",
+   "text": [
+    "De Bakenheuvel is steil, stenig en dichtbegroeid met gaspeldoorn, en de schapen erop kijken alsof ze spijt hebben van hun keuze. Agathe Lusk, de oude dame van nummer 14, is je voor, halverwege al, roede in de aanslag, want iemand, zegt ze, moet een oogje houden op een heuvel die niemand wil. Op de top staat [[beacon|een bakensteen, al driehonderd jaar recht]], waar ze in de oude oorlogen vuren stookten.",
+    "Daaronder ligt een stenen schaapskraal, droog gestapeld zonder mortel door mannen die al lang dood zijn, en er zit geen scheur in. Agathe loopt de hele helling af met de roede omhoog, op zoek naar water. Hij verroert zich niet. “Saai,” zegt ze, zeer voldaan. “Saai als een zondag. Al krijg je er geen straat op, hoor.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je weer naar beneden gaat voor de grote trek van donderdag,",
+     "short": "Ga naar beneden",
+     "to": 35
+    },
+    {
+     "text": "Als je meneer Brule vraagt de heuvel netjes aan het bestuur voor te leggen,",
+     "short": "Schakel het bestuur in",
+     "to": 34
+    }
+   ],
+   "nr": 18
+  },
+  "34": {
+   "chapter": "Een einde",
+   "scene": "drawingoffice",
+   "tag": "Het bestuur. Met dank ontvangen.",
+   "text": [
+    "De brief van Brule gaat met de avondtrein naar het bestuur: twaalf zorgvuldige kantjes in zijn hoekige handschrift, alles wat hij weet, alles wat hij niet weet, de Bakenheuvel, alles, en twee verontschuldigingen. Het is de eerlijkste brief die de Maatschappij ooit heeft ontvangen. Het bestuur ontvangt hem met dank, en stuurt een klerk.",
+    "De klerk meet de helling van de heuvel, de kosten en de reputatie van meneer Crane, die het nieuwe terrein koos, en vindt ze alle drie te steil. De verhuizing gaat door zoals gepland. In het voorjaar begint de nieuwe kerkdeur te klemmen, en Brule schrijft opnieuw, twaalf kantjes. Ze worden met dank ontvangen."
+   ],
+   "ending": {
+    "no": "X",
+    "title": "Met dank ontvangen",
+    "kind": "bad",
+    "epilogue": "Eerlijk, grondig en opgeborgen.",
+    "hint": "Een eerlijke brief blijft maar een brief."
+   },
+   "nr": 13
+  },
+  "35": {
+   "chapter": "Donderdag · De grote trek",
+   "scene": "parade",
+   "tag": "Donderdag. Veertig huizen onderweg.",
+   "text": [
+    "Donderdag is de grote trek. Tegen het eind van de middag staan veertig huizen uitgerekt over de velden tussen het dal en de Lange Braak, een mijl aan schoorstenen die stapvoets naar het westen gaan, met beide machines en alle paarden van de streek ervoor. Mensen lopen naast hun eigen voordeur. Iemand deelt thee uit vanuit een rijdende keuken.",
+    "De weg loopt vlak onder de Bakenheuvel langs, en de zon zakt erachter weg, ruig en goud. Vanaf het dak van de Fenns, waar je met de kinderen meerijdt, staat het hele dorp voor één keer op één lijn, gloeiend en traag. Over een uur is het op de vlakte."
+   ],
+   "choices": [
+    {
+     "text": "Als je de stoet laat doorrollen naar de vlakte, zoals gepland,",
+     "short": "Laat hem doorrollen",
+     "to": 44
+    },
+    {
+     "text": "Als je naar Volharding rent, de voorste stoomtrekker, en de hele stoet stillegt,",
+     "short": "Leg de stoet stil",
+     "to": 37
+    },
+    {
+     "text": "Als je de laatste huizen tot de ochtend in het veld laat rusten,",
+     "short": "Rust in het veld",
+     "to": 36
+    }
+   ],
+   "moment": {
+    "line": "De zon staat op de rand van de Bakenheuvel.",
+    "seconds": 10,
+    "default": 44,
+    "head": "Kies voordat de zon ondergaat",
+    "sub": "Wacht je te lang, dan kiest het dorp voor je.",
+    "defaultLabel": "DE KEUZE VAN HET DORP",
+    "timeout": "Het dorp kiest voor je…"
+   },
+   "nr": 8
+  },
+  "36": {
+   "chapter": "Een einde",
+   "scene": "parade",
+   "tag": "Grauwijk. Eén straat. Twee mijl.",
+   "text": [
+    "De laatste twintig huizen blijven voor de nacht in de stoppels staan, met lampen in elk raam, en de mensen lopen langs de rij op visite, zoals ze in het dal nooit deden. Het is zo gezellig dat ’s ochtends niemand meer verder wil. Zaterdag besluit Grauwijk, bij de thee, te blijven zoals het is: één huis breed en twee mijl lang.",
+    "De post doet er de hele dag over. Iedereen kent iedereen. Kinderen groeien op in de veronderstelling dat alle dorpen een lijn zijn. Jij tekent het op één lange strook papier, opgerold als een perkamentrol, en elke herfst draagt Tilda Fenn, het meisje van de brief, de rol voorop in de schooloptocht."
+   ],
+   "ending": {
+    "no": "XI",
+    "title": "De langste straat",
+    "kind": "strange",
+    "epilogue": "Een dorp kan elke vorm hebben, als het maar loopt.",
+    "hint": "Halverwege rusten is iets anders dan halverwege stoppen."
+   },
+   "nr": 20
+  },
+  "37": {
+   "chapter": "Volharding · De fluit",
+   "scene": "traction",
+   "tag": "Volharding. Stilgezet. Iedereen roept.",
+   "text": [
+    "Je rent de hele stoet langs naar de voorste stoomtrekker en hijst je op naast Grote Mags, die aan het stuur staat. “Stop haar,” zeg je. Mags kijkt je één lang couplet aan en geeft je dan het fluitkoord. Volharding gilt. De hele mijl aan huizen, machines, paarden, rollen en mensen, heel Grauwijk, staat stokstijf stil aan de voet van de Bakenheuvel.",
+    "~ Dan roept iedereen tegelijk. Brule komt aangegaloppeerd op de mijnpony. Nell schudt een brood naar je. Meneer Crane rent met zijn waterpas hoog in de lucht, als een man die een kind uit een brand redt. In veertig ramen gaan lampen aan. Mags leunt op haar stuurwiel. “Nou?” zegt ze. “Waarheen? Stoom wacht niet.”"
+   ],
+   "choices": [
+    {
+     "text": "Als je de huizen de Bakenheuvel op stuurt, allemaal,",
+     "short": "Stuur ze de heuvel op",
+     "to": 39
+    },
+    {
+     "text": "Als je ze splitst: de voorste door naar de vlakte, de rest de heuvel op,",
+     "short": "Splits de stoet",
+     "to": 38
+    },
+    {
+     "text": "Als je ze laat doorrollen naar de vlakte; je hebt je punt gemaakt,",
+     "short": "Laat ze doorrollen",
+     "to": 44
+    }
+   ],
+   "nr": 34
+  },
+  "38": {
+   "chapter": "Een einde",
+   "scene": "parade",
+   "tag": "Grauwijk-Oost. Grauwijk-West.",
+   "text": [
+    "De voorste twintig huizen rollen door naar de Lange Braak; de achterste twintig gaan de Bakenheuvel op. Niemand kiest welke; dat doet de weg. Tegen midwinter zijn er twee Grauwijken, een mijl uit elkaar, elk met een halve straat, een half fanfarekorps en uitgesproken ideeën over het andere.",
+    "Op zondag zwaaien ze over het veld naar elkaar. Huwelijken tussen de twee gelden als gewaagd. In het voorjaar beginnen de deuren op de vlakte te klemmen en die op de heuvel niet, en elk dorp besluit dat dit iets zegt over het karakter van het andere. Jij bent in allebei welkom, apart."
+   ],
+   "ending": {
+    "no": "XII",
+    "title": "Twee Grauwijken",
+    "kind": "strange",
+    "epilogue": "Een half dorp is nog steeds een dorp, alleen niet hetzelfde.",
+    "hint": "Een dorp dat op één lijn staat, moet heel blijven."
+   },
+   "nr": 46
+  },
+  "39": {
+   "chapter": "Vrijdag · Kromme straten",
+   "scene": "hilltown",
+   "tag": "Vrijdag. Bakenheuvel. Kavels met de hand.",
+   "text": [
+    "Elk huis buigt af, de helling op, maar de Bakenheuvel laat zich niet kopiëren. Hij is te steil en te stenig, en het oude plan wil er net zo min op liggen als een tafelkleed op een trap. Dus teken je Grauwijk opnieuw met de hand, met het hele dorp om je heen: kromme straten langs de hoogtelijnen, en elk huis naast de buren die het in het dal had, want dat, blijkt nu, bedoelde iedereen met “hetzelfde”.",
+    "Beide machines lieren de huizen het zigzagpad op en halen de vroege terug, die op de Lange Braak nog op hun rollen stonden. Agathe loopt de kavels af met haar roede en vindt ze allemaal saai. Alleen de bakkerij ontbreekt: die staat sinds maandag op een nieuwe fundering, en Nell bakt er al."
+   ],
+   "choices": [
+    {
+     "text": "Als je Volharding terugstuurt over de velden om de bakkerij te halen,",
+     "short": "Haal de bakkerij terug",
+     "to": 41
+    },
+    {
+     "text": "Als je de bakkerij laat staan waar ze staat; Nell is genoeg verhuisd voor één leven,",
+     "short": "Laat de bakkerij staan",
+     "to": 40
+    }
+   ],
+   "nr": 23
+  },
+  "40": {
+   "chapter": "Een einde",
+   "scene": "hilltown",
+   "tag": "Nr. 1. Bakkerij. Nog op de Lange Braak.",
+   "text": [
+    "Grauwijk nestelt zich op de Bakenheuvel, krom en gezond, elke buur naast zijn buur. Beneden op de Lange Braak staat de bakkerij alleen op kavel 1 in het bleke gras, met de piketten scheef om haar heen, als een menigte die vergeten is waarvoor ze kwam.",
+    "Elke ochtend om tien uur rijdt Nell het brood met een kar de heuvel op, en het dorp ontbijt laat. Niemand vindt het erg, zeggen ze. Maar de heuvel wordt elke dag wakker zonder de geur van brood. In maart loopt Tilda Fenn, het meisje van de brief, naar de bakkerij en vindt een nieuwe scheur naast de ovendeur.",
+    "~ Ze noemt hem Tien Uur."
+   ],
+   "ending": {
+    "no": "XIII",
+    "title": "Brood om tien uur",
+    "kind": "silver",
+    "epilogue": "Het hele dorp kwam thuis behalve het eerste huis, en dat stuurt nog altijd het brood naar boven.",
+    "hint": "Wat het eerst vertrekt, is niet altijd wat het minst telt."
+   },
+   "nr": 48
+  },
+  "41": {
+   "chapter": "Zaterdag · De kerk als laatste",
+   "scene": "church",
+   "tag": "Zaterdag. Nr. 90. Laatste.",
+   "text": [
+    "Om middernacht is de bakkerij over de velden teruggekomen, terwijl Mags haar naar huis zong, en nu staat ze op de heuvel tussen de smidse en de Fenns, met nog een vleugje maandag. Alleen de kerk staat nog in het dal, opgevijzeld op haar rails. En verderop in het laantje, op nummer 14, het enige huis dat nooit is ingepakt, rookt één schoorsteen.",
+    "Het hele dorp is naar beneden gekomen om de kerk uitgeleide te doen. Dat was beloofd. De oude Pask heeft de rails twee keer gesmeerd. Mags kijkt naar de heuvelweg, en naar de kerk, en weer naar de heuvelweg. De perenboom van Agathe is nu kaal, en haar deur is dicht."
+   ],
+   "choices": [
+    {
+     "text": "Als je de kerk laat staan waar ze staat, en zelf mevrouw Lusk gaat halen,",
+     "short": "Laat de kerk; haal Agathe",
+     "to": 48
+    },
+    {
+     "text": "Als je de kerk en mevrouw Lusk laat waar ze zijn; geen van beide wil klimmen,",
+     "short": "Laat ze allebei",
+     "to": 42
+    },
+    {
+     "text": "Als je de kerk als laatste naar boven haalt, zoals het dorp beloofd is,",
+     "short": "Haal de kerk naar boven",
+     "to": 43
+    }
+   ],
+   "nr": 28
+  },
+  "42": {
+   "chapter": "Een einde",
+   "scene": "agathe",
+   "tag": "Nr. 14. Agathe Lusk. Verhuisde niet.",
+   "text": [
+    "De kerk blijft in het dal, en Agathe ook. Boven op de Bakenheuvel steekt het nieuwe Grauwijk zijn lampen aan, krom en gezond, en beneden, in het lege dal, met de kerk als gezelschap, rookt één schoorsteen. Op zondag ga je bij haar langs. Ze zet thee, en jullie zitten onder de perenboom terwijl ze vertelt welke boeren een put hebben die zij heeft gevonden.",
+    "In het voorjaar begint haar keukendeur te klemmen. Ze zegt er niets over, en jij ook niet. “Die gaat nog wel mee zolang ik meega,” zegt ze één keer, met haar blik op de heuvel, “en ik heb altijd van een uitzicht gehouden.”",
+    "~ Vanaf haar stoep zie je elke lamp van het dorp dat jij hebt getekend."
+   ],
+   "ending": {
+    "no": "XIV",
+    "title": "De laatste schoorsteen",
+    "kind": "silver",
+    "epilogue": "Elke lamp op de heuvel, en één in het dal.",
+    "hint": "Sommige mensen zeggen nee tot er iemand persoonlijk komt."
+   },
+   "nr": 31
+  },
+  "43": {
+   "chapter": "Een einde",
+   "scene": "church",
+   "tag": "Nr. 90. Halverwege. Blijft.",
+   "text": [
+    "De kerk gaat op haar rails de heuvelweg op, met beide machines die trekken en het hele dorp dat duwt en zingt. Halverwege, waar de weg een bocht maakt, wijken de rails uiteen. De kerk staat stil.",
+    "~ Dan begint ze, langzaam en met grote waardigheid, weer naar beneden te gaan.",
+    "Ze komt tot stilstand tegen drie beuken aan de voet van de helling, het dak heel, de toren achterovergekanteld als een man die kijkt of het gaat regenen. Niemand raakt gewond. Niemand krijgt haar ooit nog van haar plaats. Grauwijk houdt er nu zijn bruiloften, scheef, en de gasten leunen bergop om hun evenwicht te bewaren."
+   ],
+   "ending": {
+    "no": "XV",
+    "title": "Halverwege",
+    "kind": "bad",
+    "epilogue": "Ze kwam zo ver als ze kon, en toen ging ze naar huis.",
+    "hint": "Niet elke belofte moet per stoomtrekker worden nagekomen."
+   },
+   "nr": 35
+  },
+  "44": {
+   "chapter": "Vrijdag · Neerzetten",
+   "scene": "newsite",
+   "tag": "Vrijdag. Lange Braak. Kavel voor kavel.",
+   "text": [
+    "Vrijdag komt Grauwijk van zijn rollen op de Lange Braak, huis voor huis, op een nieuwe fundering, elk precies zo gedraaid als het stond: dezelfde stoep, dezelfde hoek met het laantje, dezelfde kapotte klink aan het hek van de Fenns. Meneer Crane legt elk huis naast jouw plan en straalt. De mensen staan in hun voordeur en kunnen niet ophouden met glimlachen.",
+    "Tilda Fenn, de negenjarige die je de brief schreef, loopt over het nieuwe plein, op zoek naar de Brievenbus. Hij is er niet; een scheur kun je niet kopiëren. Ze is stilletjes verontwaardigd. Van het bestuur komt een telegram: GELUKWENSEN STOP PRECIES VOLGENS PLAN. Twee mijl naar het oosten ligt het dal leeg, op één schoorsteen en een kerk op rails na."
+   ],
+   "choices": [
+    {
+     "text": "Als je elk huis nog één laatste keer met je plan vergelijkt,",
+     "short": "Controleer elk huis",
+     "to": 11
+    },
+    {
+     "text": "Als je met je plan van het oude dorp terugloopt naar het lege dal,",
+     "short": "Loop terug naar het dal",
+     "to": 45
+    }
+   ],
+   "nr": 39
+  },
+  "45": {
+   "chapter": "Een einde",
+   "scene": "square",
+   "tag": "Het plein. Leeg. Eén plan gepost.",
+   "text": [
+    "In de schemering loop je terug naar het oude plein. Waar de huizen stonden, is de grond één en al bleke rechthoeken en keldertrappen die naar niets leiden. De Brievenbus is er nog, een tikje breder, vol met de briefjes die de mensen erin postten voor ze vertrokken: wensen, excuses, een recept voor karwijkoek, één valentijnsbrief.",
+    "Je vouwt je plan van het oude dorp klein, zoals Grauwijk dat doet, en post het erin. Je luistert of het landt.",
+    "~ Het landt niet. Het is heel stil in het dal. Ergens onder het plein staat Grauwijk nog precies waar het stond."
+   ],
+   "ending": {
+    "no": "XVI",
+    "title": "Gepost",
+    "kind": "strange",
+    "epilogue": "De nauwkeurigste kaart van Grauwijk ligt eronder.",
+    "hint": "Een kaart die je in de grond post, waarschuwt niemand."
+   },
+   "nr": 6
+  },
+  "46": {
+   "chapter": "Voor dageraad · De lijn",
+   "scene": "leaningpegs",
+   "tag": "Voor dageraad. Kavel 9 tot kavel 30.",
+   "text": [
+    "Grijs licht, rijp op het gras. Met z’n vieren naast elkaar loop je de scheve piketten af: jij, Brule met een lamp, meneer Crane met zijn waterpas, en Agathe Lusk met haar roede in beide vuisten omhoog, als iemand die een vol kopje door een menigte draagt. Bij elk scheef piket duikt de roede. Ertussen niet.",
+    "~ De lijn loopt van de Lange Braak het volgende veld in en houdt op aan de rand van een rond, zwart gat. Crane knielt, legt zijn oor op de natte zoden en blijft zo liggen. Brule zegt: “Ah,” en dan lange tijd niets meer. Agathe wijst naar de Bakenheuvel, waar haar roede zich nooit verroert. “Saai,” zegt ze. Over het laantje komt de telegrambesteller aanfietsen."
+   ],
+   "choices": [
+    {
+     "text": "Als je met ze teruggaat om zelf het bestuur te antwoorden,",
+     "short": "Antwoord het bestuur",
+     "to": 47
+    },
+    {
+     "text": "Als je meneer Brule het bestuur in zijn eigen woorden laat antwoorden,",
+     "short": "Laat het aan Brule",
+     "to": 34
+    }
+   ],
+   "nr": 16
+  },
+  "47": {
+   "chapter": "Nr. 40 · Antwoord betaald",
+   "scene": "drawingoffice",
+   "tag": "Nr. 40. Telegram bestuur. Antwoord betaald.",
+   "text": [
+    "Het telegram ligt op de tafel in de tekenkamer: BESTUUR VERLANGT OORZAAK VERZAKKING EN BEVESTIGING TERREIN STOP ANTWOORD BETAALD. Ernaast ligt het antwoord van Brule, twaalf zorgvuldige kantjes, nog nat. Daarnaast dat van meneer Crane, drie kantjes, die beginnen met “Ik had het mis” en dan, omdat het Crane is, precies uitleggen hoe.",
+    "En jouw kaart: het oude dal en de Lange Braak voor het eerst op één vel, met de wandeling van vanochtend erover gepotlood, en in het noorden de Bakenheuvel, effen gearceerd, zonder iets erop. De avondtrein vertrekt om zes uur. Iedereen in de kamer kijkt naar jou."
+   ],
+   "choices": [
+    {
+     "text": "Als je het bestuur je kaart stuurt met de avondtrein, zonder één woord erbij,",
+     "short": "Stuur alleen de kaart",
+     "to": 49
+    },
+    {
+     "text": "Als je meneer Brule zijn twaalf zorgvuldige kantjes laat versturen,",
+     "short": "Stuur de brief van Brule",
+     "to": 34
+    }
+   ],
+   "nr": 37
+  },
+  "48": {
+   "chapter": "Een einde",
+   "scene": "hilltown",
+   "tag": "Bakenheuvel. Elke buur behouden.",
+   "text": [
+    "Je gaat zelf naar beneden om Agathe te halen. Ze heeft al ingepakt: een theepot, de roede, een entrijs van de perenboom in een pot. “Dat werd tijd,” zegt ze. Bij zonsondergang brengt Mags nummer 14 met beide machines de heuvelweg op, het eenenveertigste couplet zingend, en zet het neer naast de Fenns, waar het altijd stond, zo ongeveer.",
+    "De kerk blijft in het dal tussen de beuken, waar het dorp vandaan kwam, en op zondag loopt Grauwijk ernaartoe en weer terug naar boven, kromme straten en al. Tilda Fenn, die je de brief schreef, zoekt de hele winter op de heuvel en vindt geen enkele scheur om een naam te geven.",
+    "~ In het voorjaar teken je er op haar aandringen een voor haar."
+   ],
+   "ending": {
+    "no": "XVII",
+    "title": "Waar het dorp vandaan kwam",
+    "kind": "good",
+    "star": true,
+    "epilogue": "Je onthield waar iedereen woonde, en zette ze ergens beter neer.",
+    "hint": "De grond die niemand wil, is niet altijd de verkeerde grond."
+   },
+   "nr": 9
+  },
+  "49": {
+   "chapter": "Een einde",
+   "scene": "parade",
+   "tag": "Zaterdag. De grote trek gaat bergop.",
+   "text": [
+    "Je stuurt de kaart mee met de trein van zes uur, zonder één woord erbij, wat volgens Brule het onbeleefdste is wat een bestuur ooit is aangedaan. Hij houdt elk huis in het dal tot er antwoord komt. Twee dagen later telegrafeert het bestuur één woord: HEUVEL?",
+    "~ Brule telegrafeert één woord terug: HEUVEL. Het is de kortste briefwisseling in de geschiedenis van de Maatschappij, en de goedkoopste.",
+    "Zaterdag gaat de grote trek de Bakenheuvel op, en meneer Crane zet zelf de kavels uit, krom, op zijn knieën, zijn waterpas in zijn zak. De Maatschappij neemt Agathe Lusk in dienst als Adviserend Waterzoekster, met een koperen bordje voor haar hek. Zij komt als laatste naar boven, met haar roede en een entrijs van haar perenboom."
+   ],
+   "ending": {
+    "no": "XVIII",
+    "title": "Beantwoord met een kaart",
+    "kind": "good",
+    "star": true,
+    "epilogue": "Geen woord uitleg, en niemand die erom vroeg.",
+    "hint": "Een kaart beslecht wat een brief alleen maar bepleit."
+   },
+   "nr": 22
+  }
+ }
+}
