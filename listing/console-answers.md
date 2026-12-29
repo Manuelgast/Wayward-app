@@ -13,7 +13,7 @@ Status per section: SAVED = in Play Console now; WL5 = waits for Manuel's yes (b
 - Developer account: name "Gast Studio" (SAVED 09-10, was MBTIcomics). Public developer email → studio.wayward01@gmail.com: code sent 09-10, Manuel enters it (Verify + Save changes).
 
 ## App content
-- Privacy policy: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6 (SAVED). Page content = listing/privacy/wayward-privacy-v2.html (publish over HCNZ before submitting: WL5).
+- Privacy policy: https://manuelgast.github.io/wayward/privacy/ (public website since 29-12-2026, set in Play Console the same day; the app links to it from 1.7.0). Same text as listing/privacy/wayward-privacy-v2.html. Until then: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6.
 - Ads: Yes, the app contains ads (SAVED).
 - Advertising ID: Yes; purposes Analytics, Advertising or marketing, Fraud prevention (SAVED).
 - Government apps: No. Financial features: none. Health: none (all SAVED).
@@ -44,7 +44,7 @@ Status per section: SAVED = in Play Console now; WL5 = waits for Manuel's yes (b
   collected only: purchase history (app functionality); encrypted in transit: yes; no accounts; deletion request: no (nothing stored server-side by us).
 
 ## Products (ACTIVE since 09-10: 13 one-time products with purchase option `buy` + pass_monthly base plan; Books V to VIII added later)
-- STILL TO MAKE before 1.7.0 goes live, each needs Manuel's explicit yes: book_water (1.65), book_water_b (1.23), book_water_c (0.82), same names, texts and countries as the other books.
+- Book IX made and ACTIVE since 29-12-2026 (Manuel's yes of that day): book_water (base 1.65, NL €1.99), book_water_b (1.23, NL €1.49), book_water_c (0.82, NL €0.99), 174 countries, option `buy`, same texts as the other books.
 - App Store Connect: Books I to VII and the Pass were submitted with 1.5.0 (07-11); the three products of Book VIII are ready there as drafts (for 1.6); Book IX still to make before an iPhone version with it is submitted.
 - book_mountain, book_sea, book_stardust, book_ash: base 1.65 EUR excl. VAT (NL €1.99)
 - book_*_b ("from 6 endings"): base 1.23 (NL €1.49) · book_*_c ("from 12 endings"): base 0.82 (NL €0.99)

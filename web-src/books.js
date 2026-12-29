@@ -102,5 +102,5 @@
       music: {'pump': 'village.mp3', 'attic': 'library.mp3', 'brewery': 'lanternhall.mp3', 'nightcry': 'procession.mp3', 'sewersoffice': 'library.mp3', 'pestfield': 'chamber.mp3', 'emptystreet': 'procession.mp3', 'stlukes': 'bell.mp3', 'registry': 'library.mp3', 'workhouse': 'chamber.mp3', 'capfactory': 'stairs.mp3', 'coffeeshop': 'lanternhall.mp3', 'hampstead': 'dawn.mp3', 'hospital': 'heart.mp3', 'vestry': 'lanternhall.mp3', 'nohandle': 'dawn.mp3', 'excavation': 'river.mp3', 's09cover': 'village.mp3', 's09deck': 'ridge.mp3', 's09harbour': 'lake.mp3'} }
   ];
   // store links shown in the shop (Apple and Google require them); the launch chat sets the public addresses
-  window.WAYWARD_LINKS = window.WAYWARD_LINKS || { privacy: 'https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6', terms: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' };
+  window.WAYWARD_LINKS = window.WAYWARD_LINKS || { privacy: 'https://manuelgast.github.io/wayward/privacy/', terms: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' };
 })();

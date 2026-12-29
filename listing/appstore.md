@@ -7,7 +7,7 @@
 - Localizations: English (U.S.) primary + Dutch · Category: Games, subcategory Adventure (second: Role Playing is NOT used; leave empty)
 - Content rights: no third-party content that needs rights (music/sound CC0, fonts OFL; credits in THIRD_PARTY_NOTICES.txt)
 - Age rating (questionnaire): Cartoon or fantasy violence: infrequent/mild · Horror/fear themes: infrequent/mild · everything else None/No (no gambling, no user-generated content, no messaging, no unrestricted web, no ads, no purchases) → expected 9+
-- Privacy policy URL: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6 (also the support page)
+- Privacy policy URL: https://manuelgast.github.io/wayward/privacy/ (public website since 29-12-2026; check in App Store Connect that the old claude.ai link is replaced)
 
 ## Pricing and availability
 - Free · all countries and regions · EU: trader status decided by Manuel (see planbord)
@@ -23,7 +23,7 @@
 - Subtitle: Illustrated adventure gamebook
 - Promotional text: Book I, The Hollow Mountain, is free: 49 pages, 19 endings, and a mountain that is on no map.
 - Keywords: gamebook,interactive fiction,choose your own adventure,cyoa,fantasy,story,book,offline,adventure
-- Support URL: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6
+- Support URL: https://manuelgast.github.io/wayward/support/
 - Marketing URL: (empty)
 - Screenshots (iPhone 6.9", 1320×2868): store-ios/en/phone-1..8.png (graphics/store-ios/en/)
 - What's new: (not shown for the first version)
@@ -64,7 +64,7 @@ More books are already waiting on the shelf: The Drowned Lighthouse, Ash & Orchi
 - Subtitle: Geïllustreerd avonturenboek
 - Promotional text: Boek I, De Holle Berg, is gratis: 49 bladzijden, 19 eindes en een berg die op geen enkele kaart staat.
 - Keywords: spelboek,interactief verhaal,kies je eigen avontuur,avontuur,fantasy,boek,lezen,offline,verhaal
-- Support URL: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6
+- Support URL: https://manuelgast.github.io/wayward/support/
 - Marketing URL: (empty)
 - Screenshots (iPhone 6.9", 1320×2868): store-ios/nl/phone-1..8.png (graphics/store-ios/nl/)
 - What's new: (not shown for the first version)
