@@ -10,7 +10,7 @@ def nl(i, chapter, tag, text, choices=None, ending=None, moment=None, fact=None)
 
 nl(1, "Donderdag 31 augustus · Broad Street", "Soho, 1854. Hitte: dik. Pomp: rij.",
    ["Londen heeft al een week geen zuchtje wind gehad, en Soho staat erin te garen. Op de hoek van Broad Street staat de parochiepomp, zwart ijzer, met een rij kannen zo lang als een bruiloftsstoet. Het beste water van de parochie: koud als een kelder, een tikje zoet. De winkels verkopen het per glas met een lepeltje bruispoeder, en noemen het sherbet.",
-    "Je bent drie weken in Londen, jongste tekenaar bij het Rioolbureau in Greek Street, op kamers bij mevrouw Dunmore in Cambridge Street. Haar dochter Kit, negen, staat in de rij met twee kannen. Dan Mulvey van de Leeuwenbrouwerij zwaait met een kroes naar je. Een voerman vult een stenen kruik ‘voor de oude dame boven in Hampstead, die geen ander water wil’."],
+    "Je bent drie weken in Londen, jongste tekenaar bij het Rioolbureau in Greek Street, op kamers bij mevrouw Dunmore in Cambridge Street. Haar dochter Kit, negen, staat in de rij met twee kannen. Dan Mulvey van de Leeuwenbrouwerij zwaait met een kroes naar je. Een voerman vult een stenen kruik “voor de oude dame boven in Hampstead, die geen ander water wil”."],
    [("Als je je beurt neemt bij de pomp, net als de rest van Soho,", "Drink bij de pomp"),
     ("Als je in plaats daarvan Dans pint gaat drinken,", "Neem Dans pint"),
     ("Als je naar boven gaat, naar je tekentafel; Greek Street gaat om zeven uur open,", "Ga naar boven, aan het werk")],
@@ -24,7 +24,7 @@ nl(2, "Donderdagnacht · Koud en zoet", "Beker: tin. Water: volmaakt. Klok: twee
     ("Als je je deur op de grendel doet en op het daglicht wacht,", "Grendel de deur")])
 
 nl(3, "Donderdagnacht · De Leeuwenbrouwerij", "Leeuwenbrouwerij. Rantsoen: dagelijks. Water: geen.",
-   ["Dan tapt je een pint porter in de poort van de brouwerij, onder de geschilderde leeuw boven de poort. De brouwers krijgen elke dag gratis hun rantsoen bier, en Dan vindt water iets om paarden mee te wassen, en methodisten. ‘We hebben een eigen put, zo diep als een kerk,’ zegt hij, ‘maar ik heb er nog nooit uit gedronken en dat ga ik ook niet doen.’ Er werken hier meer dan zeventig man. Je hebt nog nooit zo’n gezond stel gezien.",
+   ["Dan tapt je een pint porter in de poort van de brouwerij, onder de geschilderde leeuw. De brouwers krijgen elke dag gratis hun rantsoen bier, en Dan vindt water iets om paarden mee te wassen, en methodisten. “We hebben een eigen put, zo diep als een kerk,” zegt hij, “maar ik heb er nog nooit uit gedronken en dat ga ik ook niet doen.” Er werken hier meer dan zeventig man. Je hebt nog nooit zo’n gezond stel gezien.",
     "Je gaat aangenaam zwaar naar bed en slaapt de eerste helft van de ergste nacht die Soho ooit zal meemaken gewoon door. Om twee uur word je half wakker van deuren, rennende voeten en iemand die om een dokter roept. Je zegt tegen jezelf dat er ergens brand is, en dat brand niet jouw afdeling is."],
    [("Als je opstaat en naar beneden gaat om te kijken,", "Ga kijken"),
     ("Als je je omdraait; je moet om zeven uur in Greek Street zijn,", "Slaap tot de ochtend")],
@@ -39,7 +39,7 @@ nl(4, "Donderdagnacht · De tekentafel", "Bovenste verdieping. Lamp: aan. Blad: 
 
 nl(5, "Vrijdag 1 september · Twee uur ’s nachts", "Begane grond. Kaarsen: overal. Meneer Orme: slechter.",
    ["Meneer Orme, de kleermaker van de achterkamer, ligt op zijn bed opgerold als een vuist. Bij het avondeten knipte hij nog stof. Nu is zijn gezicht zo bleek als de kaars en krampen zijn handen, en hij blijft vragen om water, water, alsof niemand hem ooit iets te drinken heeft gegeven. Mevrouw Dunmore staat in haar nachtpon op de trap bevelen te geven aan niemand in het bijzonder.",
-    "Kit staat al bij de voordeur met de grote kan, op blote voeten, klaar om naar de pomp te rennen. Het is twintig passen. Het is het beste water van de parochie. Achter je zegt meneer Orme ‘Alstublieft’, met een stem als papier."],
+    "Kit staat al bij de voordeur met de grote kan, op blote voeten, klaar om naar de pomp te rennen. Het is twintig passen. Het is het beste water van de parochie. Achter je zegt meneer Orme “Alstublieft”, met een stem als papier."],
    [("Als je de kan pakt en water haalt uit Dans brouwerijput,", "Haal brouwerijwater"),
     ("Als je Kit naar de pomp laat rennen; het is twintig passen,", "Laat Kit gaan")],
    moment={"line": "Kit heeft de deur open. De kan zit in haar handen.", "head": "Beslis voordat ze rent",
@@ -48,13 +48,13 @@ nl(5, "Vrijdag 1 september · Twee uur ’s nachts", "Begane grond. Kaarsen: ove
 nl(6, "Een einde", "Deur: op de grendel. Week: gemist.",
    ["Je doet de grendel erop, gaat op de deken liggen en luistert de hele nacht naar Broad Street. Op vrijdagavond zit het lawaai binnen in jou. Het water dat je donderdag zo graag dronk, is de hele dag aan het werk geweest.",
     "Zaterdag trappen ze de deur in. Een kar brengt je naar het Middlesex Hospital, waar de zalen sinds vrijdagmiddag vollopen met Soho, en een verpleegster die je nooit goed ziet lepelt je vier dagen lang brandewijn met water in.",
-    "~ Je blijft leven, en dat kan niet de helft van de zaal zeggen. Als je naar buiten komt, is de pomp zijn zwengel kwijt, de straat een hoop gezichten, en is de belangrijkste week van jouw eeuw helemaal zonder jou gebeurd."],
+    "~ Je blijft leven, en dat kan de halve zaal niet zeggen. Als je naar buiten komt, is de pomp zijn zwengel kwijt, de straat een hoop gezichten, en is de belangrijkste week van jouw eeuw helemaal zonder jou gebeurd."],
    ending={"title": "Achter een gegrendelde deur", "epilogue": "Je hield de deur dicht. Het water zat al binnen.",
            "hint": "Het gevaar zat niet op straat. Het zat in de beker."})
 
 nl(7, "Vrijdag 1 september · Greek Street", "Rioolbureau. Opdracht: dringend. Uiterlijk: woensdag.",
    ["Het tekenkantoor in Greek Street ruikt naar inkt en zorgen. Om acht uur weet heel Londen dat er iets is gebeurd in de straten rond Golden Square, en tegen maandag weet de halve stad ook al waarom. Het Rioolbureau heeft afgelopen winter afvoeren gegraven bij het oude Pestveld, zeggen ze, en daarmee de pest uit de grond gelaten.",
-    "Meneer Tench, hoofdopzichter, legt een geschreven opdracht op je tafel alsof die kan bijten. De Commissie wil uiterlijk woensdag een kaart: elke dode erop, elk rooster, elke afvoer, zodat iedereen kan zien dat de riolen geen schuld hebben. ‘Feiten,’ zegt meneer Tench. ‘Feiten zijn onze vrienden.’ Hij zegt het als een man die er maar weinig heeft ontmoet."],
+    "Meneer Tench, hoofdopzichter, legt een geschreven opdracht op je tafel alsof die kan bijten. De Commissie wil uiterlijk woensdag een kaart: elke dode erop, elk rooster, elke afvoer, zodat iedereen kan zien dat de riolen geen schuld hebben. “Feiten,” zegt meneer Tench. “Feiten zijn onze vrienden.” Hij zegt het als een man die er maar weinig heeft ontmoet."],
    [("Als je begint bij het oude Pestveld, waar de kranten kijken,", "Begin bij het Pestveld"),
     ("Als je begint in Broad Street, waar de doden zijn,", "Begin in Broad Street")],
    fact="Binnen zes dagen na het begin van de uitbraak was in de zwaarst getroffen straten meer dan driekwart van de bewoners vertrokken.")
@@ -74,7 +74,7 @@ nl(9, "Zaterdag 2 september · De tweede verdieping", "Tweede verdieping. Kan: l
 
 nl(10, "Vrijdag 1 september · Het Pestveld", "Marshall St. Oud Pestveld. Doden: drie.",
    ["Het oude Pestveld is nu huizen, en een heleboel wasgoed. Je loopt de rand af met je meetketting en je boekje en tekent elke dode in die je binnen de lijn van de oude kaart vindt. Het duurt niet lang. Binnen het veld vind je er drie. Twee straten naar het oosten, richting Broad Street, dragen ze uit elk tweede huis iemand naar buiten.",
-    "Een magere jongeman van een stuiverskrant loopt je al een tijdje achterna, potlood in de aanslag. Hij heet meneer Prosser, en hij wil heel graag een tekening: het Pestveld, de nieuwe afvoer, een pijl van het een naar het ander. ‘Onze lezers willen het begrijpen,’ zegt hij, en biedt je een gienje, meer dan de Commissie je in een week betaalt."],
+    "Een magere jongeman van een stuiverskrant loopt je al een tijdje achterna, potlood in de aanslag. Hij heet meneer Prosser, en hij wil heel graag een tekening: het Pestveld, de nieuwe afvoer, een pijl van het een naar het ander. “Onze lezers willen het begrijpen,” zegt hij, en biedt je een gienje, meer dan de Commissie je in een week betaalt."],
    [("Als je hem de tekening verkoopt die hij wil,", "Verkoop hem de pijl"),
     ("Als je de karren volgt naar het oosten, richting Broad Street,", "Volg de karren")],
    fact="Veel mensen gaven eerst de schuld aan nieuwe riolering bij een oude pestbegraafplaats. Bij het rapport van haar ingenieur zei de voorzitter van de Rioolcommissie dat er maar drie doden binnen het oude veld waren gevallen, en dat de ziekte ‘totaal niets met het pestveld te maken had’.")
@@ -93,36 +93,36 @@ nl(12, "Zaterdag 2 september · St Luke’s, Berwick Street", "St Luke’s. Hulp
    fact="Henry Whitehead, hulppredikant van St Luke’s in Berwick Street, bezocht tijdens de uitbraak voortdurend de zieken. In een pamflet dat najaar schreef hij: ‘Paniek was er niet’, en dat ‘de mensen elkaar bijstonden’. Hij gaf de schuld aan een atmosfeer die ‘gunstig was voor het ontstaan van een zeer geduchte plaag’, verergerd door vuil en overbevolking.")
 
 nl(13, "Dinsdag 5 september · Somerset House", "Bureau van de Burgerlijke Stand. Lijst: week tot 2 sept.",
-   ["De stille dokter heeft bij het Bureau van de Burgerlijke Stand de lijst opgevraagd van de doden in de week tot en met twee september, en vraagt of je met hem naar Somerset House loopt om hem op te halen, omdat jij de straten inmiddels op huisnummer kent. Het is een lange bladzijde in klerkenschrift: naam, leeftijd, adres, oorzaak. Drieëntachtig van hen stierven in de laatste drie dagen van die week, in de drie wijken rond de pomp.",
+   ["De stille dokter heeft bij het Bureau van de Burgerlijke Stand de lijst opgevraagd van de doden in de week tot en met twee september, en vraagt of je met hem naar Somerset House loopt om hem op te halen, omdat jij de straten inmiddels op huisnummer kent. Het is een lange bladzijde in klerkenschrift: naam, leeftijd, adres, oorzaak. Drieëntachtig van de mensen erop stierven in de laatste drie dagen van die week, in de drie wijken rond de pomp.",
     "Hij leest hem staand, in de gang, en om de paar regels houdt hij op en kijkt hij naar jou, want jij bent in die huizen geweest. Jij weet welke van Broad Street haalden. Jij weet welke ergens anders haalden, en wie helemaal niets haalde."],
    [("Als je woensdag met hem meegaat naar het koffiehuis bij de pomp,", "Ga naar het koffiehuis"),
     ("Als je woensdag de voerman achternagaat, naar Hampstead,", "Ga naar Hampstead")],
    fact="Snow vroeg bij het Bureau van de Burgerlijke Stand de lijst op van de choleradoden in de week tot en met 2 september, en onderzocht de 83 sterfgevallen in de laatste drie dagen van die week.")
 
 nl(14, "Een einde", "Pijl: verkocht. Gienje: op. Veld: onschuldig.",
-   ["Meneer Prossers lezers krijgen maandag hun pijl: het Pestveld, de nieuwe afvoer, en een zwarte lijn van het een naar het ander, heel stoer. Het is een groot succes. Mensen komen van de andere kant van Londen om op het oude veld te staan snuffelen.",
+   ["Meneer Prossers lezers krijgen maandag hun pijl: het Pestveld, de nieuwe afvoer, en een dikke zwarte lijn van het een naar het ander. Het is een groot succes. Mensen komen van de andere kant van Londen om op het oude veld te staan snuffelen.",
     "Drie weken later bespreekt de Rioolcommissie het rapport van haar ingenieur. De riolen zijn schoon, zegt de voorzitter, en de ziekte had ‘totaal niets met het pestveld te maken’, waar in totaal drie doden vielen. Meneer Tench leest het hardop voor in het tekenkantoor, met jouw krantenpijl naast zich op het prikbord, en daarna leest hij jou je ontslag voor.",
     "~ Daarna teken je kaarten voor meneer Prosser. Ze zijn erg populair, en niet één ervan klopt."],
-   ending={"title": "Het Pestveld", "epilogue": "Een stoere pijl, een goed gienje, en het verkeerde spook.",
+   ending={"title": "Het Pestveld", "epilogue": "Een dikke pijl, een goede gienje, en het verkeerde spook.",
            "hint": "Tel de doden voordat je de pijl tekent."})
 
-nl(15, "Zaterdag 2 – zondag 3 september · Van deur tot deur", "Boekje: veertig bladzijden. Stippen: dringen samen.",
+nl(15, "Zaterdag 2 – zondag 3 september · Van deur tot deur", "Boekje: veertig bladzijden. Streepjes: dringen samen.",
    ["Je gaat van deur tot deur met je boekje, zoals opgedragen, en zet voor elke dode een klein zwart streepje op het blad, bij het huis waar het gebeurde. Niemand weigert je. Mensen willen dat iemand het opschrijft. Op zondagavond ziet je blad eruit alsof iemand op de hoek van Broad Street en Cambridge Street inkt heeft gemorst en die heeft laten uitlopen.",
     "De streepjes staan het dichtst bij de pomp en dunnen uit naarmate je verder wegloopt, straat na straat, als kringen in het water. Je ziet het, en weet niet wat je ermee moet. Op zondagavond, bij de pomp zelf, staat een stille man in een donkere jas een glazen fles met pompwater omhoog te houden in het laatste licht."],
    [("Als je hem gaat vragen waar hij naar kijkt,", "Vraag het de man"),
     ("Als je maandagochtend meteen met je blad naar meneer Tench gaat,", "Breng verslag uit aan Tench")],
    fact="Snow telde in de buurt 143 dodelijke cholera-aanvallen op 1 september en 116 op 2 september.")
 
-nl(16, "Zondag 3 – woensdag 6 september · De ronde van de hulppredikant", "Rondes: vier per dag. Slaap: weinig.",
-   ["Vier dagen lang draag jij de mand van de hulppredikant: bouillon, schoon linnen, een gebedenboek, de lamp. Meneer Whitehead kent elk gezin bij naam en elke trap aan zijn kapotte tree. Op een avond, op nummer 40 in Broad Street, doet de vrouw van een jonge politieagent open met rode ogen en een babymutsje in haar hand, en meneer Whitehead gaat alleen naar binnen.",
-    "Hij weet zeker dat het de lucht is. Jij bent minder zeker. Waarom zoveel in dit huis, en niemand in dat? Waarom blijven de brouwers ongedeerd? ’s Avonds draai jij die vragen om als steentjes in een zak. Dan hoor je dat een stille dokter langs de deuren gaat en vraagt naar het water. De hulppredikant weet zeker dat een zorgvuldig onderzoek hem ongelijk zal geven."],
+nl(16, "Zaterdag 2 – zondag 3 september · De ronde van de hulppredikant", "Rondes: vier per dag. Slaap: weinig.",
+   ["Die hele nacht en de hele zondag draag jij de mand van de hulppredikant: bouillon, schoon linnen, een gebedenboek, de lamp. Meneer Whitehead kent elk gezin bij naam en elke trap aan zijn kapotte tree. Voor elke dode zet je een klein zwart streepje op je blad, zoals opgedragen. Op nummer 40 in Broad Street doet de vrouw van een jonge politieagent open met rode ogen en een babymutsje in haar hand, en meneer Whitehead gaat alleen naar binnen.",
+    "Hij weet zeker dat het de lucht is. Jij bent minder zeker. Waarom zoveel in dit huis, en niemand in dat? Waarom blijven de brouwers ongedeerd? Je draait die vragen om als steentjes in een zak. Zondagavond hoor je dat er een stille dokter bij de pomp staat, die vraagt naar het water. De hulppredikant weet zeker dat een zorgvuldig onderzoek de dokter ongelijk zal geven."],
    [("Als je tot het eind van de week bij de hulppredikant blijft,", "Blijf tot het eind"),
     ("Als je de dokter en zijn vragen achternagaat,", "Volg de dokter")])
 
 nl(17, "Een einde", "Middlesex Hospital. Bedden: vol. Hulpen: gezocht.",
    ["Het rijtuig brengt je naar het noorden, naar het Middlesex Hospital, waar de choleraafdelingen sinds vrijdagmiddag vollopen met Soho. Ze vinden een bed voor mevrouw Dunmore. Voor jou vinden ze geen stoel, maar wel een emmer, een schort en heel veel te doen, en je blijft.",
-    "Acht dagen lang draag, til, haal en vouw je. Je wordt er heel goed in. Bij elk bed hoor je dezelfde twee woorden, Broad Street, en geen moment denk je eraan te vragen waarom. Mevrouw Dunmore blijft leven. Kit slaapt in de portiersloge en wordt door iedereen gevoerd.",
-    "~ Op de negende dag ga je terug naar Greek Street. Je kaart moest een week geleden af zijn. Iemand anders heeft hem getekend."],
+    "Acht dagen lang draag, til, haal en vouw je. Je wordt er heel goed in. Bij elk bed hoor je dezelfde twee woorden, Broad Street, en geen moment denk je eraan te vragen waarom. Mevrouw Dunmore blijft leven. Kit slaapt in de portiersloge en krijgt van iedereen te eten.",
+    "~ Op de negende dag ga je terug naar Greek Street. Het kantoor wilde uiterlijk woensdag een kaart van elke dode in Soho, met jouw naam op de opdracht. Iemand anders heeft hem getekend."],
    ending={"title": "Het Middlesex", "epilogue": "Acht dagen goed werk, en geen tijd om je af te vragen waarom.",
            "hint": "Een hele zaal zei Broad Street. Iemand moest vragen waarom."})
 
@@ -140,7 +140,7 @@ nl(19, "Maandag 4 september · Waar haalden ze hun water?", "Boekje: gedeeld. Vr
     ("Als je hem meeneemt naar de plekken waar ze samen stierven,", "Waar ze samen stierven")])
 
 nl(20, "Maandag 4 september · De mening van meneer Tench", "Greek St. Blad: gespikkeld. Meneer Tench: zeker.",
-   ["Meneer Tench prikt je blad aan de muur en kijkt er lang naar. De streepjes liggen in een grote vlek rond de pomp. Over de pomp begint hij niet. ‘Vuiligheid,’ zegt hij ten slotte. ‘Oude huizen, armoe, geen afvoer, overbevolking. Kwade lucht die uit de huizen zelf opstijgt. Onze riolen zijn schoon, en dit bewijst het. Teken het zo en we zijn allemaal op tijd thuis voor het eten.’",
+   ["Meneer Tench prikt je blad aan de muur en kijkt er lang naar. De streepjes liggen in een grote vlek rond de pomp. Over de pomp begint hij niet. “Vuiligheid,” zegt hij ten slotte. “Oude huizen, armoe, geen afvoer, overbevolking. Kwade lucht die uit de huizen zelf opstijgt. Onze riolen zijn schoon, en dit bewijst het. Teken het zo en we zijn allemaal op tijd thuis voor het eten.”",
     "Hij heeft half gelijk, en dat is de ergste soort gelijk. De riolen zijn schoon; de ingenieur van de Commissie is naar beneden geweest en heeft het gezien. Maar zijn vinger, tikkend op de muur, komt telkens op dezelfde zwarte hoek terecht, en telkens ziet hij het niet."],
    [("Als je het tekent zoals hij wil: vuile huizen, kwade lucht, schone riolen,", "Teken het zoals hij wil"),
     ("Als je zijn kaart voor hem tekent, en daarna je eigen kaart,", "Teken twee kaarten"),
@@ -150,12 +150,12 @@ nl(21, "Een einde", "Week: voorbij. Mand: leeg. Hulppredikant: niet overtuigd.",
    ["Je blijft tot het eind bij meneer Whitehead. Op vrijdag raakt de pomp in Broad Street op advies van de dokter zijn zwengel kwijt, en het aantal doden, dat al daalde, daalt verder. De hulppredikant is niet overtuigd. Mensen vertrokken, zegt hij, en de lucht veranderde; je kunt net zo goed het weer bedanken.",
     "Jij gaat terug naar het tekenen van afvoeren, en de hulppredikant terug naar zijn parochie. Je denkt nog vaak aan hem. Hij was de vriendelijkste man die je ooit ontmoette, hij had het mis over het enige wat ertoe deed, en hij was het soort man dat daar, met genoeg tijd, zelf achter zou kunnen komen.",
     "~ Dat kwam hij ook. Maar dat staat op een andere bladzijde, en die heb jij nooit omgeslagen."],
-   ending={"title": "De ronde van de hulppredikant", "epilogue": "Vier dagen vriendelijkheid. Het antwoord lag twee straten verderop.",
-           "hint": "De hulppredikant ziet dingen die niet kloppen. Loop met hem mee als hij dat doet."})
+   ending={"title": "De ronde van de hulppredikant", "epilogue": "Een week vriendelijkheid. Het antwoord lag twee straten verderop.",
+           "hint": "Hij was eerlijk genoeg om zijn eigen ongelijk te bewijzen. Volg eerst de dokter, en kom dan bij hem terug."})
 
 nl(22, "Dinsdag 5 september · Poland Street en de brouwerij", "Werkhuis: 535 zielen. Doden: vijf. Pomp: eigen.",
    ["Het werkhuis van St James in Poland Street staat een paar minuten van de pomp, omringd door stervenden, en huisvest vijfhonderdvijfendertig van de armste mensen van de parochie, zo dicht op elkaar als mensen maar kunnen. Volgens elke dokter zou het een knekelhuis moeten zijn. De directeur laat je het register zien. Er zijn er vijf gestorven.",
-    "Het werkhuis heeft een eigen pompput op het binnenplein, zegt hij. Ze hebben nooit water uit Broad Street gehaald. In de Leeuwenbrouwerij vertelt meneer Huggins de dokter hetzelfde verhaal in andere woorden: niet één van zijn mannen is er erg aan toe geweest. Ze hebben hun bier en hun eigen diepe put, en hebben de straatpomp nooit geproefd."],
+    "Het werkhuis heeft een eigen pompput op het binnenplein, zegt hij. Ze hebben nooit water uit Broad Street gehaald. In de Leeuwenbrouwerij vertelt de eigenaar, meneer Huggins, de dokter hetzelfde verhaal in andere woorden: niet één van zijn mannen is er erg aan toe geweest. Ze hebben hun bier en hun eigen diepe put, en hebben de straatpomp nooit geproefd."],
    [("Als je woensdag de voerman achternagaat, naar Hampstead,", "Ga naar Hampstead"),
     ("Als je met de dokter naar Somerset House gaat voor de lijst van de doden,", "Ga naar Somerset House")],
    fact="Van de 535 bewoners van het werkhuis in Poland Street stierven er maar vijf aan cholera. Het werkhuis had een eigen pompput en haalde nooit water uit Broad Street.")
@@ -170,20 +170,20 @@ nl(23, "Woensdag 6 september · Het koffiehuis", "Koffiehuis. Sherbet: van de ka
 nl(24, "Dinsdag 5 september · Broad Street nr. 37", "Slaghoedjesfabriek. Tonnen: twee. Handen: vermist.",
    ["Op nummer 37 maken ze slaghoedjes, de koperen dopjes die een geweer laten afgaan. Er werken tweehonderd mensen, en bij de deur staan twee tonnen water, altijd gevuld uit de pomp op straat, voor wie dorst heeft, en in deze hitte is dat iedereen. De tonnen zijn nog vol. Niemand drinkt.",
     "De voorman leest de namen voor van wie ziek naar huis ging en niet terugkwam. Zestien mannen. Twee vrouwen. Ze stierven thuis, ieder in een eigen huis, en daarom telde in het begin niemand ze bij elkaar op. De dokter schrijft het getal op, en dan het woord tonnen, en zet er een streep onder."],
-   [("Als je hem meeneemt naar het koffiehuis bij de pomp, hiernaast,", "Ga naar het koffiehuis"),
+   [("Als je woensdag met hem meegaat naar het koffiehuis bij de pomp,", "Ga naar het koffiehuis"),
     ("Als je naar Hampstead gaat, achter de voerman aan die je donderdag zag,", "Ga naar Hampstead")],
    fact="In de slaghoedjesfabriek op Broad Street nr. 37 stonden twee tonnen pompwater voor de arbeiders. Achttien van hen, zestien mannen en twee vrouwen, stierven thuis aan cholera.")
 
 nl(25, "Woensdag 6 september · West End, Hampstead", "Hampstead. Lucht: schoon. Kruik: dagelijks bezorgd.",
-   ["De voerman gaat elke dag naar Hampstead, zoals altijd, en neemt je mee voor twee stuivers. Hampstead is hoog en groen, precies waar een dokter je heen zou sturen om aan kwade lucht te ontsnappen. Bij een wit huis in West End stopt hij uit gewoonte, met de grote stenen kruik Broad Street-water, en dan herinnert hij het zich, en stapt niet af.",
+   ["De voerman gaat elke dag naar Hampstead, zoals altijd, en neemt je mee voor twee pence. Hampstead is hoog en groen, precies waar een dokter je heen zou sturen om aan kwade lucht te ontsnappen. Bij een wit huis in West End stopt hij uit gewoonte, met de grote stenen kruik Broad Street-water, en dan herinnert hij het zich, en stapt niet af.",
     "De oude dame die hier woonde, was al maanden niet in Broad Street geweest. Ze vond het water gewoon lekkerder, en liet het elke dag brengen. Ze dronk het donderdag de eenendertigste en vrijdag nog eens, en stierf op zaterdag. Haar nicht dronk er ook van, ging naar huis in Islington, hoog en gezond, en stierf daar."],
    [("Als je naar beneden haast om het de dokter vóór donderdag te vertellen,", "Haast je terug"),
     ("Als je hierboven in de schone lucht blijft tot het voorbij is,", "Blijf in Hampstead")],
    fact="Een weduwe in West End, Hampstead, was al maanden niet in Broad Street geweest, maar liet het water dagelijks met een kar brengen omdat ze het lekkerder vond. Ze dronk het op 31 augustus en 1 september en stierf op 2 september. Haar nicht, die er ook van dronk, stierf thuis in Islington.")
 
 nl(26, "Donderdag 7 september · Het Armbestuur", "Parochiehuis. Armbestuur. Avond.",
-   ["Op donderdagavond vergadert het Armbestuur van de parochie St James bij kaarslicht, en de stille dokter gaat naar binnen met zijn lijst en zijn boekje en vraagt hun de zwengel van de pomp in Broad Street te halen. Jij wacht in de gang, met je blad opgerold onder je arm. Door de deur hoor je stoelen kraken, en stemmen omhooggaan en weer zakken.",
-    "De deur gaat open. Een bestuurder met een gouden horlogeketting kijkt de gang in. ‘Is hier iemand van het Rioolbureau? Ons wordt verteld dat het de riolen zijn. Of de pestkuil. Of de lucht.’ Iedereen op de bank kijkt naar jou, en je voelt het blad onder je arm, elk zwart streepje erop."],
+   ["Op donderdagavond vergadert het Armbestuur van de parochie St James bij kaarslicht. Dokter Snow, de stille man die iedereen naar het water vraagt, gaat naar binnen met zijn lijst en zijn boekje, en vraagt hun de zwengel van de pomp in Broad Street te halen. Jij wacht in de gang, met je blad opgerold onder je arm. Door de deur hoor je stoelen kraken, en stemmen omhooggaan en weer zakken.",
+    "De deur gaat open. Een bestuurder met een gouden horlogeketting kijkt de gang in. “Is hier iemand van het Rioolbureau? Ons wordt verteld dat het de riolen zijn. Of de pestkuil. Of de lucht.” Iedereen op de bank kijkt naar jou, en je voelt het blad onder je arm, elk zwart streepje erop."],
    [("Als je naar voren stapt en vertelt wat je blad laat zien,", "Spreek je uit"),
     ("Als je naar je laarzen blijft kijken; het is niet jouw plaats,", "Zeg niets"),
     ("Als je langs hem heen duwt en roept dat de zwengel eraf moet,", "Roep het")],
@@ -194,7 +194,7 @@ nl(26, "Donderdag 7 september · Het Armbestuur", "Parochiehuis. Armbestuur. Avo
 nl(27, "Een einde", "Kaart: officieel. Dank: hartelijk. Pomp: werkt.",
    ["Je tekent het zoals hij wil, en het is prachtig werk: de oude huizen gearceerd naar overbevolking, de kwade lucht die er in fijne stippellijntjes uit opstijgt, de riolen in schoon, zelfverzekerd rood. De Commissie vindt het zo mooi dat hij naast het rapport van de ingenieur komt te hangen. De ziekte, zegt de voorzitter, kwam door ‘de vuile en ongedraineerde staat van de huizen’.",
     "Je kaart wordt ingelijst in het tekenkantoor, waar hij jarenlang hangt.",
-    "~ Hij klopt op elke lijn op één na, en die ene lijn is de enige die ertoe doet. Niemand tekent ooit een pijl naar de pomp."],
+    "~ Elke lijn klopt, op één na, en dat is de enige die ertoe doet. Niemand tekent ooit een pijl naar de pomp."],
    ending={"title": "Vuil en ongedraineerd", "epilogue": "Een prachtige kaart van het verkeerde antwoord.",
            "hint": "Je streepjes dringen samen rond één hoek. Vraag wat daar staat."})
 
@@ -213,7 +213,7 @@ nl(29, "Een einde", "Hampstead. Lucht: schoon. Soho: elders.",
            "hint": "Wat je in Hampstead leerde, was in Soho nodig."})
 
 nl(30, "Donderdag 7 september · Wat het blad laat zien", "Armbestuur: luistert. Blad: uitgerold.",
-   ["Je stapt naar voren en rolt het blad uit op het eind van hun tafel, tussen de kaarsen. Je vertelt wat waar is. De riolen zijn schoon; de ingenieur van de Commissie is erin geweest. In het oude Pestveld, waar de kranten de schuld leggen, vond je drie doden. Dan leg je je vinger op de hoek van Broad Street, waar de zwarte streepjes zo dicht staan dat je de straat ertussen niet meer ziet.",
+   ["Je stapt naar voren en rolt het blad uit op het eind van hun tafel, tussen de kaarsen. Je vertelt wat waar is. De riolen zijn schoon; de ingenieur van de Commissie is erin geweest. In het oude Pestveld, waar de kranten de schuld leggen, staan drie streepjes. Dan leg je je vinger op de hoek van Broad Street, waar de zwarte streepjes zo dicht staan dat je de straat ertussen niet meer ziet.",
     "Niemand zegt iets. De stille dokter kijkt niet naar jou; hij kijkt naar de kaart, alsof hij erop had gewacht. De voorzitter bedankt je op de toon die voorzitters gebruiken, de deur gaat dicht, en je staat weer in de gang met de rest van de parochie, te wachten."],
    [("Als je bij het eerste licht bij de pomp staat om te zien wat ze besloten,", "Ga bij dageraad naar de pomp")])
 
@@ -241,14 +241,14 @@ nl(33, "Een einde", "La: op slot. Kaart: opgerold.",
 nl(34, "Vrijdag 8 september · Eerste licht", "Broad St. Zwengel: eraf. Kannen: weggestuurd.",
    ["Bij het eerste licht komen twee mannen van de parochie met een moersleutel en een hamer naar de pomp en halen de zwengel eraf. Het is niet spectaculair. Het piept. Een van hen geeft hem aan jou om vast te houden terwijl zijn maat de pen eruit slaat, en je staat in de lege straat met de zwengel van de beroemdste pomp van Londen in je handen, al weet nog niemand dat hij dat is.",
     "De eerste vrouwen met kannen komen de hoek om en blijven staan, niet blij. De bode neemt de zwengel mee en sluit hem op in de kist in het parochiehuis, met een slot van drie koperen wieltjes.",
-    "~ Die middag wordt op nummer 40 de jonge politieagent wiens baby vorige week stierf, ziek."],
+    "~ Die middag wordt de jonge politieagent op nummer 40 ziek. Zijn baby is vorige week gestorven."],
    [("Als je naar huis gaat en voor het eerst in een week slaapt,", "Ga naar huis en slaap"),
     ("Als je het de hulppredikant gaat vertellen, die nog steeds denkt dat het de lucht is,", "Vertel het de hulppredikant")],
    fact="Thomas Lewis, politieagent op Broad Street nr. 40, wiens dochtertje op 2 september was gestorven, werd op 8 september ziek: precies de dag waarop de zwengel werd verwijderd. Whitehead oordeelde later dat het weghalen van de zwengel ‘waarschijnlijk alles te maken had met het voorkomen van een nieuwe uitbraak’.")
 
 nl(35, "Een einde", "Zwengel: eraf. Straat: stil. Jij: slaapt.",
    ["Je gaat naar huis en slaapt veertien uur. Als je wakker wordt, daalt het aantal doden, zoals het al daalde, omdat zoveel mensen gevlucht zijn en het ergste voorbij is. Een eeuw lang zullen mensen ruziën over hoeveel de zwengel heeft gedaan.",
-    "In het voorjaar, als ze de grond bij nummer 40 openmaken, bedenkt de hulppredikant wat hij misschien heeft tegengehouden. De jonge politieagent werd ziek op precies de dag dat de zwengel eraf ging, en zijn ziekte, zal de hulppredikant betogen, verdween in dezelfde lekkende beerput als die van zijn dochter, een meter van de put. De hulppredikant, die zo zeker wist dat het de lucht was, zal schrijven dat het weghalen van de zwengel waarschijnlijk alles te maken had met het voorkomen van een nieuwe uitbraak.",
+    "In het voorjaar, als ze de grond bij nummer 40 openmaken, beseft de hulppredikant van St Luke’s wat de zwengel misschien heeft tegengehouden. De jonge politieagent werd ziek op precies de dag dat de zwengel eraf ging, en zijn ziekte, zal de hulppredikant betogen, verdween in dezelfde lekkende beerput als die van zijn dochter, een meter van de put. De hulppredikant, die zo zeker wist dat het de lucht was, zal schrijven dat het weghalen van de zwengel waarschijnlijk alles te maken had met het voorkomen van een nieuwe uitbraak.",
     "~ Jij had hem in je handen, één minuut, in een lege straat."],
    ending={"title": "De zwengel", "epilogue": "Je hield de zwengel van de pomp vast terwijl ze hem weghaalden.",
            "hint": "Feiten op tafel, en het lef om ze daar neer te leggen."})
@@ -286,7 +286,7 @@ nl(39, "Een einde", "Later. Zwengel: er weer op. Oordeel: lucht.",
 
 nl(40, "Een einde", "Afstand: 2 voet 8 duim. Hulppredikant: overtuigd.",
    ["Je houdt het lint tegen de steen terwijl de sleuf om je knieën glijdt, leest het af, en meneer York schrijft het op. Twee voet acht duim, van afvoer tot put, door steen zo zacht als cake. Een ziek baby’tje, de emmer van een moeder, een lekkende muur, en het beste water van de parochie.",
-    "Meneer Whitehead staat lang aan de rand van de sleuf. Dan zegt hij dat hij erop uit was om de dokter ongelijk te geven en dat hij hem gelijk heeft gegeven: langzaam, en, mag hij erbij zeggen, met tegenzin.",
+    "Meneer Whitehead staat lang aan de rand van de sleuf. Dan zegt hij dat hij wilde bewijzen dat de dokter het mis had, en nu heeft bewezen dat hij gelijk had: langzaam, en, mag hij erbij zeggen, met tegenzin.",
     "~ De Gezondheidsraad zal nog steeds zeggen dat het de lucht was. De dokter zei ooit tegen de hulppredikant dat ze misschien niet zouden meemaken dat grote cholera-uitbraken tot het verleden behoorden, en dat zijn naam dan misschien vergeten zou zijn. Dat was hij niet."],
    ending={"title": "Twee voet acht duim", "epilogue": "Je mat de afstand tussen een verhaal en de waarheid.",
            "hint": "Loop met de hulppredikant mee, en ga dan de grond in."},
@@ -294,7 +294,7 @@ nl(40, "Een einde", "Afstand: 2 voet 8 duim. Hulppredikant: overtuigd.",
 
 nl(41, "Een einde", "Emmer: dagelijks. Dunmores: gezond. Baan: kwijt.",
    ["Je haalt elke druppel die de Dunmores drinken uit Dans put, twee keer per dag, de hele week. Mevrouw Dunmore zegt dat het naar ijzer en methodisten smaakt, en drinkt het. Kit helpt je dragen. Op vrijdag raakt de pomp op advies van een dokter zijn zwengel kwijt, en je denkt: mooi, iemand anders had hetzelfde idee.",
-    "Je raakt je baan in Greek Street kwijt. Er moest woensdag een kaart af zijn en die heb je nooit getekend. Meneer Tench is terecht geïrriteerd.",
+    "Je raakt je baan in Greek Street kwijt. Het kantoor wilde uiterlijk woensdag een kaart van elke dode in Soho, en jij was er niet om hem te tekenen. De hoofdopzichter is terecht geïrriteerd.",
     "~ De Dunmores blijven leven, en jij ook. Je wist nooit waarom het brouwerijwater veilig was, alleen dat het zo was. Daar denk je jarenlang aan: hoe dicht je erbij was, met een emmer in elke hand."],
    ending={"title": "De emmer van de brouwer", "epilogue": "Drie mensen veilig, en de reden nooit gevonden.",
            "hint": "Je wist dat het veilig was. Zoek uit waarom."})
@@ -309,20 +309,20 @@ nl(42, "Een einde", "Gezondheidsraad. Kaart: ontvangen. Oordeel: nee.",
 
 nl(43, "Een einde", "Kruiwagen: geladen. Croydon: zuid. Straat: driekwart weg.",
    ["Je helpt mevrouw Dunmore haar beddengoed, haar klok en haar kanarie op een geleende kruiwagen te stapelen, en duwt het hele zaakje naar Croydon, waar haar zus een tuin heeft en veel te zeggen over Londen. Kit slaapt in een hangmat tussen twee appelbomen en wordt bruin.",
-    "Niemand in huis wordt ziek. Achter je loopt Broad Street leeg: in minder dan een week gaan drie op de vier mensen uit de ergste straten dezelfde kant op als jij.",
+    "Niemand in huis wordt ziek. Achter je loopt Broad Street leeg: in minder dan een week vertrekken drie op de vier mensen uit de ergste straten, net als jij.",
     "~ Als je in oktober terugkomt, heeft de pomp geen zwengel, staan er honderd nieuwe kamers leeg, en heeft iedereen een theorie. Jij hebt een zonnebrand en een kanarie. Je was veilig. Je was bijna nergens."],
    ending={"title": "Driekwart", "epilogue": "Je deed wat drie op de vier deden, en je bleef leven.",
            "hint": "Vertrekken redt jou. Blijven redt misschien de straat."})
 
 nl(44, "Een einde", "Riool: betreden. Lamp: gevallen. Kaart: nat.",
-   ["Je gaat met een riolenspoeler die Bert heet en een lamp een putdeksel in Marshall Street in, om met eigen ogen te zien dat de riolen schoon zijn. Dat zijn ze, min of meer: baksteen, water, ratten met meningen. Je hebt het zo druk met het bewijzen dat je onder Regent Street een verkeerde afslag neemt, de lamp laat vallen en zes uur in het donker zit, terwijl Bert zingt om de moed erin te houden.",
+   ["Met een lamp en een rioolspoeler die Bert heet klim je in Marshall Street een put in, om met eigen ogen te zien dat de riolen schoon zijn. Dat zijn ze, min of meer: baksteen, water, ratten met meningen. Je hebt het zo druk met het bewijzen dat je onder Regent Street een verkeerde afslag neemt, de lamp laat vallen en zes uur in het donker zit, terwijl Bert zingt om de moed erin te houden.",
     "Als ze je eruit takelen, bij een rooster vlak bij Piccadilly, is het dinsdag en is je boekje pap. De riolen waren onschuldig. Je hebt het met je eigen laarzen bewezen.",
     "~ Ondertussen stond het antwoord boven in het daglicht op een straathoek, met een zwengel eraan, en jij liep er recht onderdoor."],
    ending={"title": "Onder Soho", "epilogue": "Je bewees dat de riolen schoon waren, en verloor er de week mee.",
            "hint": "De oorzaak zat niet onder de straat. Hij stond erop."})
 
 nl(45, "Een einde", "Sherbet: brouwerijwater. Klanten: in leven.",
-   ["Je helpt de uitbaatster van het koffiehuis opnieuw te beginnen. Brouwerijwater, gehaald in Dans vaten, met een lepeltje poeder: Brouwerssherbet, een penny per glas. Het smaakt licht naar ijzer en is lang niet zo lekker, en het verkoopt als niets anders op aarde, want de klanten van het koffiehuis stoppen met sterven, en dat valt de straat op.",
+   ["Je helpt de uitbaatster van het koffiehuis opnieuw te beginnen. Brouwerijwater, gehaald in Dans vaten, met een lepeltje poeder: Brouwerssherbet, een penny per glas. Het smaakt licht naar ijzer en is lang niet zo lekker, en het vliegt de toonbank over, want de klanten van het koffiehuis gaan niet meer dood, en dat valt de straat op.",
     "In oktober ben je haar compagnon. Met Kerstmis is er een tweede zaak. Niemand vraagt ooit waarom jullie sherbet veilig is, en jij weet niet goed hoe je het moet uitleggen, dus zet je de geschilderde leeuw van de brouwerij op het etiket en zeg je dat het door het ijzer komt.",
     "~ De stille dokter komt één keer binnen, leest lang het etiket, en glimlacht naar je alsof je hem een geheim hebt verteld."],
    ending={"title": "De sherbetman", "epilogue": "Je verkocht het goede water en zei nooit waarom.",

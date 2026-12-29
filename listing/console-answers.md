@@ -5,15 +5,15 @@ Status per section: SAVED = in Play Console now; WL5 = waits for Manuel's yes (b
 
 ## Store listing (SAVED)
 - Default language English (United Kingdom) en-GB; translation Dutch nl-NL.
-- en-GB: title `Wayward: Choose Your Path` · short `Illustrated gamebooks: every choice turns the page. Find every ending.` · full = full-en.txt (28-12: eight books, goes live with 1.6.0; the seven-book text of 22-12 belongs to 1.5.1, commit 42b4cd9)
-- nl-NL: title `Wayward: Kies je eigen pad` · short `Geïllustreerde spelboeken: elke keuze is een bladzijde. Vind elk einde.` · full = full-nl.txt (28-12: eight books, goes live with 1.6.0; the seven-book text of 22-12 belongs to 1.5.1, commit 42b4cd9)
+- en-GB: title `Wayward: Choose Your Path` · short `Illustrated gamebooks: every choice turns the page. Find every ending.` · full = full-en.txt (28-12: nine books, goes live with 1.7.0; the eight-book text belongs to 1.6.0, commit f92011b, the seven-book text to 1.5.1, commit 42b4cd9)
+- nl-NL: title `Wayward: Kies je eigen pad` · short `Geïllustreerde spelboeken: elke keuze is een bladzijde. Vind elk einde.` · full = full-nl.txt (28-12: nine books, goes live with 1.7.0; the eight-book text belongs to 1.6.0, commit f92011b, the seven-book text to 1.5.1, commit 42b4cd9)
 - Graphics (Manuel uploads, files in Documents\Wayward-store): icon 512 (graphics/store-icon-512 = outputs store/icon-512.png), feature graphic 1024x500,
   phone screenshots store/en/phone-2..7 now; phone-1 (library) and phone-8 (shop) after the T28 header fix.
 - Category Games > Adventure (SAVED). Contact email studio.wayward01@gmail.com (SAVED 09-10 20:20; "Save and publish" opens a second confirm dialog "Publish change on Google Play?" that must also be confirmed). No website, no phone.
 - Developer account: name "Gast Studio" (SAVED 09-10, was MBTIcomics). Public developer email → studio.wayward01@gmail.com: code sent 09-10, Manuel enters it (Verify + Save changes).
 
 ## App content
-- Privacy policy: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6 (SAVED). Page content = listing/privacy/wayward-privacy-v2.html (publish over HCNZ before submitting: WL5).
+- Privacy policy: https://manuelgast.github.io/wayward/privacy/ (public website since 29-12-2026, set in Play Console the same day; the app links to it from 1.7.0). Same text as listing/privacy/wayward-privacy-v2.html. Until then: https://claude.ai/artifact/HCNZWpqhHH49A9dEmQw7t6.
 - Ads: Yes, the app contains ads (SAVED).
 - Advertising ID: Yes; purposes Analytics, Advertising or marketing, Fraud prevention (SAVED).
 - Government apps: No. Financial features: none. Health: none (all SAVED).
@@ -37,12 +37,15 @@ Status per section: SAVED = in Play Console now; WL5 = waits for Manuel's yes (b
   - Crude humour: none. Gambling: none (no real or simulated gambling, no loot boxes).
   - User interaction / UGC: no. Shares location with other users: no. Unrestricted internet: no.
   - Digital purchases: yes (in-app purchases: books, Wayward Pass).
+  - Checked again 28-12 for Book IX and letter 9 (1.7.0): people die of cholera in London in 1854, among them a baby, and about thirty people drown with the Vasa. Told soberly, no gore, no violence between people; beer is mentioned. The answers above stay the same.
   - Expected: PEGI 7 or 12 (substance references can lift PEGI), ESRB Everyone/Teen; review the result before saving.
 - Data safety (SAVED 09-10, final; all 11 dashboard setup tasks complete):
   collected AND shared (AdMob): approximate location, app interactions, crash logs, diagnostics, device or other IDs — purposes advertising, analytics, fraud prevention;
   collected only: purchase history (app functionality); encrypted in transit: yes; no accounts; deletion request: no (nothing stored server-side by us).
 
-## Products (ACTIVE since 09-10: 13 one-time products with purchase option `buy` + pass_monthly base plan)
+## Products (ACTIVE since 09-10: 13 one-time products with purchase option `buy` + pass_monthly base plan; Books V to VIII added later)
+- Book IX made and ACTIVE since 29-12-2026 (Manuel's yes of that day): book_water (base 1.65, NL €1.99), book_water_b (1.23, NL €1.49), book_water_c (0.82, NL €0.99), 174 countries, option `buy`, same texts as the other books.
+- App Store Connect: Books I to VII and the Pass were submitted with 1.5.0 (07-11); the three products of Book VIII are ready there as drafts (for 1.6); Book IX still to make before an iPhone version with it is submitted.
 - book_mountain, book_sea, book_stardust, book_ash: base 1.65 EUR excl. VAT (NL €1.99)
 - book_*_b ("from 6 endings"): base 1.23 (NL €1.49) · book_*_c ("from 12 endings"): base 0.82 (NL €0.99)
 - pass_lifetime: base 16.53 (NL €19.99) · subscription pass_monthly, base plan `monthly`: base 4.13 (NL €4.99)
