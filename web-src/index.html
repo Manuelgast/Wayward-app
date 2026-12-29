@@ -34,6 +34,7 @@ img{max-width:100%}
 .caps{font-size:10.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
 .gold{color:var(--gold)}
 .gold-foil{background:linear-gradient(180deg,#FFF6DC 0%,#F6D588 40%,#E0A548 72%,#A8702A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-foil.gold-foil{padding-bottom:.17em;margin-bottom:-.17em} /* 1.6: room for the tails of g, p and y (the gold is cut off at the edge of the box); nothing moves */
 .scroll-y{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
 .glow-a,.glow-b{position:absolute;border-radius:999px;pointer-events:none}
 .glow-a{top:-150px;right:-130px;width:380px;height:380px;background:radial-gradient(circle,rgba(124,92,255,.32),rgba(124,92,255,0) 68%)}
@@ -167,7 +168,9 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
 
 /* cover */
 .cover-top{position:absolute;left:0;right:0;top:0;height:60%;pointer-events:none}
-.cover-body{position:absolute;left:0;right:0;bottom:0;max-height:100%;overflow-y:auto;padding:24px 24px calc(26px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
+/* 1.6: the text sits at the bottom of the screen again, over a soft shadow (a later "position:relative" had put it at the top, under the back button);
+   the top padding keeps it below that button on small phones, border-box keeps the first lines on screen there */
+.cover-body{position:absolute;left:0;right:0;bottom:0;max-height:100%;box-sizing:border-box;overflow-y:auto;background:linear-gradient(180deg,rgba(9,7,20,0) 0,rgba(9,7,20,.5) 70px,rgba(9,7,20,.7) 150px,rgba(9,7,20,.78) 300px,rgba(9,7,20,.82) 100%);padding:calc(66px + env(safe-area-inset-top,0px)) 24px calc(26px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
 .cover-title{margin:6px 0 0;font-family:var(--serif);font-size:48px;font-weight:700;line-height:.92;filter:drop-shadow(0 3px 10px rgba(0,0,0,.55))}
 .cover-tag{margin:8px 0 0;font-family:var(--read);font-style:italic;font-size:15px;line-height:1.5;color:#D9CFE6;text-wrap:pretty}
 .chips{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
@@ -588,8 +591,7 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
 .eb-acts .btn-gold{width:100%}
 @media (prefers-reduced-motion:reduce){.eb-wax{animation:none}.eb-flap,.eb-letter,.eb-half{transition:none}}
 /* first printing stamp and ex libris (1.2) */
-.cover-body{position:relative}
-.fp-stamp{position:absolute;right:14px;top:74px;width:92px;height:92px;color:#D9483E;opacity:.92;transform:rotate(-14deg);filter:drop-shadow(0 1px 1px rgba(0,0,0,.45)) drop-shadow(0 0 8px rgba(120,20,20,.35));animation:fpIn .9s cubic-bezier(.2,1.4,.4,1) both;pointer-events:none}
+.fp-stamp{position:absolute;right:14px;top:calc(46px + env(safe-area-inset-top,0px));width:92px;height:92px;color:#D9483E;opacity:.92;transform:rotate(-14deg);filter:drop-shadow(0 1px 1px rgba(0,0,0,.45)) drop-shadow(0 0 8px rgba(120,20,20,.35));animation:fpIn .9s cubic-bezier(.2,1.4,.4,1) both;pointer-events:none}
 .fp-stamp svg{width:100%;height:100%}
 @keyframes fpIn{0%{transform:rotate(-30deg) scale(1.8);opacity:0}100%{transform:rotate(-14deg) scale(1);opacity:.92}}
 .exlib{display:flex;align-items:center;gap:10px;margin:2px 0 10px;padding:7px 14px 7px 8px;min-height:44px;border-radius:12px;background:linear-gradient(180deg,rgba(247,238,218,.12),rgba(235,221,190,.05));border:1px solid rgba(232,184,90,.35);color:var(--text);text-align:left;align-self:flex-start}
@@ -924,6 +926,7 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
 /* True Histories (10-12): the 'True' stamp, the history sheet, the soot edge of Book IX */
 .truestamp{align-self:flex-start;margin-top:6px;height:24px;padding:0 10px;border:1.5px solid rgba(138,58,30,.72);border-radius:4px;transform:rotate(-2.5deg);font-family:'IM Fell English',var(--serif);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#8A3A1E;background:rgba(255,248,232,.6);box-shadow:inset 0 0 0 2px rgba(255,248,232,.65),0 1px 0 rgba(120,70,20,.15)}
 .truestamp:active{transform:rotate(-2.5deg) translateY(1px)}
+.truestamp.mtrue{align-self:center;margin-top:5px;pointer-events:auto;font-family:'IM Fell English',var(--serif);font-style:normal}
 .truth{max-height:min(78%,620px);z-index:27}
 .truth-body{overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px;font-family:var(--read);font-size:14.5px;line-height:1.5}
 .truth-body p{margin:0 0 10px}.truth-body .tr-lead{font-style:italic}.truth-body .tr-src{font-size:12px;font-style:italic;color:var(--muted)}
@@ -1006,7 +1009,7 @@ img.layer{width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;max-
         </span></button>
         <button class="book" data-bookid="town-on-rollers" id="shelfBook8" hidden><span class="shadow"></span><span class="b3">
           <span class="spine" style="background:linear-gradient(90deg,#3A1E10,#7A4422 50%,#3A1E10)"></span><span class="top"></span>
-          <span class="front"><img src="img/square-sm.webp" alt=""><span class="frame"></span><span class="bt"><span class="gold-foil" data-i18n="bookRollers"></span></span><span class="gloss"></span><span class="soon" data-i18n="preview"></span></span>
+          <span class="front"><img src="img/square-sm.webp" alt=""><span class="frame"></span><span class="bt"><span class="gold-foil" data-i18n="bookRollers"></span></span><span class="gloss"></span></span>
         </span></button>
       <button class="book" data-bookid="sweetest-water" id="shelfBook9" hidden><span class="shadow"></span><span class="b3">
           <span class="spine" style="background:linear-gradient(90deg,#141B22,#34434E 50%,#141B22)"></span><span class="top"></span>

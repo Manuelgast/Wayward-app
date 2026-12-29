@@ -2,7 +2,7 @@
 """Build www/ (what goes inside the Android app) from web-src/ (the latest Wayward web version).
 
 Usage: python3 scripts/build_www.py [path/to/web-src]
-- copies every file of the web version
+- copies every file of the web version, except books and letters that are not out yet and pictures the app never loads
 - replaces Google Fonts (network) with bundled font files, so the app works fully offline
 - injects native.js (Android back button + pause audio in background)
 """
@@ -120,7 +120,60 @@ def referenced_images(out_dir):
             sc = r.get('scene') if r.get('where') == 'scene' else (secs.get(str(r.get('page')), {}).get('scene') if r.get('where') == 'text' else None)
             if sc:
                 names.add(sc + '-sm')
+    # an opened sealed letter shows its small cover on the envelope: app.js builds 'img/' + coverScene + '-sm.webp'
+    sp = os.path.join(out_dir, 'seals.js')
+    if os.path.isfile(sp):
+        names |= {c + '-sm' for c in re.findall(r'"coverScene"\s*:\s*"([A-Za-z0-9_-]+)"', open(sp, encoding='utf-8').read())}
     return names
+
+
+def drop_unreleased(out_dir):
+    """A book marked preview: true in books.js is not out yet, and app.js hides it from the shelf. Leave it out of the
+    build altogether: its entry, its texts, its puzzle, its button on the shelf, and the texts of every sealed letter
+    seals.js does not list. prune_unused then leaves out their pictures too, so nobody downloads a book that cannot be opened.
+    Runs before prune_unused. Set WAYWARD_NO_PRUNE=1 to keep everything."""
+    bp = os.path.join(out_dir, 'books.js')
+    if os.environ.get('WAYWARD_NO_PRUNE') or not os.path.isfile(bp):
+        return
+    src = open(bp, encoding='utf-8').read()
+    # every entry starts at "    { id: '" and runs to the next one, or to the end of the list
+    starts = [m.start() for m in re.finditer(r"^    \{ id: '", src, re.M)]
+    ends = starts[1:] + [src.index('\n  ];', starts[-1]) + 1]
+    keep, files, ids = [], [], []
+    for a, b in zip(starts, ends):
+        entry = src[a:b]
+        if not re.search(r'^\s*preview: true\b', entry, re.M):
+            keep.append(entry)
+            continue
+        ids.append(re.search(r"id: '([^']+)'", entry).group(1))
+        name = re.search(r"\bfile: '([^']+)'", entry).group(1)
+        files += [name + '.en.json', name + '.nl.json'] + re.findall(r"\b(?:relics|interludes): '([^']+)'", entry)
+    if ids:
+        new = src[:starts[0]] + ''.join(keep) + src[ends[-1]:]
+        if re.search(r'\bpreview: true\b', new) or not keep:
+            sys.exit('books.js: a book marked preview: true could not be left out of the app build')
+        open(bp, 'w', encoding='utf-8').write(new)
+        hp = os.path.join(out_dir, 'index.html')
+        html = open(hp, encoding='utf-8').read()
+        for i in ids:
+            html, k = re.subn(r'\s*<button class="book" data-bookid="%s".*?</button>' % re.escape(i), '', html, flags=re.S)
+            if k != 1:
+                sys.exit('index.html: expected one shelf button for the hidden book %s, found %d' % (i, k))
+        open(hp, 'w', encoding='utf-8').write(html)
+        zp = os.path.join(out_dir, 'puzzles.json')
+        if os.path.isfile(zp):
+            puzzles = {k: v for k, v in json.load(open(zp, encoding='utf-8')).items() if k not in ids}
+            open(zp, 'w', encoding='utf-8').write(json.dumps(puzzles, ensure_ascii=False, indent=1))
+    sp = os.path.join(out_dir, 'seals.js')
+    listed = set(re.findall(r'"file"\s*:\s*"([^"]+)"', open(sp, encoding='utf-8').read())) if os.path.isfile(sp) else set()
+    letters = [os.path.basename(p) for p in glob.glob(os.path.join(out_dir, 'seal[0-9]*.json'))]
+    files += [f for f in letters if re.match(r'seal\d+', f).group(0) not in listed]
+    used = ''.join(keep)
+    for f in files:
+        p = os.path.join(out_dir, f)
+        if os.path.isfile(p) and "'%s'" % f not in used:
+            os.remove(p)
+    print('not out yet, left out of this build: %s' % (', '.join(ids + sorted({re.match(r'seal\d+', f).group(0) for f in files if f.startswith('seal')})) or 'nothing'))
 
 
 def prune_unused(out_dir):
@@ -147,6 +200,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT)
+    drop_unreleased(OUT)
     prune_unused(OUT)
     n = build_fonts(OUT, font_css_from_google(open(os.path.join(OUT, 'index.html'), encoding='utf-8').read()))
     shutil.copy(os.path.join(ROOT, 'native.js'), os.path.join(OUT, 'native.js'))

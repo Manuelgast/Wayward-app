@@ -1,0 +1,109 @@
+{
+ "2": {
+  "type": "lantern",
+  "lines": {
+   "en": [
+    "The cupboard beside the chimney is pitch dark.",
+    "Her field sheets lie somewhere at the very back."
+   ],
+   "nl": [
+    "De kast naast de schoorsteen is pikdonker.",
+    "Ergens helemaal achterin liggen haar veldbladen."
+   ]
+  },
+  "prompt": {
+   "en": "Raise the lantern",
+   "nl": "Houd de lantaarn omhoog"
+  },
+  "done": {
+   "en": "Her orchard sheet. Every tree has a number.",
+   "nl": "Haar blad van de boomgaard. Elke boom een nummer."
+  },
+  "x": 78,
+  "y": 32
+ },
+ "4": {
+  "type": "turn",
+  "lines": {
+   "en": [
+    "No key to this box since the old king.",
+    "The verger hands you a hairpin."
+   ],
+   "nl": [
+    "Geen sleutel voor deze kist sinds de oude koning.",
+    "De koster geeft je een haarspeld."
+   ]
+  },
+  "prompt": {
+   "en": "Turn the hairpin",
+   "nl": "Draai de haarspeld om"
+  },
+  "done": {
+   "en": "The lid lifts. Inside, a brown, careful hand.",
+   "nl": "Het deksel gaat open. Binnenin een bruin, zorgvuldig handschrift."
+  },
+  "x": 12,
+  "y": 43
+ },
+ "6": {
+  "type": "trace",
+  "lines": {
+   "en": [
+    "The knife-grinder has lent you his budding knife.",
+    "The russet’s sunny side is warm under your palm."
+   ],
+   "nl": [
+    "De scharensliep heeft je zijn oculeermes geleend.",
+    "De zonkant van de renet is warm onder je hand."
+   ]
+  },
+  "prompt": {
+   "en": "Cut the bud",
+   "nl": "Snijd het oog"
+  },
+  "done": {
+   "en": "A bud and a sliver of bark. Very small.",
+   "nl": "Een oog met een reepje bast. Heel klein."
+  },
+  "path": [
+   [
+    69,
+    26
+   ],
+   [
+    71,
+    24.5
+   ],
+   [
+    73,
+    23
+   ],
+   [
+    75,
+    22
+   ],
+   [
+    77,
+    21
+   ],
+   [
+    79,
+    20.5
+   ],
+   [
+    81,
+    20
+   ],
+   [
+    82.5,
+    19.7
+   ],
+   [
+    84,
+    19.5
+   ]
+  ],
+  "x": 69,
+  "y": 26
+ }
+}

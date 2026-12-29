@@ -1128,21 +1128,6 @@
     $('#truthBody').scrollTop = 0; $('#truth').hidden = false; $('#sheetBg').hidden = false; AU.sfx('page', { gain: 0.6 }); $('#truthClose').focus();
   }
   function closeTruth() { if ($('#truth').hidden) return; $('#truth').hidden = true; if ($('#sheet').hidden && $('#settings').hidden) $('#sheetBg').hidden = true; }
-  function openFact(f) { openTruth(t('trueCaps'), t('trueTitle'), '<p class="tr-fact">' + esc(f.t) + '</p>' + (f.src ? '<p class="tr-src">' + esc(f.src) + '</p>' : '')); }
-  function openHistory() {
-    var h = BOOK && BOOK.history; if (!h) return;
-    var list = function (k, key) { return h[k] && h[k].length ? '<h4>' + esc(t(key)) + '</h4><ul>' + h[k].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : ''; };
-    openTruth(BOOK.title, h.title || t('historyBtn'), (h.lead ? '<p class="tr-lead">' + esc(h.lead) + '</p>' : '') + list('true', 'histTrue') + list('invented', 'histInvented') + list('uncertain', 'histUncertain') + list('sources', 'histSources').replace('<ul>', '<ul class="tr-srcs">'));
-  }
-
-  /* ---------------- True Histories (series II, 10-12): what really happened ----------------
-     A page with a documented fact carries a small 'True' stamp; the book's history note (documented, made up,
-     uncertain, sources) opens from the cover and the ending. Books without these fields never show either. */
-  function openTruth(caps, title, html) {
-    $('#truthCaps').textContent = caps; $('#truthTitle').textContent = title; $('#truthBody').innerHTML = html;
-    $('#truthBody').scrollTop = 0; $('#truth').hidden = false; $('#sheetBg').hidden = false; AU.sfx('page', { gain: 0.6 }); $('#truthClose').focus();
-  }
-  function closeTruth() { if ($('#truth').hidden) return; $('#truth').hidden = true; if ($('#sheet').hidden && $('#settings').hidden) $('#sheetBg').hidden = true; }
   function openFact(f) { openTruth(t('factCaps'), t('trueTitle'), '<p class="tr-fact">' + esc(f.t) + '</p>' + (f.src ? '<p class="tr-src">' + esc(f.src) + '</p>' : '')); }
   function openHistory() {
     var h = BOOK && BOOK.history; if (!h) return;
@@ -1444,7 +1429,8 @@
       var P = serProgress(sr), so = sealState().opened || {};
       var stat = function (n, tot, key, cls, go) { return '<' + (go ? 'button data-go="' + go + '"' : 'div') + ' class="sg' + (cls ? ' ' + cls : '') + (go ? ' link' : '') + '"><b>' + n + '<small>/' + tot + '</small></b><span>' + esc(t(key)) + '</span></' + (go ? 'button' : 'div') + '>'; };
       var books = P.books.map(function (x) {
-        var b = x.b || {}, soon = b.released && b.released > today, pc = Math.round(100 * x.ends / Math.max(1, x.endsT));
+        var b = x.b || {}, soon = b.preview && b.released && b.released > today, // 1.6: a book that is in the app is out, also when an update goes live before the planned day
+          pc = Math.round(100 * x.ends / Math.max(1, x.endsT));
         return '<button class="sb' + (x.started ? '' : ' fresh') + (soon ? ' soon' : '') + '" data-bookid="' + x.id + '" aria-label="' + esc(bookName(b) + ' · ' + t('endingsFound', { n: x.ends, t: x.endsT })) + '">' +
           '<span class="sb-cv" style="background-image:url(' + (b.cover || '') + ')">' + (x.gold ? '<span class="sb-star" aria-hidden="true">★</span>' : '') + (x.fp ? '<span class="sb-fp" aria-hidden="true"></span>' : '') + '<span class="sb-no">' + ROMAN[(b.no || 1) - 1] + '</span></span>' +
           '<span class="sb-bar"><i style="width:' + pc + '%"></i></span><span class="sb-n">' + (soon ? esc(t('serOut', { d: shortDate(b.released) })) : x.ends + '/' + x.endsT) + '</span></button>';

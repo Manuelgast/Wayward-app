@@ -1,0 +1,1241 @@
+{
+ "id": "town-on-rollers",
+ "title": "The Town on Rollers",
+ "series": "The Veyra Cycle · Book VIII",
+ "imprint": "A Wayward Original",
+ "tagline": "Ninety houses. One week. Two miles of stubble. Draw everything before it moves.",
+ "warning": "Don’t read this book from start to finish. At the end of each page, you decide what happens next. Some choices move a whole town. Others leave one house behind.",
+ "start": 1,
+ "scenes": {
+  "square": {
+   "title": "The market square with the crack",
+   "focus": "50% 55%"
+  },
+  "lowerrow": {
+   "title": "Lower Row, the miners’ cottages",
+   "focus": "50% 55%"
+  },
+  "pithead": {
+   "title": "The winding gear on the hill",
+   "focus": "50% 55%"
+  },
+  "rollers": {
+   "title": "A house on rollers in the stubble",
+   "focus": "50% 55%"
+  },
+  "traction": {
+   "title": "The traction engine Perseverance",
+   "focus": "50% 55%"
+  },
+  "orchard": {
+   "title": "The common orchard in autumn",
+   "focus": "50% 55%"
+  },
+  "church": {
+   "title": "The church on rails",
+   "focus": "50% 55%"
+  },
+  "drawingoffice": {
+   "title": "The Company’s drawing office",
+   "focus": "50% 55%"
+  },
+  "newsite": {
+   "title": "Long Fallow and its pegs",
+   "focus": "50% 55%"
+  },
+  "schoolroom": {
+   "title": "The schoolroom",
+   "focus": "50% 55%"
+  },
+  "agathe": {
+   "title": "No. 14 and Agathe’s garden",
+   "focus": "50% 55%"
+  },
+  "crack": {
+   "title": "Tilda’s cracks",
+   "focus": "50% 55%"
+  },
+  "beaconhill": {
+   "title": "The rough slope of Beacon Hill",
+   "focus": "50% 55%"
+  },
+  "parade": {
+   "title": "The whole town across the fields at sunset",
+   "focus": "50% 55%"
+  },
+  "hilltown": {
+   "title": "Sunset on Beacon Hill",
+   "focus": "50% 55%"
+  },
+  "leaningpegs": {
+   "title": "Long Fallow at first grey light after rain, frost on the grass",
+   "focus": "50% 55%"
+  },
+  "sinkhole": {
+   "title": "In the next field after rain",
+   "focus": "50% 55%"
+  }
+ },
+ "sections": {
+  "1": {
+   "chapter": "Sunday · Nothing Moves",
+   "scene": "square",
+   "tag": "Sunday. Nothing moves. Everything packed.",
+   "text": [
+    "The letter in your pocket is in a child’s careful hand. It asks for “somebody to remember where everything was,” so here you are: Graywick, a chalk-and-coal town in a valley of copper beeches, on a still Sunday in October. Every house is packed but one. The rest wear their numbers in fresh whitewash, like parcels. Tomorrow they start west on log rollers, two miles, one at a time.",
+    "Hector Brule, the Company’s mine manager, shows you the square and [[postbox|a crack you could post a letter into]].",
+    "~ Someone has. “The pit, we think,” he says. “So the Company pays.” He hires you to map the town exactly, so it can be set down the same."
+   ],
+   "choices": [
+    {
+     "text": "If you begin where the schedule begins, at No. 1, the bakery,",
+     "short": "Begin at the bakery",
+     "to": 2
+    },
+    {
+     "text": "If you ask to see what the Company office already has,",
+     "short": "Visit the Company office",
+     "to": 4
+    },
+    {
+     "text": "If you go and find the child who wrote to you,",
+     "short": "Find the letter-writer",
+     "to": 5
+    }
+   ],
+   "nr": 1
+  },
+  "2": {
+   "chapter": "No. 1 · The Bakery Moves",
+   "scene": "rollers",
+   "tag": "No. 1. The Bakery. Moves Monday, first.",
+   "text": [
+    "Nell Tunney baked at three this Monday morning, in the old oven, in the old place, and the loaves are cooling on the sills while the jacks go in. Half the street has come to pull. You take a place on the rope between the smith and a boy who keeps apologising for his elbows.",
+    "On the word, the bakery rises an inch, sighs flour from every seam and settles onto its rollers like a hen onto eggs. Big Mags Ollier backs her traction engine up to it, singing. Nell walks beside her house, holding the front door open, so the bread can see where it is going."
+   ],
+   "choices": [
+    {
+     "text": "If you walk beside the bakery across the stubble,",
+     "short": "Walk with the bakery",
+     "to": 6
+    },
+    {
+     "text": "If you climb up beside Big Mags on her engine,",
+     "short": "Ride with Big Mags",
+     "to": 8
+    },
+    {
+     "text": "If you stay behind to measure the bare ground it stood on,",
+     "short": "Measure the bare ground",
+     "to": 10
+    }
+   ],
+   "nr": 29
+  },
+  "3": {
+   "chapter": "An ending",
+   "scene": "traction",
+   "tag": "Perseverance. Two drivers now.",
+   "text": [
+    "Mags teaches you to drive her: the regulator, the wheel that takes both arms, the way to talk a hill round. By Wednesday you can keep twelve tons in a straight line. By Friday you can sing three verses without swallowing smoke.",
+    "The town moves without its map. Brule draws one from memory, kindly and wrongly, and nobody minds, because arguing about it keeps everyone warm. When Mags drives on to her next job, a quarry in the north, you go too, as stoker. You learn all forty-one verses. The last one still catches in your throat."
+   ],
+   "ending": {
+    "no": "I",
+    "title": "Stoker",
+    "kind": "strange",
+    "epilogue": "You came to remember a town and learnt a song instead.",
+    "hint": "Riding the engine is not the same as choosing the road."
+   },
+   "nr": 38
+  },
+  "4": {
+   "chapter": "No. 40 · The Company Office",
+   "scene": "drawingoffice",
+   "tag": "No. 40. Company Office. Moves Friday.",
+   "text": [
+    "The drawing office smells of pipe smoke and pencil shavings. Mr Crane’s plan of the new town is pinned across two tables: the old streets laid on the new ground exactly, plot by plot, with a note in his upright hand, “flat, dry, ideal.” Your instructions are clipped to the corner. Measure everything. Change nothing.",
+    "Over the fireplace hangs [[edda|the oldest map of Graywick, initialled E.M.]], under glass gone grey with coal smoke. Under its market square someone has drawn a thin blue line, and beside it, very small, a question mark. Brule sleeps in his chair by the fender, holding a cold pipe as if it might be needed."
+   ],
+   "choices": [
+    {
+     "text": "If you start measuring at once, every house to the inch,",
+     "short": "Start measuring",
+     "to": 21
+    },
+    {
+     "text": "If you wake Mr Brule and ask to see the pit plans,",
+     "short": "Ask for the pit plans",
+     "to": 9
+    },
+    {
+     "text": "If you walk out to see the ground Mr Crane chose,",
+     "short": "See the new ground",
+     "to": 24
+    }
+   ],
+   "nr": 36
+  },
+  "5": {
+   "chapter": "No. 31 · The School",
+   "scene": "schoolroom",
+   "tag": "No. 31. The School. Moves Wednesday.",
+   "text": [
+    "Mr Fenn’s class is counting rollers through the window, in chorus, and losing count in chorus. On the blackboard is Monday’s geography: “The Lose. Rises on the high moor. Goes under at the Swallets. Comes up at Ebbmouth, nine miles off. Nobody knows the way.” Beneath it, somebody has drawn a fish in a hat.",
+    "Tilda Fenn, nine, is not counting. She is drawing a crack. In her desk, under the crayons, lie [[drafts|eleven drafts of one letter]]; the twelfth is in your pocket. She looks at you as if you are late, which, by her reckoning, you are. “Mrs Lusk at No. 14 isn’t going,” she says. “Nobody can make her.”"
+   ],
+   "choices": [
+    {
+     "text": "If you let Tilda show you her cracks,",
+     "short": "Let Tilda show you",
+     "to": 10
+    },
+    {
+     "text": "If you go out with the class to count the rollers,",
+     "short": "Count the rollers",
+     "to": 6
+    },
+    {
+     "text": "If you go and see Mrs Lusk at No. 14, who will not move,",
+     "short": "Visit No. 14",
+     "to": 12
+    }
+   ],
+   "nr": 45
+  },
+  "6": {
+   "chapter": "No. 1 · Across the Stubble",
+   "scene": "rollers",
+   "tag": "No. 1. In transit. Loaves still warm.",
+   "text": [
+    "The bakery crosses the first field at a slow walk, chimney smoking. As each roller comes free behind, two boys run it round to the front, and so on, all the way: a house walking on logs it lays down for itself. Rooks lift and settle. The stubble crunches like toast.",
+    "Mr Fenn’s class keeps [[tally|the tally of rollers]] in chalk on the bakery’s back wall: four hundred and six by the second gate, and an argument. Nell hands out the broken loaves. Ahead, the new ground lies pale and flat under a wide sky. Behind, the valley waits with its houses packed, like a family on a station platform."
+   ],
+   "choices": [
+    {
+     "text": "If you go on with the bakery to its new plot,",
+     "short": "Go on to the plot",
+     "to": 24
+    },
+    {
+     "text": "If you go back with the empty rollers for the next houses,",
+     "short": "Go back for more",
+     "to": 23
+    },
+    {
+     "text": "If you walk home by the miners’ cottages,",
+     "short": "Walk by the cottages",
+     "to": 17
+    }
+   ],
+   "nr": 2
+  },
+  "7": {
+   "chapter": "An ending",
+   "scene": "pithead",
+   "tag": "The Pit. Closed. By order.",
+   "text": [
+    "Your name looks very official under Brule’s. The board reads the report, closes the pit and pays for everything, handsomely, which is what boards do when they are frightened. Two hundred men are out of work by midwinter. The town moves anyway, to Long Fallow, exactly as planned.",
+    "In spring the new church door begins to stick. Nobody blames the pit now; there is no pit left to blame. Up on the hill the winding gear stands still above the empty valley, like a dog sent out of the room for something it did not do."
+   ],
+   "ending": {
+    "no": "II",
+    "title": "The Pit Did It",
+    "kind": "bad",
+    "epilogue": "Everybody agreed, and the ground was not consulted.",
+    "hint": "Read the plans before you sign under them."
+   },
+   "nr": 15
+  },
+  "8": {
+   "chapter": "Perseverance · Twelve Tons",
+   "scene": "traction",
+   "tag": "Perseverance. Twelve tons. One song.",
+   "text": [
+    "The engine is called Perseverance: twelve tons of green paint and brass, with wheels taller than you and a chimney with opinions. Big Mags Ollier drives her standing, one hand on the wheel and the other conducting. She sings to the engine all day: “The Long Road to Ellery,” which has forty-one verses and no ending anyone agrees on.",
+    "“She pulls better for a tune,” says Mags. You ride on the footplate beside her, roasting in front and freezing behind. Past the second gate she lets you hear [[song|the forty-first verse]], which she has never sung to a person. It is about a house that walks home across the fields."
+   ],
+   "choices": [
+    {
+     "text": "If you ride out with her to the new ground,",
+     "short": "Ride to the new ground",
+     "to": 24
+    },
+    {
+     "text": "If you ride back with her for the next houses,",
+     "short": "Ride back for more",
+     "to": 23
+    },
+    {
+     "text": "If you ask Mags to teach you to drive her,",
+     "short": "Learn to drive her",
+     "to": 3
+    }
+   ],
+   "nr": 42
+  },
+  "9": {
+   "chapter": "No. 40 · The Pit Plans",
+   "scene": "drawingoffice",
+   "tag": "No. 40. Pit plans. Forty sheets.",
+   "text": [
+    "Brule wakes, apologises to his pipe and brings out the pit plans: forty sheets of linen, every gallery and seam, inked by men who were proud of it. He turns them for you one by one. The workings run north, under the hill, away from the valley. Under the town there is [[plans|not one working, on any sheet]].",
+    "~ “I know,” says Brule. “I’ve looked a hundred times. Then I look at the walls.” The cracks began the winter the new shaft went down, which was also, he adds, the wettest winter anyone remembers. His report to the board is finished. It says the pit is to blame. It wants a second signature."
+   ],
+   "choices": [
+    {
+     "text": "If you put your name under his: the pit did it,",
+     "short": "Sign the report",
+     "to": 7
+    },
+    {
+     "text": "If you go up to the pithead with him,",
+     "short": "Go up to the pit",
+     "to": 13
+    },
+    {
+     "text": "If you go and look at the cracks themselves,",
+     "short": "Look at the cracks",
+     "to": 10
+    }
+   ],
+   "nr": 43
+  },
+  "10": {
+   "chapter": "The Square · Tilda’s Cracks",
+   "scene": "crack",
+   "tag": "The Square. Cracked. Named.",
+   "text": [
+    "In the square, where the bakery stood, there is only a pale oblong of earth, and beside it lies Tilda Fenn, drawing the Postbox. She does not count cracks; she names them. Long Agnes runs past the pump. The Grin is in the forge step. Mr Fenn’s Eyebrow is in Mr Fenn’s wall, which he says is a coincidence. Her book holds [[birthdays|every crack with a name and a birthday]].",
+    "She reads them out oldest first, like a register: the church’s first, then the square’s. The youngest, born this summer, is in the lane outside No. 14 and has no name yet. “I’m saving it,” says Tilda, “for a good one.” She lends you a crayon, which is an honour."
+   ],
+   "choices": [
+    {
+     "text": "If you look down the old well by the pump,",
+     "short": "Look down the well",
+     "to": 14
+    },
+    {
+     "text": "If you go to the church, where the oldest ones are,",
+     "short": "Go to the church",
+     "to": 16
+    },
+    {
+     "text": "If you go to No. 14, where the youngest is,",
+     "short": "Go to No. 14",
+     "to": 12
+    }
+   ],
+   "nr": 19
+  },
+  "11": {
+   "chapter": "An ending",
+   "scene": "newsite",
+   "tag": "Long Fallow. Ninety houses. As they were.",
+   "text": [
+    "On Saturday the church comes last, down the long field on its rails, and by dusk Graywick stands on Long Fallow exactly as it stood in the valley: every step, every lean, the forge door that sticks, the rose at Nell’s window. People cry a little at how right it looks. They give you a dinner and a vote of thanks.",
+    "~ In March a letter comes, in a child’s careful hand. The new church door sticks. Long Agnes, the crack by the old pump, is back by the new one, a little longer. “I have named her again,” Tilda writes. “It seemed rude not to.”"
+   ],
+   "ending": {
+    "no": "III",
+    "title": "Exactly As It Was",
+    "kind": "silver",
+    "epilogue": "You remembered where everything was, down to the cracks.",
+    "hint": "The letter asked you to remember. It didn’t ask you to repeat."
+   },
+   "nr": 25
+  },
+  "12": {
+   "chapter": "No. 14 · Agathe Stays",
+   "scene": "agathe",
+   "tag": "No. 14. Agathe Lusk. Does not move.",
+   "text": [
+    "No. 14, with a new crack in the lane outside, is the only house in Graywick with no number painted on it. Agathe Lusk, eighty, sits in her doorway in her good coat, like a woman waiting for a train she intends to miss. Her pear tree is heavy with fruit. Her husband planted it the year they married, she says, and it has never moved, and neither has she.",
+    "On the bench beside her lies a forked hazel stick. She finds water with it, for farmers, for the pleasure of being right. The whole town laughs about it, kindly. “Nobody’s asked me in thirty years,” she says. “They dig where it’s handy and pay a man from town.” She offers you a pear."
+   ],
+   "choices": [
+    {
+     "text": "If you ask her to show you the stick at work,",
+     "short": "Watch the stick work",
+     "to": 19
+    },
+    {
+     "text": "If you help her neighbours talk her round, for her own good,",
+     "short": "Talk her round",
+     "to": 20
+    },
+    {
+     "text": "If you leave her be and measure No. 14 from the lane,",
+     "short": "Measure from the lane",
+     "to": 21
+    }
+   ],
+   "nr": 41
+  },
+  "13": {
+   "chapter": "The Pit · Does Not Move",
+   "scene": "pithead",
+   "tag": "The Pit. Does not move.",
+   "text": [
+    "The winding gear stands on the hill above Graywick like a great iron easel. Brule takes you up the headframe ladder, puffing, because he likes to see his valley whole. “Driest pit in the county,” he says. “The pumps are half asleep. You’d think that would comfort me.”",
+    "From up here the town is a tray of chalk and slate with every roof numbered. Across it, from the church end out west into the fields, runs a crooked line of the tallest copper beeches, as if someone planted them on the way home from the Lamb. North rises Beacon Hill: gorse, sheep, stone. “Company land,” says Brule. “Nobody wants it.”"
+   ],
+   "choices": [
+    {
+     "text": "If you go down the shaft to find what is doing it,",
+     "short": "Go down the shaft",
+     "to": 22
+    },
+    {
+     "text": "If you walk over to Beacon Hill, which nobody wants,",
+     "short": "Walk to Beacon Hill",
+     "to": 33
+    },
+    {
+     "text": "If you go down through the miners’ cottages,",
+     "short": "Go down to Lower Row",
+     "to": 17
+    }
+   ],
+   "nr": 12
+  },
+  "14": {
+   "chapter": "The Square · The Well",
+   "scene": "square",
+   "tag": "The Well. Cannot move.",
+   "text": [
+    "The town well stands by the pump under a slate hat. It is staying behind: you cannot put a well on rollers, though Mags has offered. You lower your lantern on its cord. The shaft is white chalk, and all the way down, in many hands, are [[wellpost|chalk marks, each with a date]].",
+    "Mrs Dunning, who has drawn water here for fifty years, reads them over your shoulder. “Rain on the high moor of a Tuesday, well’s up a foot by Thursday. Rain here, nothing. Always been so.” She says it the way people say the church clock is slow. Far down, the water shivers now and then, though nobody has touched it."
+   ],
+   "choices": [
+    {
+     "text": "If you take your lantern on to the church,",
+     "short": "Go on to the church",
+     "to": 16
+    },
+    {
+     "text": "If you go and help with the houses passing through the orchard,",
+     "short": "Help in the orchard",
+     "to": 23
+    },
+    {
+     "text": "If you stay in the square and map every crack in town,",
+     "short": "Map every crack",
+     "to": 15
+    }
+   ],
+   "nr": 4
+  },
+  "15": {
+   "chapter": "An ending",
+   "scene": "crack",
+   "tag": "Every crack in Graywick. Named.",
+   "text": [
+    "You stay in the square and draw every crack in Graywick, with Tilda Fenn, the child who wrote to you, naming them faster than you can ink: Long Agnes, the Grin, Old Thursday, the Little Disgrace. By Friday the town has gone west without its map, and you are still on your knees in an empty valley, finishing the most beautiful map of nothing ever made.",
+    "The Company will not pay for it. A museum does, eventually, and hangs it in a good light. Every midwinter, for years, Tilda sends you a new one in her careful hand: a crack in the new town, with a name and a birthday."
+   ],
+   "ending": {
+    "no": "IV",
+    "title": "The Names of Cracks",
+    "kind": "strange",
+    "epilogue": "The finest map of Graywick shows only what was breaking.",
+    "hint": "Naming a thing is where the work starts, not where it ends."
+   },
+   "nr": 27
+  },
+  "16": {
+   "chapter": "No. 90 · The Church",
+   "scene": "church",
+   "tag": "No. 90. The Church. Moves Saturday, last.",
+   "text": [
+    "The church is getting ready to travel, cracks and all. Its pews are stacked in the porch, its floor flags lifted in rows, and two iron rails run in under the walls, where Old Pask the sexton keeps tripping on them and apologising to the building. The tower clock has been stopped at ten past four, to save its strength for the journey.",
+    "~ In the hush you kneel on the bare chalk where the stove stood and lay your ear to it. Under the floor there is, quite clearly, [[murmur|water, running, somewhere beneath the church]]. Pask nods. “Always has. My father said the church was humming. We don’t mind it. It’s company.”"
+   ],
+   "choices": [
+    {
+     "text": "If you go and call on the widow at No. 14,",
+     "short": "Call at No. 14",
+     "to": 12
+    },
+    {
+     "text": "If you go out with Wednesday’s houses, rain or not,",
+     "short": "Go out with the houses",
+     "to": 27
+    },
+    {
+     "text": "If you get back to measuring; the church goes last,",
+     "short": "Get back to measuring",
+     "to": 21
+    }
+   ],
+   "nr": 24
+  },
+  "17": {
+   "chapter": "Nos. 50–61 · Lower Row",
+   "scene": "lowerrow",
+   "tag": "Nos. 50–61. Lower Row. Moves Thursday.",
+   "text": [
+    "Lower Row is the miners’ terrace, twelve cottages built close under the pit, shoulder to shoulder, as if for warmth. The wives are packing crockery in straw while the men are on shift, so the arguments are short and efficient. Mrs Dunning’s daughter is scrubbing her doorstep white, rollers or not, because it is Tuesday.",
+    "You measure all twelve. Every wall is true. Every door shuts with one push. In the whole row, nearest of all to the pit, there is not one crack. “It’s the pit,” says Mrs Dunning’s daughter, wringing out her cloth. “Everyone knows. Mind the step.”"
+   ],
+   "choices": [
+    {
+     "text": "If you go out with the next houses on Wednesday,",
+     "short": "Roll out on Wednesday",
+     "to": 27
+    },
+    {
+     "text": "If you join the neighbours going to talk Mrs Lusk round,",
+     "short": "Join the neighbours",
+     "to": 20
+    },
+    {
+     "text": "If you go to the orchard, where the next houses are passing,",
+     "short": "Go to the orchard",
+     "to": 23
+    }
+   ],
+   "nr": 30
+  },
+  "18": {
+   "chapter": "An ending",
+   "scene": "agathe",
+   "tag": "No. 14. Moved. Against advice.",
+   "text": [
+    "You lift her chair between you, gently, Brule at the back, and carry Agathe Lusk out of her house like a queen nobody asked. She does not struggle. She holds the hazel stick across her knees and looks straight ahead, which is worse. Her house goes on rollers that afternoon. Her pear tree stays.",
+    "At Long Fallow she sits in her new front room, arranged exactly like the old one, and never takes the stick out to find water again. She is very polite to you. In spring her kitchen door begins to stick, and she mentions it to nobody, which in Graywick is the loudest thing a person can do."
+   ],
+   "ending": {
+    "no": "V",
+    "title": "For Her Own Good",
+    "kind": "bad",
+    "epilogue": "You moved her house. You never moved her.",
+    "hint": "Her own good was the one thing nobody asked her about."
+   },
+   "nr": 44
+  },
+  "19": {
+   "chapter": "No. 14 · The Hazel Fork",
+   "scene": "agathe",
+   "tag": "No. 14. Garden. One fork, many pegs.",
+   "text": [
+    "Agathe takes up [[fork|a hazel fork, worn pale at the grip]], holds it palms up as if it might fly off, and walks. Halfway across the lawn its point dips, as if somebody tugged it. She plants a clothes peg there. Then another, and another: a crooked line of pegs across her grass, under her kitchen window, out of the gate and into the lane.",
+    "“Been there since I was a girl,” she says. “Wanders a bit, like a cat.” There are two places in the parish, she adds, where her fork has never twitched: the Lamb, which she finds suspicious, and Beacon Hill, “which is dull as a Sunday, poor thing.”"
+   ],
+   "choices": [
+    {
+     "text": "If you ask her to show you Beacon Hill, then,",
+     "short": "Go to Beacon Hill",
+     "to": 33
+    },
+    {
+     "text": "If you ask her to bring the fork out to the new ground,",
+     "short": "Take the fork west",
+     "to": 32
+    },
+    {
+     "text": "If you note her line on your plan as a curiosity and get on,",
+     "short": "Note it and get on",
+     "to": 21
+    }
+   ],
+   "nr": 32
+  },
+  "20": {
+   "chapter": "No. 14 · For Her Own Good",
+   "scene": "agathe",
+   "tag": "No. 14. Visitors. Mostly unwelcome.",
+   "text": [
+    "Half of Graywick has come to No. 14 to talk Agathe Lusk round, bringing cake as proof of good faith. Mr Fenn speaks of progress. Nell speaks of draughts. Brule, hat in hands, speaks of cracks, the pit and his own responsibility, until he runs out of breath and simply says please.",
+    "Agathe hears them all from her chair in the doorway, the hazel stick across her knees. “It’s for your own good,” says someone at the back, and the garden goes very quiet. She looks over all their heads, straight at you, the only stranger there."
+   ],
+   "choices": [
+    {
+     "text": "If you lift her chair, gently, with Mr Brule, and carry her out,",
+     "short": "Carry her out",
+     "to": 18
+    },
+    {
+     "text": "If you ask her, in front of them all, what her stick says,",
+     "short": "Ask about the stick",
+     "to": 19
+    },
+    {
+     "text": "If you slip away and walk out to the new ground,",
+     "short": "Walk to the new ground",
+     "to": 24
+    }
+   ],
+   "nr": 26
+  },
+  "21": {
+   "chapter": "Every House · Exactly",
+   "scene": "drawingoffice",
+   "tag": "Every house. To the inch.",
+   "text": [
+    "You measure Graywick as nothing has been measured before: every wall, every step, the lean of every chimney, the height of every gatepost and which way the gate swings. You note which window the Dunnings’ cat prefers. You note the forge door that sticks, and by how much. Mr Crane wires from the capital: “ADMIRABLE.”",
+    "At night you ink it in the drawing office while Brule sleeps in his chair. It is the best plan of your life. Every crack is on it too, exact to a hair, because you were told to change nothing, and you are a professional. On the wall, the schedule is going well."
+   ],
+   "choices": [
+    {
+     "text": "If you give Mr Crane your plan and see the town set down by it,",
+     "short": "Hand over the plan",
+     "to": 44
+    },
+    {
+     "text": "If you go and draw the orchard while the houses pass through it,",
+     "short": "Draw the orchard",
+     "to": 23
+    },
+    {
+     "text": "If you go back for the one thing left unmeasured, the well,",
+     "short": "Measure the well",
+     "to": 14
+    }
+   ],
+   "nr": 49
+  },
+  "22": {
+   "chapter": "An ending",
+   "scene": "pithead",
+   "tag": "The Pit. Down. Dry.",
+   "text": [
+    "You go down in the cage with Brule’s overman and spend four days underground with a lamp and a notebook, measuring galleries that are dry, sound and heading north. You find a fossil fish, a lost pipe and a pit cat with opinions. You find nothing that could crack a town.",
+    "When you come up on Friday, blinking, the valley is empty. Ninety houses have gone west without their map, set down by guesswork and goodwill. The Company docks your fee for the days spent in its own pit. The cat comes with you. It, too, has nothing to report."
+   ],
+   "ending": {
+    "no": "VI",
+    "title": "Dry as a Bone",
+    "kind": "bad",
+    "epilogue": "You looked very hard in the one place it wasn’t.",
+    "hint": "What everyone blames is worth a look. A short one."
+   },
+   "nr": 33
+  },
+  "23": {
+   "chapter": "No. 22 · Through the Orchard",
+   "scene": "orchard",
+   "tag": "No. 22. Orchard Cottage. Trees stay.",
+   "text": [
+    "The road west runs through the common orchard, and the next houses go through it slowly, brushing the boughs, so that apples drum on their roofs. Everyone picks as they walk. Children ride the window ledges with their hats full. One cottage passes so close to an old tree that it seems to take an apple for the road.",
+    "At every gate a woman with a knife is cutting [[grafts|a graft for every garden]], wrapped in wet moss and labelled with a house number, so that each house can start its tree again at the other end. Old Pask has taken two, in case. The light is long and gold, and for once nobody hurries."
+   ],
+   "choices": [
+    {
+     "text": "If you go on west with the houses, into Wednesday’s weather,",
+     "short": "Go on with the houses",
+     "to": 27
+    },
+    {
+     "text": "If you climb Beacon Hill to look at the whole road,",
+     "short": "Climb Beacon Hill",
+     "to": 33
+    },
+    {
+     "text": "If you take a graft to Mrs Lusk, who is not coming,",
+     "short": "Take Mrs Lusk a graft",
+     "to": 12
+    }
+   ],
+   "nr": 7
+  },
+  "24": {
+   "chapter": "Long Fallow · Plot 1",
+   "scene": "newsite",
+   "tag": "Long Fallow. Plot 1. Occupied.",
+   "text": [
+    "Long Fallow lies two miles west, as flat as a laid table: pale grass, a few thorn trees and hundreds of white pegs in rows, each with a house number on a card. The bakery already stands on Plot 1 on new footings, smoke going up. It looks surprised to be there, like a guest who has come on the wrong day.",
+    "Mr Abbott, who sold the field, leans on the gate, glad to be shot of it. “Never grew much,” he says. “Rain goes straight through.” Down the rows a tall man in a grey coat is laying a spirit level on each peg in turn, with the tenderness of a man settling a baby."
+   ],
+   "choices": [
+    {
+     "text": "If you go and meet the man with the spirit level,",
+     "short": "Meet the surveyor",
+     "to": 25
+    },
+    {
+     "text": "If you walk back by the miners’ cottages,",
+     "short": "Walk back by Lower Row",
+     "to": 17
+    },
+    {
+     "text": "If you go back and measure the old town for it, exactly,",
+     "short": "Go back and measure",
+     "to": 21
+    }
+   ],
+   "nr": 10
+  },
+  "25": {
+   "chapter": "Long Fallow · Mr Crane",
+   "scene": "newsite",
+   "tag": "Plot 1. Mr Crane. Flat, dry, ideal.",
+   "text": [
+    "The man with the spirit level is Mr Ambrose Crane, the Company’s surveyor, who chose Long Fallow in the capital from the county sheets and has come to see it at last. He is not disappointed. “Flat,” he says, “dry, ideal,” the way other men say their children’s names. He shows you his spirit level in its velvet case. On this ground every bubble sits dead centre.",
+    "He is generous about your instruments and fussy about his own. He hopes, between ourselves, that the town might take straight streets now, since it is moving anyway, “as is modern.” He has drawn them already, in red, in case anyone asks. Nobody has."
+   ],
+   "choices": [
+    {
+     "text": "If you go back and make him the exact plan he needs,",
+     "short": "Make him the plan",
+     "to": 21
+    },
+    {
+     "text": "If you wait for Wednesday’s houses and walk out to meet them,",
+     "short": "Meet Wednesday’s houses",
+     "to": 27
+    },
+    {
+     "text": "If you tell him to go ahead with his straight streets,",
+     "short": "Let him go straight",
+     "to": 26
+    }
+   ],
+   "nr": 5
+  },
+  "26": {
+   "chapter": "An ending",
+   "scene": "newsite",
+   "tag": "Long Fallow. Streets A to K.",
+   "text": [
+    "Graywick goes down on Long Fallow along Mr Crane’s red lines: eleven straight streets, lettered A to K, every house square to the next, the church at the crossroads like a full stop. It is very modern. Visitors come from the capital to admire it, and get lost anyway.",
+    "The people of Graywick never get lost. They walk the old ways, from where the bakery used to be to where the Lamb used to be, diagonally, across everybody’s lawns. Within a year the crooked streets of the valley are worn into the grass between the straight ones, plain as pencil under ink."
+   ],
+   "ending": {
+    "no": "VII",
+    "title": "Straight Streets",
+    "kind": "strange",
+    "epilogue": "The town kept its old streets, on the grass.",
+    "hint": "A town’s real map is the way its people walk."
+   },
+   "nr": 40
+  },
+  "27": {
+   "chapter": "Wednesday · Rain",
+   "scene": "rollers",
+   "tag": "Wednesday. Nos. 23–31 in transit. Rain.",
+   "text": [
+    "The rain comes off the high moor at noon in a grey wall and finds Graywick strung out across the second field: the Lamb, with its regulars still drinking on the step, then four cottages, a hen house and the school, all on rollers, all at a walk. Big Mags, driving the lead engine, bellows a verse into the wind. The stubble turns to porridge.",
+    "The rollers begin to skid. The landlord hangs a sign on the Lamb, CLOSED FOR WEATHER, then takes it down for a customer. Ahead, the pale rows of pegs on Long Fallow vanish into the rain. Mags looks back at you over her shoulder, water running off her nose, and waits for a word."
+   ],
+   "choices": [
+    {
+     "text": "If you run on ahead to the flat to see the plots,",
+     "short": "Run ahead to the plots",
+     "to": 29
+    },
+    {
+     "text": "If you walk ahead of the Lamb’s rollers and test the ground,",
+     "short": "Walk ahead of the Lamb",
+     "to": 30
+    },
+    {
+     "text": "If you tell Mags to push on through it, lamps lit,",
+     "short": "Push on through",
+     "to": 28
+    }
+   ],
+   "moment": {
+    "line": "Mags has her hand on the regulator.",
+    "seconds": 10,
+    "default": 28,
+    "head": "Choose before Mags decides",
+    "sub": "Wait too long, and the town chooses for you.",
+    "defaultLabel": "THE TOWN’S CHOICE",
+    "timeout": "The town chooses for you…"
+   },
+   "nr": 21
+  },
+  "28": {
+   "chapter": "An ending",
+   "scene": "traction",
+   "tag": "Perseverance. Stopped. To the axles.",
+   "text": [
+    "Mags pushes on, lamps lit, singing louder to drown the rain. At dusk her engine, Perseverance, runs into soft ground past the second gate and keeps going, gently, down, until she sits in the field up to her axles, still steaming, still faintly singing through her whistle.",
+    "It takes nine days and every horse in the county to get her out. The Lamb, the school and four cottages wait in the field all that time under tarpaulins, with lamps in their windows. The Company holds you responsible, politely, in writing. Mags sends you a verse every midwinter."
+   ],
+   "ending": {
+    "no": "VIII",
+    "title": "Lamps Lit",
+    "kind": "bad",
+    "epilogue": "You were in a hurry. The ground was not.",
+    "hint": "Rain is news. Read it before you drive through it."
+   },
+   "nr": 17
+  },
+  "29": {
+   "chapter": "Plot 14 · After Rain",
+   "scene": "leaningpegs",
+   "tag": "Plot 14. Reserved. Peg leaning.",
+   "text": [
+    "You go on ahead, and the houses wait. The rain has gone east and left Long Fallow shining. Mr Crane, the surveyor who chose this ground, walks his rows in silence. Down a long, crooked run of plots the pegs are no longer upright: [[leaning|every one of them leaning the same way]], like people listening for something. On his spirit level the bubble drifts and will not come back.",
+    "You tap them straight with his mallet, one by one. Within the hour they lean again. Plot 14, among them, stands empty, kept for a house that is not coming. “Mrs Lusk,” says Crane, and sniffs. “Who finds water with a stick.” He straightens his cuffs. “New ground settles. It is well known.”"
+   ],
+   "choices": [
+    {
+     "text": "If you have every peg knocked straight again and carry on,",
+     "short": "Knock them straight",
+     "to": 44
+    },
+    {
+     "text": "If you fetch Mrs Lusk and her stick out to the flat,",
+     "short": "Fetch Mrs Lusk",
+     "to": 32
+    },
+    {
+     "text": "If you bring Brule, Crane and Mrs Lusk, stick and all, out here at first light,",
+     "short": "Walk them out at dawn",
+     "to": 46,
+     "hidden": true,
+     "needs": {
+      "seen": [
+       16
+      ]
+     }
+    }
+   ],
+   "nr": 47
+  },
+  "30": {
+   "chapter": "The Next Field · A Hole",
+   "scene": "sinkhole",
+   "tag": "The next field. Not on any plan.",
+   "text": [
+    "You walk ahead of the Lamb, stamping the turf as you go. In the next field, where the rain ran off, the ground has opened: [[cartwheel|a round hole the size of a cartwheel]], neat as a well, with rainwater going down it in a long, polite gurgle. Three cows stand at the edge, considering it. Mr Abbott is not much interested. “They come and go,” he says. “We fill them with brush.”",
+    "Behind you the Lamb is coming down the lane on its rollers, a horse at its head and a regular asleep on its step. The landlord waves. The lane runs straight on past the hole, between the hedges. The front rollers are nearly at the gate."
+   ],
+   "choices": [
+    {
+     "text": "If you take the Lamb on down the lane; it is only a hole,",
+     "short": "Keep to the lane",
+     "to": 31
+    },
+    {
+     "text": "If you stop the Lamb and go to look at the plots beyond,",
+     "short": "Stop and see the plots",
+     "to": 29
+    },
+    {
+     "text": "If you stop the Lamb and climb Beacon Hill to see the lie of the land,",
+     "short": "Stop and climb the hill",
+     "to": 33
+    }
+   ],
+   "moment": {
+    "line": "The Lamb’s front rollers are at the gate.",
+    "seconds": 10,
+    "default": 31,
+    "head": "Choose before the Lamb reaches the gate",
+    "sub": "Wait too long, and the town chooses for you.",
+    "defaultLabel": "THE TOWN’S CHOICE",
+    "timeout": "The town chooses for you…"
+   },
+   "nr": 14
+  },
+  "31": {
+   "chapter": "An ending",
+   "scene": "sinkhole",
+   "tag": "No. 23. The Lamb. Kneeling.",
+   "text": [
+    "The Lamb goes on down the lane, and at the gate by the hole the verge gives under its front rollers with a long, soft sound, like a man sitting down in a deep chair. The pub kneels. Nobody is hurt. The regular on the step slides gently into the ditch and finishes his pint there.",
+    "The Company halts the move for an inquiry, which takes all winter and finds, at great expense, that you were present. Graywick spends midwinter half on rollers. The Lamb never moves again. They serve from the back door now, to customers who stand at an angle out of loyalty."
+   ],
+   "ending": {
+    "no": "IX",
+    "title": "The Lamb Kneels",
+    "kind": "bad",
+    "epilogue": "The Lamb is still open. It is also still kneeling.",
+    "hint": "A hole in the next field belongs to this one too."
+   },
+   "nr": 11
+  },
+  "32": {
+   "chapter": "Plot 14 · Mrs Lusk Visits",
+   "scene": "newsite",
+   "tag": "Plot 14. Mrs Lusk visiting, uninvited.",
+   "text": [
+    "Agathe Lusk comes out to the new ground at Long Fallow on the carrier’s cart in her good coat, the hazel fork across her lap like a parasol. She has never been asked anywhere professionally, she says, and means to enjoy it. Mr Crane raises his hat to her and then holds it in front of him, like a shield.",
+    "She walks the rows with the fork held high. Down a crooked run of plots, nine to thirty, it dips, and dips, and dips, and at Plot 14, her own, it nearly pulls her over. “Well,” says Agathe, pleased and then not. “Let’s try somewhere dull.”"
+   ],
+   "choices": [
+    {
+     "text": "If you take her to Beacon Hill, as she asks,",
+     "short": "Take her to Beacon Hill",
+     "to": 33
+    },
+    {
+     "text": "If you thank her kindly and set the town down as planned,",
+     "short": "Thank her and carry on",
+     "to": 44
+    },
+    {
+     "text": "If you go to meet Thursday’s great haul and say nothing yet,",
+     "short": "Meet the great haul",
+     "to": 35
+    }
+   ],
+   "nr": 3
+  },
+  "33": {
+   "chapter": "Beacon Hill · A Dull Hill",
+   "scene": "beaconhill",
+   "tag": "Beacon Hill. Unwanted. Unplotted.",
+   "text": [
+    "Beacon Hill is steep, stony and furred with gorse, and the sheep on it look as if they regret the decision. Agathe Lusk, the old lady from No. 14, is ahead of you, halfway up, fork out, because somebody, she says, ought to keep an eye on a hill nobody wants. On the top stands [[beacon|a beacon stone, three hundred years straight]], where they lit fires in the old wars.",
+    "Below it lies a sheepfold of dry stone, laid without mortar by men long dead, and not a crack in it. Agathe walks the whole slope with the fork held high, feeling for water. It never stirs. “Dull,” she says, deeply satisfied. “Dull as a Sunday. You couldn’t put a street on it, mind.”"
+   ],
+   "choices": [
+    {
+     "text": "If you go back down for Thursday’s great haul,",
+     "short": "Go down for the haul",
+     "to": 35
+    },
+    {
+     "text": "If you ask Mr Brule to put the hill to the board, properly,",
+     "short": "Put it to the board",
+     "to": 34
+    }
+   ],
+   "nr": 18
+  },
+  "34": {
+   "chapter": "An ending",
+   "scene": "drawingoffice",
+   "tag": "The Board. Received with thanks.",
+   "text": [
+    "Brule’s letter goes to the board by the evening train: twelve careful pages in his square hand, everything he knows, everything he doesn’t, Beacon Hill, the lot, and two apologies. It is the most honest letter the Company has ever received. The board receives it with thanks, and sends a clerk.",
+    "The clerk measures the hill’s slope, its cost and the reputation of Mr Crane, who chose the new site, and finds all three too steep. The move proceeds as planned. In spring the new church door begins to stick, and Brule writes again, twelve pages. They are received with thanks."
+   ],
+   "ending": {
+    "no": "X",
+    "title": "Received With Thanks",
+    "kind": "bad",
+    "epilogue": "Honest, thorough and filed.",
+    "hint": "An honest letter is still only a letter."
+   },
+   "nr": 13
+  },
+  "35": {
+   "chapter": "Thursday · The Great Haul",
+   "scene": "parade",
+   "tag": "Thursday. Forty houses in transit.",
+   "text": [
+    "Thursday is the great haul. By late afternoon forty houses are strung across the fields between the valley and Long Fallow, a mile of chimneys going west at a walk, both engines and every horse in the county pulling. People walk beside their own front doors. Someone is handing tea out of a moving kitchen.",
+    "The road runs close under Beacon Hill, and the sun is going down behind it, rough and gold. From the Fenns’ roof, where you are riding with the children, the whole town is in one line for once, glowing and slow. In an hour it will be on the flat."
+   ],
+   "choices": [
+    {
+     "text": "If you let the parade roll on to the flat, as planned,",
+     "short": "Let it roll on",
+     "to": 44
+    },
+    {
+     "text": "If you run for the lead engine, Perseverance, and stop the whole parade,",
+     "short": "Stop the parade",
+     "to": 37
+    },
+    {
+     "text": "If you let the last houses rest in the field till morning,",
+     "short": "Rest in the field",
+     "to": 36
+    }
+   ],
+   "moment": {
+    "line": "The sun is on the rim of Beacon Hill.",
+    "seconds": 10,
+    "default": 44,
+    "head": "Choose before the sun goes down",
+    "sub": "Wait too long, and the town chooses for you.",
+    "defaultLabel": "THE TOWN’S CHOICE",
+    "timeout": "The town chooses for you…"
+   },
+   "nr": 8
+  },
+  "36": {
+   "chapter": "An ending",
+   "scene": "parade",
+   "tag": "Graywick. One street. Two miles.",
+   "text": [
+    "The last twenty houses stop in the stubble for the night, lamps in every window, and people walk up and down the line visiting, as they never did in the valley. It is so pleasant that in the morning nobody will move. By Saturday Graywick has voted, over tea, to stay as it is: one house wide and two miles long.",
+    "The post takes all day. Everyone knows everyone. Children grow up believing all towns are a line. You draw it on a single strip of paper, rolled like a scroll, and every autumn Tilda Fenn, the girl who wrote to you, carries it at the front of the school parade."
+   ],
+   "ending": {
+    "no": "XI",
+    "title": "The Longest Street",
+    "kind": "strange",
+    "epilogue": "A town can be any shape, so long as it walks.",
+    "hint": "Resting halfway is not the same as stopping halfway."
+   },
+   "nr": 20
+  },
+  "37": {
+   "chapter": "Perseverance · The Whistle",
+   "scene": "traction",
+   "tag": "Perseverance. Stopped. Everyone shouting.",
+   "text": [
+    "You run the length of the parade to the lead engine and haul yourself up beside Big Mags, her driver. “Stop her,” you say. Mags looks at you for one long verse, then hands you the whistle cord. Perseverance screams. Down the mile of houses, engines, horses, rollers and people, the whole of Graywick stops dead at the foot of Beacon Hill.",
+    "~ Then everybody shouts at once. Brule gallops up on the pit pony. Nell shakes a loaf at you. Mr Crane runs with his spirit level held high, like a man saving a child from a fire. Lamps come on in forty windows. Mags leans on her wheel. “Well?” she says. “Where to? Steam won’t keep.”"
+   ],
+   "choices": [
+    {
+     "text": "If you turn the houses up Beacon Hill, every one,",
+     "short": "Turn them up the hill",
+     "to": 39
+    },
+    {
+     "text": "If you split them: the front ones on to the flat, the rest up the hill,",
+     "short": "Split the parade",
+     "to": 38
+    },
+    {
+     "text": "If you let them roll on to the flat; you have made your point,",
+     "short": "Let them roll on",
+     "to": 44
+    }
+   ],
+   "nr": 34
+  },
+  "38": {
+   "chapter": "An ending",
+   "scene": "parade",
+   "tag": "Graywick East. Graywick West.",
+   "text": [
+    "The front twenty houses roll on to Long Fallow; the back twenty go up Beacon Hill. Nobody chooses which; the road does. By midwinter there are two Graywicks a mile apart, each with half a street, half a brass band and firm views about the other.",
+    "They wave across the field on Sundays. Marriages between them are thought daring. In spring the doors on the flat begin to stick and the doors on the hill do not, and each town decides this says something about the other’s character. You are welcome in both, separately."
+   ],
+   "ending": {
+    "no": "XII",
+    "title": "Two Graywicks",
+    "kind": "strange",
+    "epilogue": "Half a town is still a town, just not the same one.",
+    "hint": "A town in one line should stay in one piece."
+   },
+   "nr": 46
+  },
+  "39": {
+   "chapter": "Friday · Crooked Streets",
+   "scene": "hilltown",
+   "tag": "Friday. Beacon Hill. Plots by hand.",
+   "text": [
+    "Every house turns uphill, but Beacon Hill will not take a copy. It is too steep and stony, and the old plan will no more lie on it than a tablecloth on a staircase. So you draw Graywick again by hand, with the town crowding round: crooked streets along the contours, and every house beside the neighbours it had in the valley, because that, it turns out, is what everyone meant by “the same.”",
+    "Both engines winch the houses up the zigzag, fetching back the early ones still on their rollers at Long Fallow. Agathe walks the plots with her fork and finds them all dull. Only the bakery is missing, set down on new footings on Monday, with Nell already baking in it."
+   ],
+   "choices": [
+    {
+     "text": "If you send Perseverance back across the fields for the bakery,",
+     "short": "Fetch the bakery back",
+     "to": 41
+    },
+    {
+     "text": "If you leave the bakery where it is; Nell has moved enough for one life,",
+     "short": "Leave the bakery be",
+     "to": 40
+    }
+   ],
+   "nr": 23
+  },
+  "40": {
+   "chapter": "An ending",
+   "scene": "hilltown",
+   "tag": "No. 1. The Bakery. Still on Long Fallow.",
+   "text": [
+    "Graywick settles on Beacon Hill, crooked and sound, every neighbour beside its neighbour. Down on Long Fallow the bakery stands alone on Plot 1 in the pale grass, with the pegs leaning round it like a crowd that has forgotten why it came.",
+    "Every morning at ten Nell drives the bread up the hill in a cart, and the town breakfasts late. Nobody minds, they say. But the hill wakes each day without the smell of baking. In March Tilda Fenn, the child who wrote to you, walks down to the bakery and finds a new crack by the oven door.",
+    "~ She names it Ten O’Clock."
+   ],
+   "ending": {
+    "no": "XIII",
+    "title": "Bread at Ten",
+    "kind": "silver",
+    "epilogue": "The whole town came home but the first house, and it still sends up the bread.",
+    "hint": "What goes first is not always what matters least."
+   },
+   "nr": 48
+  },
+  "41": {
+   "chapter": "Saturday · The Church Last",
+   "scene": "church",
+   "tag": "Saturday. No. 90. Last.",
+   "text": [
+    "The bakery came back across the fields at midnight, Mags singing it home, and stands on the hill now between the forge and the Fenns, smelling faintly of Monday. Only the church is left in the valley, jacked up on its rails. And down the lane from it, at No. 14, the only house never packed, one chimney is smoking.",
+    "The whole town has come down to see the church off. It was promised them. Old Pask has oiled the rails twice. Mags looks at the hill road, and at the church, and at the hill road again. Agathe’s pear tree is bare now, and her door is shut."
+   ],
+   "choices": [
+    {
+     "text": "If you leave the church where it stands, and go down for Mrs Lusk yourself,",
+     "short": "Leave the church; fetch Agathe",
+     "to": 48
+    },
+    {
+     "text": "If you leave the church and Mrs Lusk where they are; neither wants to climb,",
+     "short": "Leave them both",
+     "to": 42
+    },
+    {
+     "text": "If you bring the church up last, as the town was promised,",
+     "short": "Bring the church up",
+     "to": 43
+    }
+   ],
+   "nr": 28
+  },
+  "42": {
+   "chapter": "An ending",
+   "scene": "agathe",
+   "tag": "No. 14. Agathe Lusk. Did not move.",
+   "text": [
+    "The church stays in the valley, and so does Agathe. Up on Beacon Hill the new Graywick lights its lamps, crooked and sound, and down below, in the empty valley, with the church for company, one chimney smokes. You visit her on Sundays. She makes tea, and you sit under the pear tree while she tells you which farms have wells she found.",
+    "In spring her kitchen door begins to stick. She does not mention it, and neither do you. “It’ll see me out,” she says once, looking up at the hill, “and I’ve always liked a view.”",
+    "~ From her step you can see every lamp in the town you drew."
+   ],
+   "ending": {
+    "no": "XIV",
+    "title": "The Last Chimney",
+    "kind": "silver",
+    "epilogue": "Every lamp on the hill, and one in the valley.",
+    "hint": "Some people say no until someone comes in person."
+   },
+   "nr": 31
+  },
+  "43": {
+   "chapter": "An ending",
+   "scene": "church",
+   "tag": "No. 90. Halfway up. Staying.",
+   "text": [
+    "The church goes up the hill road on its rails with both engines pulling and the whole town pushing and singing. Halfway up, where the road bends, the rails spread. The church stops.",
+    "~ Then, slowly, with great dignity, it begins to go back down.",
+    "It comes to rest against three beech trees at the foot of the slope, roof whole, tower tipped back like a man looking for rain. Nobody is hurt. Nobody can move it again. Graywick holds its weddings there now, at an angle, and the guests lean uphill to keep their balance."
+   ],
+   "ending": {
+    "no": "XV",
+    "title": "Halfway Up",
+    "kind": "bad",
+    "epilogue": "It came as far as it could, and then it went home.",
+    "hint": "Not every promise should be kept by traction engine."
+   },
+   "nr": 35
+  },
+  "44": {
+   "chapter": "Friday · Setting Down",
+   "scene": "newsite",
+   "tag": "Friday. Long Fallow. Plot by plot.",
+   "text": [
+    "On Friday Graywick comes down off its rollers onto Long Fallow, house by house, onto new footings, each turned exactly as it was: the same step, the same angle to the lane, the same broken latch on the Fenns’ gate. Mr Crane checks every one against your plan and glows. People stand in their front doors and cannot stop smiling.",
+    "Tilda Fenn, the nine-year-old who wrote you the letter, walks the new square looking for the Postbox. It is not there; you cannot copy a crack. She is quietly outraged. A telegram comes from the board: CONGRATULATIONS STOP EXACTLY AS PLANNED. Two miles east the valley lies empty, but for one chimney and a church on rails."
+   ],
+   "choices": [
+    {
+     "text": "If you check every house against your plan one last time,",
+     "short": "Check every house",
+     "to": 11
+    },
+    {
+     "text": "If you walk back to the empty valley with your plan of the old town,",
+     "short": "Walk back to the valley",
+     "to": 45
+    }
+   ],
+   "nr": 39
+  },
+  "45": {
+   "chapter": "An ending",
+   "scene": "square",
+   "tag": "The Square. Empty. One plan posted.",
+   "text": [
+    "You walk back at dusk to the old square. Where the houses stood the ground is all pale oblongs and cellar steps going down to nothing. The Postbox is still there, a little wider, full of the notes people posted before they left: wishes, apologies, a recipe for seed cake, one valentine.",
+    "You fold your plan of the old town small, as Graywick does, and post it in. You listen for it to land.",
+    "~ It does not. The valley is very quiet. Somewhere under the square, Graywick is still exactly where it was."
+   ],
+   "ending": {
+    "no": "XVI",
+    "title": "Posted",
+    "kind": "strange",
+    "epilogue": "The most exact map of Graywick is underneath it.",
+    "hint": "A map posted into the ground warns nobody."
+   },
+   "nr": 6
+  },
+  "46": {
+   "chapter": "Before Dawn · The Line",
+   "scene": "leaningpegs",
+   "tag": "Before dawn. Plot 9 to Plot 30.",
+   "text": [
+    "Grey light, frost on the grass. You walk the leaning pegs four abreast: you, Brule with a lamp, Mr Crane with his level, and Agathe Lusk with her fork held high in both fists, like someone carrying a full cup through a crowd. At every leaning peg the fork dips. Between them, it does not.",
+    "~ The line runs out of Long Fallow into the next field and stops at the lip of a round black hole. Crane kneels, puts his ear to the wet turf and stays there. Brule says, “Ah,” and nothing more for a long while. Agathe points her fork at Beacon Hill, where it never stirs. “Dull,” she says. Up the lane, the telegraph boy is pedalling towards you."
+   ],
+   "choices": [
+    {
+     "text": "If you go back with them and answer the board yourself,",
+     "short": "Answer the board",
+     "to": 47
+    },
+    {
+     "text": "If you let Mr Brule answer the board in his own words,",
+     "short": "Leave it to Brule",
+     "to": 34
+    }
+   ],
+   "nr": 16
+  },
+  "47": {
+   "chapter": "No. 40 · Reply Paid",
+   "scene": "drawingoffice",
+   "tag": "No. 40. The Board wires. Reply paid.",
+   "text": [
+    "The telegram lies on the drawing-office table: BOARD REQUIRES CAUSE OF SUBSIDENCE AND CONFIRMATION OF SITE STOP REPLY PAID. Beside it lies Brule’s answer, twelve careful pages, still wet. Beside that, Mr Crane’s, three pages, which begin “I was wrong” and then, being Crane, explain precisely how.",
+    "And your map: the old valley and Long Fallow on one sheet for the first time, with this morning’s walk pencilled across it, and Beacon Hill to the north, shaded plain, with nothing on it at all. The evening train leaves at six. Everyone in the room is looking at you."
+   ],
+   "choices": [
+    {
+     "text": "If you send the board your map by the evening train, and no letter at all,",
+     "short": "Send only the map",
+     "to": 49
+    },
+    {
+     "text": "If you let Mr Brule send his twelve careful pages,",
+     "short": "Send Brule’s letter",
+     "to": 34
+    }
+   ],
+   "nr": 37
+  },
+  "48": {
+   "chapter": "An ending",
+   "scene": "hilltown",
+   "tag": "Beacon Hill. Every neighbour kept.",
+   "text": [
+    "You go down for Agathe yourself. She is packed already: a teapot, the fork, a graft from the pear tree in a pot. “Took you long enough,” she says. At sunset Mags brings No. 14 up the hill road with both engines, singing the forty-first verse, and sets it down beside the Fenns, where it always was, near enough.",
+    "The church stays in the valley among the beeches, where the town came from, and on Sundays Graywick walks down to it and back up again, crooked streets and all. Tilda Fenn, who wrote you the letter, searches the hill all winter and cannot find one crack to name.",
+    "~ In spring, at her insistence, you draw her one."
+   ],
+   "ending": {
+    "no": "XVII",
+    "title": "Where the Town Came From",
+    "kind": "good",
+    "star": true,
+    "epilogue": "You remembered where everyone was, and put them somewhere better.",
+    "hint": "The ground nobody wants is not always the wrong ground."
+   },
+   "nr": 9
+  },
+  "49": {
+   "chapter": "An ending",
+   "scene": "parade",
+   "tag": "Saturday. The great haul turns uphill.",
+   "text": [
+    "You send the map by the six o’clock train with no letter at all, which Brule says is the rudest thing ever done to a board. He holds every house in the valley till it answers. Two days later it wires one word: HILL?",
+    "~ Brule wires one back: HILL. It is the shortest correspondence in the Company’s history, and the cheapest.",
+    "On Saturday the great haul turns up Beacon Hill, and Mr Crane pegs out the plots himself, crooked, on his knees, his level in his pocket. The Company engages Agathe Lusk as Consulting Water-Finder, with a brass plate for her gate. She comes up last, with her fork and a graft of her pear tree."
+   ],
+   "ending": {
+    "no": "XVIII",
+    "title": "Answered by a Map",
+    "kind": "good",
+    "star": true,
+    "epilogue": "Not a word of explanation, and nobody asked for one.",
+    "hint": "A map can settle what a letter only argues."
+   },
+   "nr": 22
+  }
+ }
+}

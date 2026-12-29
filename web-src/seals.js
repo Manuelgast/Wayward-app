@@ -81,5 +81,32 @@ window.WAYWARD_SEALS = [
    "en": "Vell, the summer fair",
    "nl": "Vell, op de zomerkermis"
   }
+ },
+ {
+  "id": "seal-04",
+  "no": 4,
+  "seal": true,
+  "parent": "town-on-rollers",
+  "rarity": "common",
+  "wax": "black",
+  "mark": "G",
+  "file": "seal04",
+  "relics": "relics_none.json",
+  "interludes": "seal04_interludes.json",
+  "store": "wayward.seal-04.v1",
+  "coverScene": "s04cover",
+  "freeEndings": 99,
+  "title": {
+   "en": "The Orphan Tree",
+   "nl": "De weesboom"
+  },
+  "teaser": {
+   "en": "Forty years ago a family left in a hurry. Their tree stayed.",
+   "nl": "Veertig jaar geleden vertrok een gezin in allerijl. Hun boom bleef."
+  },
+  "postmark": {
+   "en": "Graywick, last week of August",
+   "nl": "Grauwijk, laatste week van augustus"
+  }
  }
 ];

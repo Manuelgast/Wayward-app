@@ -2,7 +2,7 @@ Your mentor vanished inside a mountain. Her last words to you: don’t follow me
 
 Wayward is a library of illustrated gamebooks: interactive fiction you read like an old leather-bound book. Every page ends with a choice, and every choice turns you to a different page. Some roads lead to glory. Others lead to the bottom of a well.
 
-SEVEN BOOKS, EACH WITH 18 OR 19 ENDINGS
+EIGHT BOOKS, EACH WITH 18 OR 19 ENDINGS
 • Book I · The Hollow Mountain: follow a royal cartographer into a mountain that appears on no map.
 • Book II · The Drowned Lighthouse: every night at two, a lighthouse that sank a hundred years ago switches on beneath the sea.
 • Book III · Station Nine: cross the Iron Pass by train under a borrowed name. Every passenger is lying, you included.
@@ -10,8 +10,9 @@ SEVEN BOOKS, EACH WITH 18 OR 19 ENDINGS
 • Book V · The Mirage Road: forty camels, one sealed crate, and a compass that is lying to everyone.
 • Book VI · The Paper Sky: ten thousand crowns for the first crew to land on a mountain nobody has ever stood on.
 • Book VII · The King’s Atlas: two kingdoms, one wedding, one line of ink, and you are holding the pen.
+• Book VIII · The Town on Rollers: ninety houses move west on logs, and your map decides where they land.
 
-And three sealed letters: short stories you open by breaking the wax.
+And four sealed letters: short stories you open by breaking the wax.
 
 A BOOK THAT COMES ALIVE
 • Turn the pages yourself, inside moving, illustrated scenes
