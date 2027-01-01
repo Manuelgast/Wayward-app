@@ -4,7 +4,7 @@
      window.WaywardAds     = { show() }                                 (+ privacyOptions())
    Purchases: Google Play Billing / StoreKit 2 via @capgo/native-purchases.
    Ads: AdMob rewarded ads via @capacitor-community/admob, after Google's consent form (UMP) and, on iOS,
-   Apple's tracking question (ATT).
+   Apple's tracking question (ATT). A reader under 18, where Google Play tells us so, never gets personalised ads.
    Loaded right after native.js and before app.js/shop.js, and only when the web book contains shop.js.
    Inside a plain browser it does nothing, so shop.js keeps its own test mocks there.
    Settings (product ids, ad units, test mode) come from window.WAYWARD_STORE, written at build time from
@@ -81,6 +81,32 @@
     manage: function () { return call('NativePurchases', 'manageSubscriptions'); }
   };
 
+  /* ---------------- age signal (Android) ----------------
+     Laws in California (AB 1043) and Brazil (Digital ECA) want an app to ask the app store for the reader's age range when it
+     starts. AgeSignalsPlugin.java asks Google Play, and Google Play first says whether such a law applies to this reader. Where
+     none does, that is the end of it and nobody sees a question.
+     One word is kept, on the phone: 'child' (under 13), 'minor' (13 to 17, or the law applies but Google has no age), or
+     nothing. It does one thing: no personalised ads for that reader, and calmer ones. It is never sent anywhere. */
+  var AGE_KEY = 'wayward.age.v1', asked = null, young = '';
+  function kept() { try { return window.localStorage.getItem(AGE_KEY) || ''; } catch (e) { return ''; } }
+  function keep(g) { try { if (g) window.localStorage.setItem(AGE_KEY, g); else window.localStorage.removeItem(AGE_KEY); } catch (e) {} return g; }
+  function group(r) {
+    var s = r && r.status;
+    if (s === 'none') return keep('');
+    if (s === 'unknown') return keep('minor');
+    if (s !== 'shared') return kept(); // no answer (offline, old Play Store): what we knew still holds
+    var n = typeof r.lower === 'number' ? r.lower : r.upper;
+    return keep(typeof n !== 'number' ? 'minor' : n < 13 ? 'child' : n < 18 ? 'minor' : '');
+  }
+  function ageGroup() { // asked once per start; an ad waits for the answer, 8 seconds at most
+    if (!asked) asked = platform !== 'android' ? Promise.resolve('') : Promise.race([
+      call('AgeSignals', 'check').then(group, kept),
+      new Promise(function (done) { setTimeout(function () { done(kept()); }, 8000); })
+    ]);
+    return asked;
+  }
+  if (platform === 'android') setTimeout(ageGroup, 2000); // after the first screen is up
+
   /* ---------------- rewarded ads ---------------- */
   var AD = CFG.ads || {};
   var unit = (AD[platform] || {}).rewarded;
@@ -89,8 +115,15 @@
   function initAds() {
     if (adsInit) return adsInit;
     var info = null;
-    adsInit = call('AdMob', 'initialize', { initializeForTesting: testing })
-      .then(function () { return call('AdMob', 'requestConsentInfo', {}); })
+    adsInit = ageGroup()
+      .then(function (g) {
+        young = g;
+        var o = { initializeForTesting: testing };
+        if (g === 'child') { o.tagForChildDirectedTreatment = true; o.maxAdContentRating = 'General'; }
+        else if (g) { o.tagForUnderAgeOfConsent = true; o.maxAdContentRating = 'ParentalGuidance'; }
+        return call('AdMob', 'initialize', o);
+      })
+      .then(function () { return call('AdMob', 'requestConsentInfo', young ? { tagForUnderAgeOfConsent: true } : {}); })
       .then(function (i) {
         info = i;
         if (i && i.isConsentFormAvailable && i.status === 'REQUIRED') return call('AdMob', 'showConsentForm').then(function (j) { info = j || info; });
@@ -122,7 +155,9 @@
           on('onRewardedVideoAdReward', function () { rewarded = true; });
           on('onRewardedVideoAdDismissed', function () { finish(rewarded); });
           on('onRewardedVideoAdFailedToShow', function (e) { finish(false, e); });
-          call('AdMob', 'prepareRewardVideoAd', { adId: unit, isTesting: testing, immersiveMode: true })
+          var o = { adId: unit, isTesting: testing, immersiveMode: true };
+          if (young) o.npa = true; // not personalised
+          call('AdMob', 'prepareRewardVideoAd', o)
             .then(function () { return call('AdMob', 'showRewardVideoAd', { adId: unit }); })
             .catch(function (e) { finish(false, e); });
           setTimeout(function () { finish(rewarded, new Error('ad timeout')); }, 180000);

@@ -43,6 +43,15 @@ Status per section: SAVED = in Play Console now; WL5 = waits for Manuel's yes (b
   collected AND shared (AdMob): approximate location, app interactions, crash logs, diagnostics, device or other IDs — purposes advertising, analytics, fraud prevention;
   collected only: purchase history (app functionality); encrypted in transit: yes; no accounts; deletion request: no (nothing stored server-side by us).
 
+- Age signals (from 1.7.1, Android only): the app uses the Play Age Signals API (library `com.google.android.play:age-signals`, 0.0.6).
+  Why: California (AB 1043, for apps downloaded before 2027 from 1 July 2027) and Brazil (Digital ECA) want an app to ask the store for the age range when it starts, both since January 2027; in Texas Google Play already verifies ages. Alabama is expected mid-2027. Google's list: developer.android.com/distribute/age-appropriate-experiences/regional-protections
+  What it does: 2 seconds after the start the app asks Google Play whether such a law applies to this reader. No law: nothing more is asked. Law: under 13 gets child-directed ads
+  (content rating G), 13 to 17 and "age not known" get no personal ads (content rating PG). 18 and over: nothing changes. The stories never change.
+  Kept on the phone: one word (`child` or `minor`), never the age range. Nothing is sent to us. Each ad request carries Google's own "child" or "under age of consent" mark.
+  Data safety: no change, the library collects nothing and the app sends no age anywhere. Google's terms allow the signal only for age-appropriate experiences that the law asks for, never for analytics or marketing: keep it that way.
+  Before 1.7.1 goes public: the new privacy text (listing/privacy/wayward-privacy-v3.html) has to be on the website.
+  iPhone: Apple has its own API for this (Declared Age Range); not built yet.
+
 ## Products (ACTIVE since 09-10: 13 one-time products with purchase option `buy` + pass_monthly base plan; Books V to VIII added later)
 - Book IX made and ACTIVE since 29-12-2026 (Manuel's yes of that day): book_water (base 1.65, NL €1.99), book_water_b (1.23, NL €1.49), book_water_c (0.82, NL €0.99), 174 countries, option `buy`, same texts as the other books.
 - App Store Connect: Books I to VII and the Pass were submitted with 1.5.0 (07-11); the three products of Book VIII are ready there as drafts (for 1.6); Book IX still to make before an iPhone version with it is submitted.

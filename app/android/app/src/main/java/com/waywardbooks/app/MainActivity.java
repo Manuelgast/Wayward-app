@@ -15,6 +15,7 @@ public class MainActivity extends BridgeActivity {
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
+        registerPlugin(AgeSignalsPlugin.class); // before super: the bridge collects its plugins there
         super.onCreate(savedInstanceState);
 
         // Android back button: let the book handle it (close sheet, back to the library, ...);
