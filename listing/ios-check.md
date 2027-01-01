@@ -15,7 +15,7 @@ the two native plugins, test ads on, the 6 product ids, Apple's EULA link, Codem
 ## Still open (not code; needs Manuel or Apple)
 1. Apple account type and Paid Apps agreement (T23, TL3): without these, purchases cannot be tested on iPhone.
 2. In-App Purchase is on by default for the App ID com.waywardbooks.app; check once in the Developer portal when signing runs.
-3. The privacy link in the shop (store-config.json `links.privacy`) is a claude.ai page. Apple needs a public URL that opens without login:
-   check that it opens in a private browser window before submitting.
+3. Solved in 1.7.0: the privacy link in the shop (store-config.json `links.privacy`) is a public page that opens without login
+   (https://manuelgast.github.io/wayward/privacy/). Until 1.6.0 it was a claude.ai page.
 4. Codemagic signing needs the secret CERTIFICATE_PRIVATE_KEY (TL1). Not in this repo, and it must stay that way.
 5. Before the store release: set `ads.testing` to false in store-config.json (only for the release build).

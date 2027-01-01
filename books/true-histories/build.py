@@ -1,13 +1,13 @@
 """Build Book IX (The Sweetest Water) and Sealed Story 9 (Thirty Men Running) into the web source.
-Usage: python3 build.py <proto_dir>   (writes book9.*.json, interludes9.json, relics9.json, seal09*.json and patches
-books.js, seals.js, series.js, puzzles.json, i18n.js). Positions come from positions.json when present."""
+Usage: python3 build.py ../../web-src   (writes book9.*.json, interludes9.json, relics9.json, seal09*.json and patches
+books.js, seals.js, series.js, puzzles.json, i18n.js). Running it again changes nothing when the sources are unchanged.
+Sources: en_sections.py + nl_sections.py (pages), extras.py (scenes, cards, history notes), seal09.py (the letter),
+positions.json (where the interactive scenes sit on the paintings). Edit these, never the JSON in web-src."""
 import json, os, random, re, sys, copy
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1]
 ns = {}
 exec(open(os.path.join(HERE, 'en_sections.py')).read(), ns); S = ns['S']
-exec(open(os.path.join(HERE, 'en_trim.py')).read(), ns)
-for k, t in ns['T'].items(): S[k]['text'] = t
 exec(open(os.path.join(HERE, 'nl_sections.py')).read(), ns); N = ns['N']
 exec(open(os.path.join(HERE, 'extras.py')).read(), ns)
 exec(open(os.path.join(HERE, 'seal09.py')).read(), ns); P = ns['P']
@@ -166,11 +166,11 @@ MUSIC = {"pump": "village.mp3", "attic": "library.mp3", "brewery": "lanternhall.
          "capfactory": "stairs.mp3", "coffeeshop": "lanternhall.mp3", "hampstead": "dawn.mp3", "hospital": "heart.mp3", "vestry": "lanternhall.mp3",
          "nohandle": "dawn.mp3", "excavation": "river.mp3", "s09cover": "village.mp3", "s09deck": "ridge.mp3", "s09harbour": "lake.mp3"}
 imgs = scenes + list(ns['SEAL_SCENES'].keys())
-entry = ("    { id: 'sweetest-water', no: 9, sku: 'book_water', freeEndings: 4, totalEndings: %d, file: 'book9', relics: 'relics9.json', interludes: 'interludes9.json', store: 'wayward.sweetest-water.v1', cover: 'img/pump-sm.webp', coverScene: 'pump',\n"
+entry = ("    { id: 'sweetest-water', released: '2027-01-14', no: 9, sku: 'book_water', freeEndings: 4, totalEndings: %d, file: 'book9', relics: 'relics9.json', interludes: 'interludes9.json', store: 'wayward.sweetest-water.v1', cover: 'img/pump-sm.webp', coverScene: 'pump',\n"
          "      titleKey: 'bookWater', series: 'true-histories', spine: 'linear-gradient(90deg,#141B22,#34434E 50%%,#141B22)', veil: 'ash', ui: 'none', noVideo: true, creep: { 5: 'ash', 26: 'ash', 38: 'ash' },\n"
          "      roles: { edge: 'soot', map: 'barmap', secret: 'page0' },\n"
-         "      // Series II, The True Histories (10-12, Manuel's brief on real history): real events, only the reader is invented. Not released yet: hidden in the app build\n"
-         "      preview: true, imgs: %s, fallback: 'pump',\n"
+         "      // Series II, The True Histories (10-12, Manuel's brief on real history): real events, only the reader is invented. Released in app 1.7 (Manuel merged it 28-12)\n"
+         "      imgs: %s, fallback: 'pump',\n"
          "      omens: %s,\n      music: %s }") % (len(ends), json.dumps(imgs).replace('"', "'"), json.dumps({k: OMENS[k] for k in imgs}), json.dumps({k: MUSIC[k] for k in imgs}).replace('"', "'"))
 bp = os.path.join(OUT, 'books.js'); s = open(bp).read()
 if "id: 'sweetest-water'" in s: # rebuild: drop the old entry (from its line up to the store-links end of the list)

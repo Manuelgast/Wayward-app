@@ -108,5 +108,33 @@ window.WAYWARD_SEALS = [
    "en": "Graywick, last week of August",
    "nl": "Grauwijk, laatste week van augustus"
   }
+ },
+ {
+  "id": "seal-09",
+  "no": 9,
+  "seal": true,
+  "parent": "sweetest-water",
+  "series": "true-histories",
+  "rarity": "common",
+  "wax": "black",
+  "mark": "V",
+  "file": "seal09",
+  "relics": "relics_none.json",
+  "interludes": "seal09_interludes.json",
+  "store": "wayward.seal-09.v1",
+  "coverScene": "s09cover",
+  "freeEndings": 99,
+  "title": {
+   "en": "Thirty Men Running",
+   "nl": "Dertig man rennen"
+  },
+  "teaser": {
+   "en": "Thirty men ran across her deck, and stopped. She sailed anyway.",
+   "nl": "Dertig man renden over haar dek, en stopten. Ze voer toch uit."
+  },
+  "postmark": {
+   "en": "Stockholm, Sunday 10 August 1628",
+   "nl": "Stockholm, zondag 10 augustus 1628"
+  }
  }
 ];
